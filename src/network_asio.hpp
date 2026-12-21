@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2011 - 2024
+	Copyright (C) 2011 - 2025
 	by Sergey Popov <loonycyborg@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -134,7 +134,7 @@ private:
 	typedef boost::asio::ip::tcp::resolver resolver;
 	resolver resolver_;
 
-	boost::asio::ssl::context tls_context_ { boost::asio::ssl::context::sslv23 };
+	boost::asio::ssl::context tls_context_ { boost::asio::ssl::context::tlsv13_client };
 
 	typedef std::unique_ptr<boost::asio::ip::tcp::socket> raw_socket;
 	typedef std::unique_ptr<boost::asio::ssl::stream<raw_socket::element_type>> tls_socket;
@@ -150,7 +150,7 @@ private:
 	using results_type = resolver::results_type;
 	using endpoint = const boost::asio::ip::tcp::endpoint&;
 
-	void handle_resolve(const boost::system::error_code& ec, results_type results);
+	void handle_resolve(const boost::system::error_code& ec, const results_type& results);
 	void handle_connect(const boost::system::error_code& ec, endpoint endpoint);
 
 	void handshake();

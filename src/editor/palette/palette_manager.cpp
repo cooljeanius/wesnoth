@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -28,11 +28,11 @@ palette_manager::palette_manager(editor_display& gui, const game_config_view& cf
 		  gui_(gui),
 		  palette_start_(0),
 		  toolkit_(toolkit),
-		  terrain_palette_(new terrain_palette(gui, cfg, toolkit)),
-		  unit_palette_(new unit_palette(gui, cfg, toolkit)),
+		  terrain_palette_(new terrain_palette(gui, toolkit)),
+		  unit_palette_(new unit_palette(gui, toolkit)),
 		  empty_palette_(new empty_palette(gui)),
-		  item_palette_(new item_palette(gui, cfg, toolkit))
-		, location_palette_(new location_palette(gui, cfg, toolkit))
+		  item_palette_(new item_palette(gui, toolkit))
+		, location_palette_(new location_palette(gui, toolkit))
 {
 	unit_palette_->setup(cfg);
 	terrain_palette_->setup(cfg);
@@ -47,7 +47,7 @@ void palette_manager::set_group(std::size_t index)
 
 void palette_manager::adjust_size()
 {
-	const SDL_Rect& rect = gui_.palette_area();
+	const rect& rect = gui_.palette_area();
 	set_location(rect);
 	palette_start_ = rect.y;
 	active_palette().adjust_size(rect);
@@ -135,7 +135,7 @@ void palette_manager::handle_event(const SDL_Event& event) {
 
 	gui::widget::handle_event(event);
 
-	if (event.type == SDL_MOUSEMOTION) {
+	if (event.type == SDL_EVENT_MOUSE_MOTION) {
 		// If the mouse is inside the palette, give it focus.
 		if (location().contains(event.button.x, event.button.y)) {
 			if (!focus(&event)) {
@@ -154,7 +154,7 @@ void palette_manager::handle_event(const SDL_Event& event) {
 	const SDL_MouseButtonEvent &mouse_button_event = event.button;
 
 
-	if (event.type == SDL_MOUSEWHEEL) {
+	if (event.type == SDL_EVENT_MOUSE_WHEEL) {
 		if (event.wheel.y > 0) {
 			scroll_up();
 		} else if (event.wheel.y < 0) {
@@ -170,7 +170,7 @@ void palette_manager::handle_event(const SDL_Event& event) {
 		}
 	}
 
-	if (mouse_button_event.type == SDL_MOUSEBUTTONUP) {
+	if (mouse_button_event.type == SDL_EVENT_MOUSE_BUTTON_UP) {
 		//set_dirty(true);
 //		draw(true);
 //		set_dirty(active_palette().mouse_click());

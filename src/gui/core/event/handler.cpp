@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2009 - 2024
+	Copyright (C) 2009 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -27,6 +27,8 @@
 #include "hotkey/hotkey_item.hpp"
 #include "video.hpp"
 #include "utils/ranges.hpp"
+
+#include <SDL3/SDL_events.h>
 
 #include <cassert>
 
@@ -59,7 +61,7 @@ namespace event
 
 /***** Static data. *****/
 static std::unique_ptr<class sdl_event_handler> handler_ = nullptr;
-static events::event_context* event_context = nullptr;
+static std::unique_ptr<events::event_context> event_context = nullptr;
 
 #ifdef MAIN_EVENT_HANDLER
 static unsigned draw_interval = 0;
@@ -74,7 +76,7 @@ static unsigned event_poll_interval = 0;
  *
  * @returns                       The new timer interval, 0 to stop.
  */
-static uint32_t timer_sdl_draw_event(uint32_t, void*)
+static uint32_t timer_sdl_draw_event(void*, SDL_TimerID, uint32_t)
 {
 	// DBG_GUI_E << "Pushing draw event in queue.";
 
@@ -173,6 +175,12 @@ private:
 	 * @param new_size               The new size of the window.
 	 */
 	void video_resize(const point& new_size);
+
+	/** Fires an event indicating the window has entered full-screen. */
+	void window_enter_fullscreen();
+
+	/** Fires an event indicating the window has left full-screen. */
+	void window_leave_fullscreen();
 
 	/**
 	 * Fires a generic mouse event.
@@ -278,7 +286,7 @@ private:
 	 *                            which to execute the hotkey callback, false
 	 *                            otherwise.
 	 */
-	bool hotkey_pressed(const hotkey::hotkey_ptr key);
+	bool hotkey_pressed(const hotkey::hotkey_ptr& key);
 
 	/**
 	 * Fires a key down event.
@@ -347,12 +355,6 @@ sdl_event_handler::sdl_event_handler()
 	, dispatchers_()
 	, keyboard_focus_(nullptr)
 {
-	if(SDL_WasInit(SDL_INIT_TIMER) == 0) {
-		if(SDL_InitSubSystem(SDL_INIT_TIMER) == -1) {
-			assert(false);
-		}
-	}
-
 // The event context is created now we join it.
 #ifdef ENABLE
 	join();
@@ -376,29 +378,29 @@ void sdl_event_handler::handle_event(const SDL_Event& event)
 	uint8_t button = event.button.button;
 
 	switch(event.type) {
-		case SDL_MOUSEMOTION:
+		case SDL_EVENT_MOUSE_MOTION:
 #ifdef MOUSE_TOUCH_EMULATION
 			// There's no finger motion when it's not down.
 			if (event.motion.state != 0)
 #endif
 			{
-				mouse(SDL_MOUSE_MOTION, {event.motion.x, event.motion.y});
+				mouse(SDL_MOUSE_MOTION, {static_cast<int>(event.motion.x), static_cast<int>(event.motion.y)});
 			}
 			break;
 
-		case SDL_MOUSEBUTTONDOWN:
+		case SDL_EVENT_MOUSE_BUTTON_DOWN:
 			{
-				mouse_button_down({event.button.x, event.button.y}, button);
+				mouse_button_down({static_cast<int>(event.button.x), static_cast<int>(event.button.y)}, button);
 			}
 			break;
 
-		case SDL_MOUSEBUTTONUP:
+		case SDL_EVENT_MOUSE_BUTTON_UP:
 			{
-				mouse_button_up({event.button.x, event.button.y}, button);
+				mouse_button_up({static_cast<int>(event.button.x), static_cast<int>(event.button.y)}, button);
 			}
 			break;
 
-		case SDL_MOUSEWHEEL:
+		case SDL_EVENT_MOUSE_WHEEL:
 			mouse_wheel(get_mouse_position(), event.wheel.x, event.wheel.y);
 			break;
 
@@ -418,93 +420,75 @@ void sdl_event_handler::handle_event(const SDL_Event& event)
 			close_window(event.user.code);
 			break;
 
-		case SDL_JOYBUTTONDOWN:
+		case SDL_EVENT_JOYSTICK_BUTTON_DOWN:
 			button_down(event);
 			break;
 
-		case SDL_JOYBUTTONUP:
+		case SDL_EVENT_JOYSTICK_BUTTON_UP:
 			break;
 
-		case SDL_JOYAXISMOTION:
+		case SDL_EVENT_JOYSTICK_AXIS_MOTION:
 			break;
 
-		case SDL_JOYHATMOTION:
+		case SDL_EVENT_JOYSTICK_HAT_MOTION:
 			hat_motion(event);
 			break;
 
-		case SDL_KEYDOWN:
+		case SDL_EVENT_KEY_DOWN:
 			key_down(event);
 			break;
 
-		case SDL_WINDOWEVENT:
-			switch(event.window.event) {
-				// Always precedes SDL_WINDOWEVENT_RESIZED, but the latter does not always
-				// happen; in particular when we change the game resolution via
-				// SDL_SetWindowSize() <https://github.com/wesnoth/wesnoth/issues/7436>
-				case SDL_WINDOWEVENT_SIZE_CHANGED:
-					video_resize(video::game_canvas_size());
-					break;
-
-				case SDL_WINDOWEVENT_ENTER:
-				case SDL_WINDOWEVENT_FOCUS_GAINED:
-					activate();
-					break;
-			}
-
+		// Always precedes SDL_EVENT_WINDOW_RESIZED, but the latter does not always
+		// happen; in particular when we change the game resolution via
+		// SDL_SetWindowSize() <https://github.com/wesnoth/wesnoth/issues/7436>
+		case SDL_EVENT_WINDOW_PIXEL_SIZE_CHANGED:
+			video_resize(video::game_canvas_size());
 			break;
 
-		case SDL_TEXTINPUT:
+		case SDL_EVENT_WINDOW_ENTER_FULLSCREEN:
+			window_enter_fullscreen();
+			break;
+
+		case SDL_EVENT_WINDOW_LEAVE_FULLSCREEN:
+			window_leave_fullscreen();
+			break;
+
+		case SDL_EVENT_WINDOW_MOUSE_ENTER:
+		case SDL_EVENT_WINDOW_FOCUS_GAINED:
+			activate();
+			break;
+
+		case SDL_EVENT_TEXT_INPUT:
 			key_down(event);
 			break;
 
-		case SDL_TEXTEDITING:
+		case SDL_EVENT_TEXT_EDITING:
 			text_editing(event.edit.text, event.edit.start, event.edit.length);
 			break;
 
-		case SDL_FINGERMOTION:
+		case SDL_EVENT_FINGER_MOTION:
 			{
-				point c = video::game_canvas_size();
 				touch_motion(
-					point(event.tfinger.x * c.x, event.tfinger.y * c.y),
-					point(event.tfinger.dx * c.x, event.tfinger.dy * c.y)
+					point(event.tfinger.x, event.tfinger.y),
+					point(event.tfinger.dx, event.tfinger.dy)
 				);
 			}
 			break;
 
-		case SDL_FINGERUP:
+		case SDL_EVENT_FINGER_UP:
 			{
-				point c = video::game_canvas_size();
-				touch_up(point(event.tfinger.x * c.x, event.tfinger.y * c.y));
+				touch_up(point(event.tfinger.x, event.tfinger.y));
 			}
 			break;
 
-		case SDL_FINGERDOWN:
+		case SDL_EVENT_FINGER_DOWN:
 			{
-				point c = video::game_canvas_size();
-				touch_down(point(event.tfinger.x * c.x, event.tfinger.y * c.y));
+				touch_down(point(event.tfinger.x, event.tfinger.y));
 			}
 			break;
-
-		case SDL_MULTIGESTURE:
-			{
-				point c = video::game_canvas_size();
-				touch_multi_gesture(
-					point(event.mgesture.x * c.x, event.mgesture.y * c.y),
-					event.mgesture.dTheta, event.mgesture.dDist,
-					event.mgesture.numFingers
-				);
-			}
-			break;
-
-#if(defined(_X11) && !defined(__APPLE__)) || defined(_WIN32)
-		case SDL_SYSWMEVENT:
-			/* DO NOTHING */
-			break;
-#endif
 
 		// Silently ignored events.
-		case SDL_KEYUP:
-		case DOUBLE_CLICK_EVENT:
+		case SDL_EVENT_KEY_UP:
 			break;
 
 		default:
@@ -525,14 +509,12 @@ void sdl_event_handler::handle_window_event(const SDL_Event& event)
 
 void sdl_event_handler::connect(dispatcher* dispatcher)
 {
-	assert(std::find(dispatchers_.begin(), dispatchers_.end(), dispatcher)
-		   == dispatchers_.end());
-
+	assert(!utils::contains(dispatchers_, dispatcher));
 	DBG_GUI_E << "adding dispatcher " << static_cast<void*>(dispatcher);
 
 	if(dispatchers_.empty()) {
 		LOG_GUI_E << "creating new dispatcher event context";
-		event_context = new events::event_context();
+		event_context = std::make_unique<events::event_context>();
 		join();
 	}
 
@@ -561,13 +543,11 @@ void sdl_event_handler::disconnect(dispatcher* disp)
 	//activate();
 
 	/***** Validate post conditions. *****/
-	assert(std::find(dispatchers_.begin(), dispatchers_.end(), disp)
-		   == dispatchers_.end());
+	assert(!utils::contains(dispatchers_, disp));
 
 	if(dispatchers_.empty()) {
 		LOG_GUI_E << "deleting unused dispatcher event context";
 		leave();
-		delete event_context;
 		event_context = nullptr;
 	}
 }
@@ -577,6 +557,22 @@ void sdl_event_handler::activate()
 	for(auto dispatcher : dispatchers_)
 	{
 		dispatcher->fire(SDL_ACTIVATE, dynamic_cast<widget&>(*dispatcher), nullptr);
+	}
+}
+
+void sdl_event_handler::window_enter_fullscreen()
+{
+	for(auto dispatcher : dispatchers_)
+	{
+		dispatcher->fire(SDL_WINDOW_ENTER_FULLSCREEN, dynamic_cast<widget&>(*dispatcher), nullptr);
+	}
+}
+
+void sdl_event_handler::window_leave_fullscreen()
+{
+	for(auto dispatcher : dispatchers_)
+	{
+		dispatcher->fire(SDL_WINDOW_LEAVE_FULLSCREEN, dynamic_cast<widget&>(*dispatcher), nullptr);
 	}
 }
 
@@ -608,7 +604,7 @@ void sdl_event_handler::mouse(const ui_event event, const point& position)
 		return;
 	}
 
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		if(dispatcher->get_mouse_behavior() == dispatcher::mouse_behavior::all) {
 			dispatcher->fire(event, dynamic_cast<widget&>(*dispatcher), position);
 			break;
@@ -637,6 +633,12 @@ void sdl_event_handler::mouse_button_up(const point& position, const uint8_t but
 		case SDL_BUTTON_RIGHT:
 			mouse(SDL_RIGHT_BUTTON_UP, position);
 			break;
+		case SDL_BUTTON_X1:
+			mouse(SDL_BACK_BUTTON_UP, position);
+			break;
+		case SDL_BUTTON_X2:
+			mouse(SDL_FORWARD_BUTTON_UP, position);
+			break;
 		default:
 #ifdef GUI2_SHOW_UNHANDLED_EVENT_WARNINGS
 			WRN_GUI_E << "Unhandled 'mouse button up' event for button "
@@ -657,6 +659,12 @@ void sdl_event_handler::mouse_button_down(const point& position, const uint8_t b
 			break;
 		case SDL_BUTTON_RIGHT:
 			mouse(SDL_RIGHT_BUTTON_DOWN, position);
+			break;
+		case SDL_BUTTON_X1:
+			mouse(SDL_BACK_BUTTON_DOWN, position);
+			break;
+		case SDL_BUTTON_X2:
+			mouse(SDL_FORWARD_BUTTON_DOWN, position);
 			break;
 		default:
 #ifdef GUI2_SHOW_UNHANDLED_EVENT_WARNINGS
@@ -688,7 +696,7 @@ dispatcher* sdl_event_handler::keyboard_dispatcher()
 		return keyboard_focus_;
 	}
 
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		if(dispatcher->get_want_keyboard_input()) {
 			return dispatcher;
 		}
@@ -699,28 +707,28 @@ dispatcher* sdl_event_handler::keyboard_dispatcher()
 
 void sdl_event_handler::touch_motion(const point& position, const point& distance)
 {
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		dispatcher->fire(SDL_TOUCH_MOTION , dynamic_cast<widget&>(*dispatcher), position, distance);
 	}
 }
 
 void sdl_event_handler::touch_up(const point& position)
 {
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		dispatcher->fire(SDL_TOUCH_UP, dynamic_cast<widget&>(*dispatcher), position);
 	}
 }
 
 void sdl_event_handler::touch_down(const point& position)
 {
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		dispatcher->fire(SDL_TOUCH_DOWN, dynamic_cast<widget&>(*dispatcher), position);
 	}
 }
 
 void sdl_event_handler::touch_multi_gesture(const point& center, float dTheta, float dDist, uint8_t numFingers)
 {
-	for(auto& dispatcher : utils::reversed_view(dispatchers_)) {
+	for(auto& dispatcher : dispatchers_ | utils::views::reverse) {
 		dispatcher->fire(SDL_TOUCH_MULTI_GESTURE, dynamic_cast<widget&>(*dispatcher), center, dTheta, dDist, numFingers);
 	}
 }
@@ -759,10 +767,10 @@ void sdl_event_handler::key_down(const SDL_Event& event)
 		done = hotkey_pressed(hk);
 	}
 	if(!done) {
-		if(event.type == SDL_TEXTINPUT) {
+		if(event.type == SDL_EVENT_TEXT_INPUT) {
 			text_input(event.text.text);
 		} else {
-			key_down(event.key.keysym.sym, static_cast<SDL_Keymod>(event.key.keysym.mod), "");
+			key_down(event.key.key, static_cast<SDL_Keymod>(event.key.mod), "");
 		}
 	}
 }
@@ -787,7 +795,7 @@ void sdl_event_handler::text_editing(const std::string& unicode, int32_t start, 
 	}
 }
 
-bool sdl_event_handler::hotkey_pressed(const hotkey::hotkey_ptr key)
+bool sdl_event_handler::hotkey_pressed(const hotkey::hotkey_ptr& key)
 {
 	if(dispatcher* dispatcher = keyboard_dispatcher()) {
 		return dispatcher->execute_hotkey(hotkey::get_hotkey_command(key->get_command()).command);
@@ -882,8 +890,8 @@ void init_mouse_location()
 	point mouse = get_mouse_position();
 
 	SDL_Event event{};
-	event.type = SDL_MOUSEMOTION;
-	event.motion.type = SDL_MOUSEMOTION;
+	event.type = SDL_EVENT_MOUSE_MOTION;
+	event.motion.type = SDL_EVENT_MOUSE_MOTION;
 	event.motion.x = mouse.x;
 	event.motion.y = mouse.y;
 
@@ -993,6 +1001,42 @@ std::ostream& operator<<(std::ostream& stream, const ui_event event)
 		case RIGHT_BUTTON_DOUBLE_CLICK:
 			stream << "right button double click";
 			break;
+		case SDL_FORWARD_BUTTON_DOWN:
+			stream << "SDL forward/5 button down";
+			break;
+		case SDL_FORWARD_BUTTON_UP:
+			stream << "SDL forward/5 button up";
+			break;
+		case FORWARD_BUTTON_DOWN:
+			stream << "forward/5 button down";
+			break;
+		case FORWARD_BUTTON_UP:
+			stream << "forward/5 button up";
+			break;
+		case FORWARD_BUTTON_CLICK:
+			stream << "forward/5 button click";
+			break;
+		case FORWARD_BUTTON_DOUBLE_CLICK:
+			stream << "forward/5 button double click";
+			break;
+		case SDL_BACK_BUTTON_DOWN:
+			stream << "SDL back/4 button down";
+			break;
+		case SDL_BACK_BUTTON_UP:
+			stream << "SDL back/4 button up";
+			break;
+		case BACK_BUTTON_DOWN:
+			stream << "back/4 button down";
+			break;
+		case BACK_BUTTON_UP:
+			stream << "back/4 button up";
+			break;
+		case BACK_BUTTON_CLICK:
+			stream << "back/4 button click";
+			break;
+		case BACK_BUTTON_DOUBLE_CLICK:
+			stream << "back/4 button double click";
+			break;
 		case SDL_WHEEL_LEFT:
 			stream << "SDL wheel left";
 			break;
@@ -1036,6 +1080,12 @@ std::ostream& operator<<(std::ostream& stream, const ui_event event)
 		case SDL_ACTIVATE:
 			stream << "SDL activate";
 			break;
+		case SDL_WINDOW_ENTER_FULLSCREEN:
+			stream << "SDL window enters fullscreen";
+			break;
+		case SDL_WINDOW_LEAVE_FULLSCREEN:
+			stream << "SDL window leaves fullscreen";
+			break;
 		case MESSAGE_SHOW_TOOLTIP:
 			stream << "message show tooltip";
 			break;
@@ -1070,21 +1120,9 @@ std::ostream& operator<<(std::ostream& stream, const ui_event event)
 
 } // namespace event
 
-std::vector<window*> open_window_stack {};
-
-void remove_from_window_stack(window* window)
-{
-	for(auto iter = open_window_stack.rbegin(); iter != open_window_stack.rend(); ++iter) {
-		if(*iter == window) {
-			open_window_stack.erase(std::next(iter).base());
-			break;
-		}
-	}
-}
-
 bool is_in_dialog()
 {
-	return !open_window_stack.empty();
+	return !event::get_all_dispatchers().empty();
 }
 
 } // namespace gui2

@@ -1,12 +1,12 @@
 # translation of it.po to Italian
-# Antonio Rosella <arosella@yahoo.com>, 2012-2023.
+# Antonio Rosella <arosella@yahoo.com>, 2012-2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Battle for Wesnoth 0.8.11-CVS\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2024-02-20 02:52 UTC\n"
-"PO-Revision-Date: 2023-07-29 23:28+0200\n"
+"POT-Creation-Date: 2026-06-23 03:16 UTC\n"
+"PO-Revision-Date: 2025-10-31 22:41+0100\n"
 "Last-Translator: Antonio 'Antro' Rosella <arosella@yahoo.com>\n"
 "Language-Team: Italian <>\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.2.2\n"
 
 #. [campaign]: id=Son_of_the_Black-Eye
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:9
@@ -81,22 +81,27 @@ msgid "(Expert level, 18 scenarios.)"
 msgstr "(Livello per esperti, 18 scenari)"
 
 #. [about]
-#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:29
+#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:30
 msgid "Campaign Design"
 msgstr "Progetto della campagna"
 
 #. [about]
-#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:40
-msgid "Campaign Maintenance"
-msgstr "Manutenzione della campagna"
+#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:41
+msgid "Current Campaign Maintainer"
+msgstr "Attuale Manutenzione della Campagna"
 
 #. [about]
-#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:50
+#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:47
+msgid "Campaign Maintainers (former)"
+msgstr "Manutenzione della Campagna (precedente)"
+
+#. [about]
+#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:56
 msgid "Prose, Grammatical and WML Assistance"
 msgstr "Assistenza al testo, grammatica e WML"
 
 #. [about]
-#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:56
+#: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:62
 msgid "Artwork and Graphics"
 msgstr "Grafica e lavori artistici"
 
@@ -118,15 +123,15 @@ msgstr "Sconfiggi Alberto"
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:46
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:126
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:24
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:434
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:438
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/08_Silent_Forest.cfg:24
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:26
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:49
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:59
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:29
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:25
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:23
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:25
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:57
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:24
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:26
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:54
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:27
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:31
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:30
@@ -142,30 +147,30 @@ msgstr "Morte di Kapou’e"
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:56
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:64
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/02_The_Human_Army.cfg:76
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:74
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:128
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:95
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:137
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:57
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:87
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:72
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:75
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:23
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:81
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:72
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/08_Silent_Forest.cfg:61
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:50
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:76
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:89
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:50
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:58
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:56
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:58
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:84
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:81
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:57
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:59
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:85
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:78
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:52
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:60
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:53
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:159
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:158
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/19_Epilogue.cfg:19
-#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:83
-#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:97
+#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:92
+#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:106
 msgid "Kapou’e"
 msgstr "Kapou’e"
 
@@ -243,7 +248,7 @@ msgstr ""
 "furono relativamente pacifici e prosperi, almeno per gli uomini."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:114
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:113
 msgid ""
 "In the thirteenth year of the Lord Protectorship of Howgarth III — the "
 "successor of Rahul I — tension began to rise between orcish tribes and human "
@@ -261,7 +266,7 @@ msgstr ""
 "distrutte."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:119
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:118
 msgid ""
 "Retaliating, the orcs systematically slaughtered human colonies and villages "
 "on their lands. Then, Earl Lanbec’h — the most powerful human warlord of the "
@@ -275,7 +280,7 @@ msgstr ""
 "piccolo esercito, dandone il comando al genero, il barone Alberto."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:124
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:123
 msgid ""
 "Baron Alber personally led a small vanguard with the mission to establish a "
 "base inside orcish lands."
@@ -284,7 +289,7 @@ msgstr ""
 "l’obiettivo di stabilire una testa di ponte nelle terre degli orchi."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:129
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:128
 msgid ""
 "By nightfall his troops reached a mountainous region under the authority of "
 "orcish leader Kapou’e, the son of the Black-Eye."
@@ -293,7 +298,7 @@ msgstr ""
 "controllo del comandante degli orchi Kapou’e, il figlio di Occhionero."
 
 #. [message]: speaker=Alber
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:140
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:139
 msgid ""
 "Look, friends! Those orcs don’t imagine they are living their last day. "
 "Let’s slay them and claim this land back to our people!"
@@ -302,42 +307,42 @@ msgstr ""
 "ultimi giorni. Uccidiamoli tutti e ridiamo questa terra alla nostra gente!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:144
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:143
 msgid "Who is this unlicked whelp? Grunts — kill him and bring me his head!"
 msgstr "Chi è questo pivello? Reclute – uccidetelo e portatemi la sua testa!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:155
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:154
 msgid "Argh! I die! But other humans will come to avenge me, filthy orcs!"
 msgstr "Argh! Sono morto! Ma altri uomini verranno a uccidervi, luridi orchi!"
 
 #. [message]: role=second
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:164
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:163
 msgid "Victory!"
 msgstr "Vittoria!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:169
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:168
 msgid "Oh, just die, human-worm."
 msgstr "Muori, verme d’un uomo."
 
 #. [unit]: type=Wolf Rider, id=Vrag
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:188
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:187
 msgid "Vrag"
 msgstr "Vrag"
 
 #. [message]: speaker=Vrag
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:198
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:197
 msgid "(<i>Pant</i>) Chief! Chief!"
 msgstr "(<i>Ansimando</i>) Capo! Capo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:203
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:202
 msgid "Speak, rider."
 msgstr "Parla, cavaliere."
 
 #. [message]: speaker=Vrag
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:208
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:207
 msgid ""
 "There is a huge human army marching on us! They can’t be more than one or "
 "two days march from here."
@@ -346,12 +351,12 @@ msgstr ""
 "giorno o due di marcia."
 
 #. [message]: role=second
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:213
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:212
 msgid "Uh oh! What should we do, Chief?"
 msgstr "Uh-oh! Che cosa dovremmo fare, capo?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:218
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:217
 msgid ""
 "Don’t be afraid. If any more of these pathetic humans come, we’ll deal with "
 "them the way we did with this trash!"
@@ -360,7 +365,7 @@ msgstr ""
 "abbiamo fatto con questa feccia!"
 
 #. [message]: speaker=Vrag
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:223
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:222
 msgid ""
 "Uh, Chief, with all respect that army is huge! Not only that, but most of "
 "them look like tough old soldiers. It would be foolish to confront them with "
@@ -371,12 +376,12 @@ msgstr ""
 "forze che abbiamo a disposizione."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:228
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:227
 msgid "Hmmm..."
 msgstr "Hmmm..."
 
 #. [option]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:231
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:230
 msgid ""
 "If what you say is true, then there is no way our tribe can face such an "
 "army alone."
@@ -385,7 +390,7 @@ msgstr ""
 "esercito simile da sola."
 
 #. [message]: speaker=Vrag
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:236
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:235
 msgid ""
 "Wise decision, Kapou’e. By the size of that army, this is no mere raid — it "
 "seems to me that the humans have decided to declare war on us."
@@ -394,12 +399,12 @@ msgstr ""
 "solo una razzia – pare che gli uomini abbiano deciso di dichiararci guerra."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:241
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:240
 msgid "If they want war, then they shall get war!"
 msgstr "Se è la guerra che vogliono, l’avranno!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:246
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:245
 msgid ""
 "We’ll head for Barag Gór in the lands of the free tribes and demand "
 "assistance from the Great Council. With their help, we can raise troops from "
@@ -410,7 +415,7 @@ msgstr ""
 "tribù libere degli orchi e schiacciare questi uomini."
 
 #. [message]: role=second
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:251
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:250
 msgid ""
 "But the free tribes are beyond the Mountains of Haag. These mountains are "
 "infested with dwarves and wild trolls."
@@ -419,7 +424,7 @@ msgstr ""
 "infestate di nani e troll selvaggi."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:256
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:255
 msgid ""
 "Don’t be so cowardly. The trolls have been our allies in the past — maybe "
 "they will help us. And what true orc has ever feared dwarvish dirt-grubbers? "
@@ -431,12 +436,12 @@ msgstr ""
 "rimarrete qui a morire."
 
 #. [option]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:268
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:267
 msgid "Bah, humans? No better than goblins. We’ll break them!"
 msgstr "Bah, umani? Non sono meglio dei goblin. Li spezzeremo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:273
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/01_End_of_Peace.cfg:272
 msgid ""
 "Prepare for battle, my grunts! We’ll show these humans what happens when you "
 "try to steal from Kapou’e, Son of the Black-Eye!"
@@ -646,7 +651,7 @@ msgstr "Porta Kapou’e alla fine delle montagne"
 #. [objectives]
 #. [objective]: condition=win
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:33
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:430
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:434
 msgid "Defeat the enemy leader"
 msgstr "Sconfiggi il comandante nemico"
 
@@ -656,33 +661,33 @@ msgstr "Sconfiggi il comandante nemico"
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:50
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:130
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:28
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:438
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:442
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/08_Silent_Forest.cfg:28
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:30
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:53
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:63
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:33
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:29
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:27
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:29
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:61
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:28
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:30
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:58
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:31
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:43
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:33
 msgid "Death of Grüü"
 msgstr "Morte di Grüü"
 
-#. [side]: type=Dwarvish Lord, type=Dwarvish Steelclad, id=Kwili
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:88
+#. [side]: type=Dwarvish Steelclad, id=Kwili
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:105
 msgid "Kwili"
 msgstr "Kwili"
 
-#. [side]: type=Dwarvish Lord, type=Dwarvish Steelclad, id=Kwili
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:95
+#. [side]: type=Dwarvish Steelclad, id=Kwili
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:112
 msgid "Dwarves"
 msgstr "Nani"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:149
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:184
 msgid ""
 "We have almost crossed the mountains. We’re close to the lands of the free "
 "tribes. So far so good."
@@ -691,17 +696,17 @@ msgstr ""
 "sono vicine. Fin qui tutto bene."
 
 #. [message]: speaker=Kwili
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:153
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:188
 msgid "Halt! Who goes there?"
 msgstr "Altolà! Chi va là?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:158
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:193
 msgid "It is I, Kapou’e, son of the Black-Eye Karun. What do you want, dwarf?"
 msgstr "È Kapou’e, figlio di Karun Occhionero. Cosa vuoi, nano?"
 
 #. [message]: speaker=Kwili
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:164
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:198
 msgid ""
 "Oh, so it’s another group o’ stinkin’ orcs, eh. Begone, or we shall wash our "
 "axes in yer blood."
@@ -710,7 +715,7 @@ msgstr ""
 "nostre asce con il vostro sangue."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:169
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:203
 msgid ""
 "Look, you pint-sized idiot, we aren’t out to kill you so why don’t you just "
 "scamper away and hide in a cave or something. We’ll be through here in a few "
@@ -720,12 +725,12 @@ msgstr ""
 "scappate a nascondervi in qualche caverna? In poche ore ce ne saremo andati."
 
 #. [message]: role=Helper
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:174
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:208
 msgid "(<i>Snicker</i>)"
 msgstr "(<i>Risata sardonica</i>)"
 
 #. [message]: speaker=Kwili
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:179
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:213
 msgid ""
 "Your scorn and rudeness shall be your undoing. Dwarves, let no orc pass this "
 "way alive!"
@@ -733,12 +738,12 @@ msgstr ""
 "I vostri insulti vi costeranno cari. Nani, che nessun orco passi di qui vivo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:184
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:218
 msgid "It looks like we might have to fight them after all."
 msgstr "Sembra che saremo costretti a combatterli, alla fine."
 
 #. [message]: role=Helper
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:189
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:223
 msgid ""
 "Hey, Chief, I was thinking — dwarves are pretty slow; why don’t we just "
 "bypass them?"
@@ -747,14 +752,14 @@ msgstr ""
 "non li evitiamo?"
 
 #. [message]: role=Helper
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:194
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:228
 msgid "I mean, we could defeat them easily but it would just slow us down."
 msgstr ""
 "Voglio dire, li possiamo sconfiggere facilmente, ma comunque ci "
 "rallenterebbero."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:199
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:233
 msgid ""
 "We could, but then again, if we crush them, then we can loot their treasury "
 "and their dwellings. The gold will be useful."
@@ -763,7 +768,7 @@ msgstr ""
 "tesoro e le loro case. In futuro l’oro ci servirà."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:204
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:238
 msgid ""
 "Whatever else happens, we have to pass through these mountains and I dislike "
 "leaving enemies to our rear. Stab, smite, and slay!"
@@ -772,7 +777,7 @@ msgstr ""
 "lasciare dei nemici alle nostre spalle. Taglia, colpisci e uccidi!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:220
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:254
 msgid ""
 "I’ve never pushed so far. We are crossing the border of the Black-Eye lands."
 msgstr ""
@@ -780,39 +785,39 @@ msgstr ""
 "di Occhionero."
 
 #. [unit]: id=Blemaker, type=Troll Warrior
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:239
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:273
 msgid "Blemaker"
 msgstr "Blemaker"
 
 #. [unit]: id=Grüü, type=Troll Hero
 #. [side]: id=Grüü, type=Great Troll
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:248
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:80
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:282
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:81
 msgid "Grüü"
 msgstr "Grüü"
 
 #. [unit]: id=Toughkon, type=Troll Whelp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:270
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:304
 msgid "Toughkon"
 msgstr "Toughkon"
 
 #. [unit]: id=Pe, type=Troll Whelp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:279
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:313
 msgid "Pe"
 msgstr "Pe"
 
 #. [message]: speaker=Blemaker
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:289
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:323
 msgid "Look! Dwarves are fighting orcs!"
 msgstr "Guardate! I nani combattono contro gli orchi!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:293
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:327
 msgid "Father, we should help them. Orcs are our allies."
 msgstr "Padre, dovremmo aiutarli. Gli orchi sono nostri alleati."
 
 #. [message]: speaker=Blemaker
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:297
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:331
 msgid ""
 "I don’t know. Orcs have been our allies in the past, but they treat us as "
 "fools."
@@ -821,7 +826,7 @@ msgstr ""
 "trattati come stupidi."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:301
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:335
 msgid ""
 "But, Father, we don’t know what they are seeking there. Between us, we could "
 "squash these dwarves."
@@ -830,7 +835,7 @@ msgstr ""
 "per sbarazzarci dei nani."
 
 #. [message]: speaker=Blemaker
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:305
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:339
 msgid ""
 "Right, my son. We help our orcish friends. But you take care... I would be "
 "desperate if something happened to you."
@@ -839,22 +844,22 @@ msgstr ""
 "attenzione... non so cosa farei se dovesse succederti qualcosa."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:319
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:353
 msgid "Father! Oh no!"
 msgstr "Padre! Oh, no!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:323
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:357
 msgid "Filthy dwarves! Now I’ll kill you to the last!"
 msgstr "Sporchi nani! Adesso vi ucciderò uno ad uno!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:334
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:368
 msgid "Oh no, I’m defeated."
 msgstr "Oh, no, mi hanno sconfitto."
 
 #. [message]: speaker=Blemaker
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:343
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:377
 msgid ""
 "My son! I should have never brought him to this fight. Now we return to our "
 "caverns, and we never return."
@@ -863,7 +868,7 @@ msgstr ""
 "torniamo alle nostre caverne, non torneremo mai più indietro."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:349
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:383
 msgid ""
 "The trolls are done. We will desperately need their help in the coming "
 "battles. Without them there is no hope."
@@ -872,12 +877,12 @@ msgstr ""
 "nelle prossime battaglie. Senza di loro non c’è alcuna speranza."
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:366
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:400
 msgid "Argh! I die!"
 msgstr "Argh! Sono morto!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:371
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:405
 msgid ""
 "You were warned, dwarf. Riders, spread out over the area and collect what "
 "you can from each of these houses. If anyone refuses to pay, tie them up and "
@@ -891,12 +896,12 @@ msgstr ""
 "Barag Gór. Raggiungeteci quando avrete finito."
 
 #. [message]: role=doggie
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:381
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:415
 msgid "Sounds like fun. All right boys, let’s go!"
 msgstr "Sembra divertente. Benissimo, ragazzi, andiamo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:406
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:440
 msgid ""
 "We’ve succeeded! We’ve passed through the Mountains of Haag! Look at these "
 "green hills! The land of the free tribes is near now. I can see the walls of "
@@ -907,7 +912,7 @@ msgstr ""
 "Barag Gór in lontananza."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:426
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:460
 msgid ""
 "Blemaker, many thanks for your help in this fight. Would you and your son "
 "like to join us in our journey? You are a powerful warrior, and you would be "
@@ -918,12 +923,12 @@ msgstr ""
 "vostro aiuto sarebbe molto apprezzato."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:431
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:465
 msgid "Father, I’d like to join them. Would you mind it?"
 msgstr "Padre, mi piacerebbe unirmi a loro. Ti dispiacerebbe?"
 
 #. [message]: speaker=Blemaker
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:435
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:469
 msgid ""
 "My son, you’re old enough to discover the world. Me, I have to stay here. "
 "But take care, there are plenty of creatures that seek our end, like elves "
@@ -934,12 +939,12 @@ msgstr ""
 "come ad esempio elfi e uomini. Sono astuti e senza pietà."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:439
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:473
 msgid "Thanks, father. Don’t worry, I’ll take care of myself."
 msgstr "Grazie padre. Non preoccuparti, saprò badare a me stesso."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:445
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:479
 msgid ""
 "Grüü, many thanks for your help in this fight. I’m sorry for the loss of "
 "your father. Would you like to join us in our journey? Your help would be "
@@ -949,7 +954,7 @@ msgstr ""
 "padre. Vuoi unirti al nostro viaggio? Il tuo aiuto sarebbe molto apprezzato."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:449
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/03_Toward_Mountains_of_Haag.cfg:483
 msgid ""
 "My father would have come to help you. I would insult his memory not to help "
 "you. I come!"
@@ -966,8 +971,8 @@ msgstr "L’assedio di Barag Gór"
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:23
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:42
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:21
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:19
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:21
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:20
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:22
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:23
 msgid "Defeat all enemy leaders"
 msgstr "Sconfiggi tutti i comandanti nemici"
@@ -976,7 +981,7 @@ msgstr "Sconfiggi tutti i comandanti nemici"
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:35
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:54
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:32
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:442
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:446
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/08_Silent_Forest.cfg:32
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:34
 msgid "Death of a Shaman"
@@ -1032,25 +1037,25 @@ msgid "Sammual"
 msgstr "Sammual"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:190
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1148
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:189
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1162
 msgid "Pirk"
 msgstr "Pirk"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:192
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1149
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:190
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1163
 msgid "Gork"
 msgstr "Gork"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:194
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1150
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:191
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1164
 msgid "Vraurk"
 msgstr "Vraurk"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:239
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:236
 msgid ""
 "When the party finally reached Barag Gór, they were met with a most "
 "startling sight."
@@ -1059,7 +1064,7 @@ msgstr ""
 "visione allarmante."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:249
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:246
 msgid ""
 "What the—! Barag Gór is besieged by elves! The wose-born weaklings have "
 "always been jealous of our power, but what reason do they have to attack the "
@@ -1070,22 +1075,22 @@ msgstr ""
 "motivo hanno per attaccare la città?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:255
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:252
 msgid "What can you expect, Chief? They’re elves after all."
 msgstr "Che ti aspetti, capo? Sono elfi dopotutto."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:260
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:257
 msgid "Hmmm. $scout.name, go find out what they are up to."
 msgstr "Mmh, $scout.name vai a scoprire cosa stanno facendo."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:265
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:262
 msgid "Sure."
 msgstr "Certo."
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:295
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:292
 msgid ""
 "One more step and you are dead, flea-bag. Better run if you value your life."
 msgstr ""
@@ -1093,7 +1098,7 @@ msgstr ""
 "alla vita."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:300
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:297
 msgid ""
 "Quit your boasting, mule-ears. The Chief wants to know why you’re here, "
 "instead of cowering in your dung-spattered forests."
@@ -1103,7 +1108,7 @@ msgstr ""
 "concimate."
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:305
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:302
 msgid ""
 "Watch your mouth around your betters, goblin! And you can tell your chief to "
 "hand the shamans over to us if he wants to be alive by sundown."
@@ -1112,17 +1117,17 @@ msgstr ""
 "sciamani se vuole arrivare al tramonto vivo."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:310
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:307
 msgid "What business do you high-and-mighty elves have with our shamans?"
 msgstr "Cosa c’entrano i «nobili e potenti» elfi con i nostri sciamani?"
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:315
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:312
 msgid "Our business with them is none of your concern."
 msgstr "Sono affari che non vi riguardano."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:320
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:317
 msgid ""
 "Oh, yes, it is. The shamans keep our ancient knowledge and our sacred "
 "things; they are not for the likes of you. Why do you want them anyway?"
@@ -1132,49 +1137,49 @@ msgstr ""
 "li volete, comunque?"
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:325
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:322
 msgid "Well... the humans want to... meet with them."
 msgstr "Be’... gli uomini vogliono... incontrarli."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:330
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:327
 msgid "Oh, so they paid you to come and get them, have they?"
 msgstr "Oh, dunque vi hanno pagato per venire a prenderli, è così?"
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:335
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:332
 msgid "Well..."
 msgstr "Be’..."
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:340
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:337
 msgid ""
 "So the ‘great and mighty’ elves are now nothing but a bunch of mercenaries."
 msgstr ""
 "Dunque i «grandi e potenti» elfi non sono altro che un branco di mercenari."
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:345
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:342
 msgid "KILL HIM!!"
 msgstr "UCCIDETELO!!!"
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:384
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:381
 msgid "Hahaha! If you can!"
 msgstr "Ah, ah, ah, ah! Provateci!"
 
 #. [message]: speaker=Ammon
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:414
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:411
 msgid "Blast it, he got away."
 msgstr "Maledizione, è scappato."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:419
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:416
 msgid "So, what news do you bring, $scout.name?"
 msgstr "Dunque, che notizie ci porti, $scout.name?"
 
 #. [message]: role=Scout
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:424
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:421
 msgid ""
 "The elves have been bribed by the humans to capture and deliver the shamans "
 "to them."
@@ -1183,7 +1188,7 @@ msgstr ""
 "sciamani."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:429
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:426
 msgid ""
 "Over my dead body! The shamans of the Great Council are the only people who "
 "can call up the Great Horde. If they are captured, then all the orcs on this "
@@ -1194,36 +1199,36 @@ msgstr ""
 "orchi di questo continente sarebbero certamente condannati."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:434
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:431
 msgid "I have a subtle plan, Chief."
 msgstr "Ho un piano brillante, capo."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:439
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:436
 msgid "Go on, Grüü."
 msgstr "Vai avanti, Grüü."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:444
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:441
 msgid "We go and we kill all of them. What do you think?"
 msgstr "Andiamo e li uccidiamo tutti. Cosa ne pensi?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:449
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:446
 msgid "..."
 msgstr "..."
 
-#. [unit]: id=Jetto, type=Orcish Assassin
+#. [unit]: id=Jetto, type=Orcish Slayer
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:469
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:582
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:598
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:618
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:466
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:579
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:595
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:615
 msgid "Jetto"
 msgstr "Jetto"
 
 #. [message]: speaker=Jetto
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:488
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:485
 msgid ""
 "Freedom! Many thanks, Son of the Black-Eye. I’m Jetto, master of assassins, "
 "now you can count on the assassins’ guild to help you in your quest!"
@@ -1233,12 +1238,12 @@ msgstr ""
 "assassini nelle tue missioni!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:493
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:490
 msgid "Jetto, how did you get captured by the likes of these?"
 msgstr "Jetto, come mai sei stato catturato da questi simpaticoni?"
 
 #. [message]: speaker=Jetto
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:498
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:495
 msgid ""
 "The Barag Gór Council sent me to assassinate the elvish leaders. "
 "Unfortunately, I was captured. But now I am free and the elves shall feel my "
@@ -1249,12 +1254,12 @@ msgstr ""
 "assaggeranno la mia collera!"
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:509
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:506
 msgid "At last! The siege has been broken."
 msgstr "Finalmente! L’assedio è stato rotto."
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:514
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:511
 msgid ""
 "Thank you, Son of the Black-Eye. If you hadn’t arrived when you did, I don’t "
 "know what would have happened to us."
@@ -1263,17 +1268,17 @@ msgstr ""
 "sarebbe stato il nostro destino."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:519
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:516
 msgid "No problem! It was fun, wasn’t it, Grüü?"
 msgstr "Nessun problema! È stato divertente, vero Grüü?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:524
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:521
 msgid "Hahaha! Yeah!"
 msgstr "Ah, ah, ah! Sì!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:529
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:526
 msgid ""
 "But, actually, we have come all the way from our lands to get your help."
 msgstr ""
@@ -1281,12 +1286,12 @@ msgstr ""
 "cercare aiuto."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:534
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:531
 msgid "Why? What’s wrong?"
 msgstr "Perché? Che vi è successo?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:539
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:536
 msgid ""
 "Those insolent humans have massed a huge army and attacked us. We defeated "
 "their vanguard but in the end we were forced to retreat."
@@ -1296,7 +1301,7 @@ msgstr ""
 "costretti a ritirarci."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:544
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:541
 msgid ""
 "Hmmmm, this situation is very serious. As you know by now, they have also "
 "hired these elves to attack us here."
@@ -1305,13 +1310,13 @@ msgstr ""
 "elfi per attaccarci."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:549
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:546
 msgid "Yes. It seems to me that the humans are declaring all-out war on us."
 msgstr ""
 "Sì. Mi pare che gli uomini ci abbiano dichiarato guerra su tutti i fronti."
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:554
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:551
 msgid ""
 "We must give this matter careful consideration. Come inside the city, and "
 "we’ll discuss it."
@@ -1320,19 +1325,19 @@ msgstr ""
 "discuteremo."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:584
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:581
 msgid ""
 "Son of the Black-Eye! Could I ask for my release from this blighted cage?"
 msgstr ""
 "Figlio di Occhionero! Ti prego! Pupo liberami da questa gabbia arrugginita?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:589
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:586
 msgid "How did you get captured by the likes of these?"
 msgstr "Come sei stato catturato da questi simpaticoni?"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:600
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:597
 msgid ""
 "The Barag Gór Council sent me to assassinate the elvish leaders. "
 "Unfortunately, I was captured."
@@ -1341,12 +1346,12 @@ msgstr ""
 "elfi. Purtroppo, sono stato catturato."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:605
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:602
 msgid "Fine, someone go release him."
 msgstr "Bene, liberatelo."
 
 #. [message]: speaker=Jetto
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:637
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/04_The_Siege_of_Barag_Gor.cfg:634
 msgid ""
 "Freedom! Many thanks, Son of the Black-Eye. I’m Jetto, master of assassins, "
 "now you can count on my assassins to help you in your quest!"
@@ -1361,24 +1366,24 @@ msgid "To the Harbor of Tirigaz"
 msgstr "Al porto di Tirigaz"
 
 #. [side]: type=Lich, id=Na-Mana
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:80
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:83
 msgid "Na-Mana"
 msgstr "Na-Mana"
 
 #. [side]: type=Lich, id=Na-Mana
 #. [side]: type=Death Knight, id=Ma-Rana
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:83
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:112
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:86
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:115
 msgid "Undead"
 msgstr "Non-morto"
 
 #. [side]: type=Death Knight, id=Ma-Rana
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:109
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:112
 msgid "Ma-Rana"
 msgstr "Ma-Rana"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:126
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:129
 msgid ""
 "Kapou’e and the shamans rested and discussed the matter for three days. It "
 "was finally decided that it might be necessary to call up the Great Horde to "
@@ -1391,7 +1396,7 @@ msgstr ""
 "Tuttavia, per farlo si sarebbe dovuto radunare il Gran Consiglio al completo."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:132
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:135
 msgid ""
 "Since it was now obvious that the humans were going to try their best to "
 "prevent that by capturing or killing the shamans, Kapou’e was requested to "
@@ -1404,7 +1409,7 @@ msgstr ""
 "Consiglio."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:138
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:141
 msgid ""
 "Leaving most of his people at Barag Gór, Kapou’e, accompanied by the shamans "
 "and his warriors, set off to Tirigaz."
@@ -1413,7 +1418,7 @@ msgstr ""
 "sciamani e dai suoi guerrieri, si diresse a Tirigaz."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:186
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:189
 msgid ""
 "A couple of days into their journey, the party halted to rest for the night."
 msgstr ""
@@ -1421,24 +1426,24 @@ msgstr ""
 "notte."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:192
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:195
 msgid "Ahhh, I’m so tired. It was a good idea to halt in such a quiet place."
 msgstr ""
 "Ahhh, sono così stanco. È stata una buona idea fermarci in un posto così "
 "tranquillo."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:196
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:199
 msgid "It is too quiet. Just plain boring."
 msgstr "È troppo tranquillo. Solo noia piatta."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:200
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:203
 msgid "Shut up, I just heard something."
 msgstr "Zitto, ho sentito qualcosa."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:204
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:207
 msgid ""
 "You’re right. I can see something is moving in these hills. Looks like there "
 "are undead there."
@@ -1447,22 +1452,22 @@ msgstr ""
 "siano dei non-morti qua."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:225
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:228
 msgid "Excellent! It is time for exercise!"
 msgstr "Eccellente! È ora di fare un po’ di esercizio!"
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:230
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:233
 msgid "Uh... I don’t think so. Let’s get out of here!"
 msgstr "Ah... non credo. Forza, fuori di qua!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:235
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:238
 msgid "No way! Grüü want to crush some undead."
 msgstr "No e poi no! Grüü vuole spiaccicare qualche non-morto."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:240
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:243
 msgid ""
 "Grüü is right. It is not wise to let these undead remain here, cutting off "
 "our supply lines and path of retreat. In these days of turmoil, we don’t "
@@ -1474,12 +1479,12 @@ msgstr ""
 "lasciarci nessuna minaccia alle spalle."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:245
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:248
 msgid "But..."
 msgstr "Ma..."
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:250
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:253
 msgid ""
 "Hush, Vraurk, we must trust the Son of the Black-Eye in these matters, for "
 "he is far more cunning in them than we are."
@@ -1488,44 +1493,44 @@ msgstr ""
 "queste situazioni è molto più esperto di noi."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:255
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:258
 msgid "That’s right, let’s go!"
 msgstr "È vero, forza!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:269
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:274
 msgid "Hmmm, what a neat bottle! What is it?"
 msgstr "Hmmmm, che bottiglia linda! Che cos’è?"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:273
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:278
 msgid "It is written H.O.L.Y W.A.T.E.R"
 msgstr "C’è scritto A.C.Q.U.A S.A.N.T.A"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:277
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:282
 msgid "I’m thirsty... <i>Gulp gulp</i>"
 msgstr "Ho sete... <i>Gulp gulp</i>"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:282
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:287
 msgid "Ahhh, that was yummy!"
 msgstr "Ahh, era buona!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:296
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:301
 msgid "The day is coming, these night creatures will soon return to the pit."
 msgstr ""
 "Sta arrivando il giorno, queste creature notturne presto torneranno nel loro "
 "abisso."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:300
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:305
 msgid "Grüü, are you forgetting we are also night creatures?"
 msgstr "Grüü, hai dimenticato che anche noi siamo creature notturne?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:304
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/05_To_the_Harbor_of_Tirigaz.cfg:309
 msgid "Err... well..."
 msgstr "Err... già..."
 
@@ -1639,28 +1644,34 @@ msgstr "Gli sciamani sono al sicuro?"
 msgid ""
 "When we realized that there was no way we could hold the humans off, we sent "
 "them east to a place near the Mourned Hills along with most of our women and "
-"children. The rest of us remained here to buy them some time."
+"children. The majority of our grunts and archers went with them to ensure "
+"their safety. The rest of us remained here to buy them some time. It has "
+"been three days since their evacuation."
 msgstr ""
 "Quando ci siamo resi conto che non saremmo riusciti a respingere gli uomini, "
-"li abbiamo mandati a est presso alle Colline Luttuose con la maggior parte "
-"delle nostre donne e bambini. Il resto di noi è rimasto qui per guadagnare "
-"un po’ di tempo."
+"li abbiamo mandati a est in un luogo nei pressi delle Colline Luttuose, "
+"insieme alla la maggior parte delle nostre donne e bambini. La maggior parte "
+"delle nostre reclute ed arcieri è andata con loro per garantire la loro "
+"sicurezza, il resto dei nostri è rimasto qui per guadagnare un po’ di tempo. "
+"Sono passati tre giorni dalla loro evacuazione."
 
 #. [message]: speaker=Kapou'e
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:243
 msgid ""
 "Wise decision. We have actually come to speak to the shamans, but while we "
-"are here we must help you out of this scrape. Grüü, hold them while I run to "
-"the keep and organize our forces to counterattack. We can’t defeat them by "
-"sea without ships, but we can destroy the foothold they have gained on the "
-"land."
+"are here we must help you out of this scrape. Grüü, fight the humans if you "
+"must, but don’t be reckless. Getting me to the Tirigaz keep so I can rally "
+"our forces for the counterattack must be our first priority. And, I need you "
+"to stay alive. We can’t defeat them by sea without ships, but we can destroy "
+"the foothold they have gained on the land."
 msgstr ""
-"Saggia decisione. Noi in realtà siamo venuti per parlare agli sciamani ma, "
-"già che siamo qui, dobbiamo aiutarvi a togliervi d’impiccio. Grüü, "
-"trattienili mentre io corro alla fortezza e organizzo le forze per un "
-"contrattacco. Anche se non possiamo sconfiggerli sul mare senza una forza "
-"navale, possiamo respingere la testa di ponte che si sono guadagnati sulla "
-"terraferma."
+"Saggia decisione. Noi in realtà siamo venuti per parlare agli sciamani ma "
+"già che siamo qui, dobbiamo aiutarvi a togliervi d’impiccio. Grüü, trattieni "
+"gli umani il più a lungo possibile, ma non essere avventato. Fammi arrivare "
+"alla fortezza di Tirigaz in modo da organizzare le nostre forze per un "
+"contrattacco. Inoltre, ho bisogno che tu rimanga in vita. Anche se non "
+"possiamo sconfiggerli sul mare senza una forza navale, possiamo respingere "
+"la testa di ponte hanno attestato sulla terraferma."
 
 #. [message]: speaker=Grüü
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:248
@@ -1711,8 +1722,19 @@ msgstr ""
 "sarebbero state sconfitte, hanno mandato gli sciamani verso le Colline "
 "Luttuose. Se vogliamo incontrarli, dovremo andargli dietro."
 
-#. [message]: speaker=Pirk
+#. [message]: speaker=Kapou'e
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:395
+msgid ""
+"They most probably took the route through the foothills. The journey is time "
+"consuming but much safer compared to the direct route through the Desert of "
+"Death."
+msgstr ""
+"Molto probabilmente hanno imboccato la strada attraverso le colline. Il "
+"viaggio richiede molto tempo ma è molto più sicuro rispetto alla via diretta "
+"attraverso il Deserto della Morte."
+
+#. [message]: speaker=Pirk
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:399
 msgid ""
 "Oh, great. That means we have to cross the Desert of Death which is full of "
 "poisonous giant scorpions and human outlaws. And bypassing it would take too "
@@ -1725,7 +1747,7 @@ msgstr ""
 "dovremo attraversare la Foresta Silenziosa!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:399
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:403
 msgid ""
 "Well, we have no choice... I’ve never tasted scorpions but I am sure they "
 "are good. This journey will be fun."
@@ -1736,7 +1758,7 @@ msgstr ""
 #. [scenario]: id=07_The_Desert_of_Death
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:4
 msgid "The Desert of Death"
-msgstr "Il deserto della morte"
+msgstr "Il Deserto della Morte"
 
 #. [objective]: condition=win
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:20
@@ -1763,28 +1785,28 @@ msgstr "Ar-Dant"
 #. [side]: type=Orcish Warlord, id=Shan Taum
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:88
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:98
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:106
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:134
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:75
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:133
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:157
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:173
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:86
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:106
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:81
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:95
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:121
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:140
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:158
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:176
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:119
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:147
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:80
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:143
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:170
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:186
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:84
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:104
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:82
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:96
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:122
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:141
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:159
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:177
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:92
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:86
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:131
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:85
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:130
 msgid "Villains"
 msgstr "I cattivi"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:114
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:118
 msgid ""
 "Resting during the day and doing most of their marching by night, the party "
 "moved steadily through the sand for two days."
@@ -1793,7 +1815,7 @@ msgstr ""
 "attraverso le sabbie per due giorni."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:120
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:124
 msgid ""
 "The heat of the day and the chill of the night wore heavily on the orcs. "
 "Fortunately, they didn’t encounter any giant scorpions, but neither did they "
@@ -1804,7 +1826,7 @@ msgstr ""
 "neppure acqua né cibo."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:126
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:130
 msgid ""
 "By the dawn of the third day the party was hungry, tired and weary, but "
 "according to their map, a good-sized oasis was not far away."
@@ -1813,7 +1835,7 @@ msgstr ""
 "secondo la loro mappa una grossa oasi non era troppo lontana."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:132
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:136
 msgid ""
 "Just then, however, a strong wind began to blow. It rapidly increased in "
 "fury, whipping hot sand up all around them. They could see little further "
@@ -1826,12 +1848,12 @@ msgstr ""
 "sepolto vivo."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:161
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:165
 msgid "Ack! This blasted sand!"
 msgstr "Ach! Maledetta sabbia!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:166
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:170
 msgid ""
 "I’m hungry and we found no giant scorpion yet. I’m sure it would be tasty."
 msgstr ""
@@ -1839,7 +1861,7 @@ msgstr ""
 "che sarebbero deliziosi."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:170
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:174
 msgid ""
 "I hope we won’t find one! They are terrible armored beasts; your hammer "
 "would be useless against their heavy shells."
@@ -1848,7 +1870,7 @@ msgstr ""
 "clava da troll sarebbe inutile contro il loro spesso guscio."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:174
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:178
 msgid ""
 "I’ve been told the best way to defeat them is to attack their eyes with "
 "sharp blades, set them afire, or pierce them with arrows. But I hope too we "
@@ -1859,7 +1881,7 @@ msgstr ""
 "incontrarli."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:178
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:182
 msgid ""
 "I wouldn’t worry about the scorpions right now, I would worry about getting "
 "out of this sandstorm! These things can last for weeks, and if we aren’t "
@@ -1870,22 +1892,22 @@ msgstr ""
 "sepolti vivi dalla sabbia, moriremo di fame e di sete."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:182
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:186
 msgid "Hurry then, break camp, we must get to the oasis!"
 msgstr "Presto, muoviamoci, dobbiamo raggiungere l’oasi!"
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:187
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:191
 msgid "What?! Through all this chaos?!"
 msgstr "Cosa?! In mezzo a questo caos?!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:192
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:196
 msgid "We don’t have any other choice. If we remain here, we’ll die."
 msgstr "Non abbiamo altra scelta. Se rimaniamo qui, moriremo di sicuro."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:216
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:220
 msgid ""
 "Finally we’ve done it! Now let’s wait out this sandstorm, resupply and get "
 "some rest before we continue on our journey."
@@ -1894,80 +1916,80 @@ msgstr ""
 "finisca, riforniamoci e riprendiamo le forze prima di riprendere il viaggio."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:284
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:288
 msgid "There you go, Grüü, there is your giant scorpion!"
 msgstr "Eccolo, Grüü, il tuo scorpione gigante!"
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:289
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:293
 msgid "Oh great, perfect timing."
 msgstr "Magnifico, perfetto tempismo."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:294
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:298
 msgid "Yeah, I am really hungry."
 msgstr "Sì, sono veramente affamato."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:299
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:303
 msgid "That is not what I meant!"
 msgstr "Non è quello che intendevo!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:316
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:320
 msgid "Ahh, finally! Lunchtime!"
 msgstr "Ahh, finalmente! È ora di cena!"
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:321
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:325
 msgid "You trolls are just sick!"
 msgstr "Voi troll siete proprio malati!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:326
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:330
 msgid "<i>Yuck</i>! Disgusting! These things taste horrible!"
 msgstr "<i>YUCK</i>! Disgustoso! Questa roba ha un gusto orribile!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:331
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:335
 msgid ""
 "I don’t know if you should have eaten that, Grüü, you don’t look so good."
 msgstr "Non so se avresti dovuto mangiarla, Grüü, non ha un bell’aspetto."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:336
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:340
 msgid "Ugh... I feel sick."
 msgstr "Urg... mi sento male."
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:341
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:345
 msgid "Hmmm, it seems that scorpions are poisonous."
 msgstr "Uhm, sembra che questi scorpioni siano velenosi."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:346
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:350
 msgid "But what about Grüü?"
 msgstr "E Grüü?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:351
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:355
 msgid ""
 "Ahh, he will be fine in a few minutes. He is a troll, after all. Right, Grüü?"
 msgstr "Ah, starà bene tra pochi minuti. Dopo tutto è un troll. Giusto, Grüü?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:356
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:360
 msgid "(<i>Puke</i>)"
 msgstr "(<i>Vomita</i>)"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:404
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:408
 msgid ""
 "Hold it right there! This oasis is ours! Begone or you all will be killed!"
 msgstr "Fermi là! Quest’oasi non vi appartiene! Andatevene o sarete uccisi!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:409
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:413
 msgid ""
 "Look, fool, we are in the middle of a sandstorm, and we are almost "
 "completely out of food and water. There is no way we can keep going without "
@@ -1977,17 +1999,17 @@ msgstr ""
 "senza cibo. Non possiamo proseguire senza fermarci prima all’oasi."
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:414
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:418
 msgid "I don’t care, get lost!"
 msgstr "Non me ne frega niente, andatevene!"
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:419
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:423
 msgid "It’s no use reasoning with them, Kapou’e, they aren’t going to listen."
 msgstr "È inutile tentare di discutere con loro, Kapou’e, non ci ascolteranno."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:424
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:428
 msgid ""
 "Yeah, I can see that. Well, I guess we have to clean these rabble out of "
 "here."
@@ -1995,22 +2017,22 @@ msgstr ""
 "Già, lo vedo. Be’, penso che dovremo spazzare questa marmaglia via da qui."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:460
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:464
 msgid "... Food...!"
 msgstr "...cibo...!"
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:465
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:469
 msgid "... Water...!"
 msgstr "...acqua...!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:470
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:474
 msgid "... Come... on..., people...! We have... to... keep... going..."
 msgstr "...Coraggio... gente... do... dobbiamo... andare... avanti..."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:475
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/07_The_Desert_of_Death.cfg:479
 msgid "... Can’t... The... heat... is... too... much..."
 msgstr "...non ...non ce la faccio... fa... troppo... caldo..."
 
@@ -2302,7 +2324,7 @@ msgstr "Sconfiggi Shan Taum"
 #. [unit]: type=Orcish Warlord, id=Shan Taum
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:60
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:145
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:124
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:123
 msgid "Shan Taum"
 msgstr "Shan Taum"
 
@@ -2334,7 +2356,7 @@ msgstr ""
 #. [message]: speaker=Grüü
 #. [message]: role=cannonfodder
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:112
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:290
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:303
 msgid "Why?"
 msgstr "Perché?"
 
@@ -2365,7 +2387,7 @@ msgstr ""
 "Aspetta, Shan Taum. Cerchiamo il Gran Consiglio, non una discussione con te."
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:136
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:135
 msgid ""
 "Bwahaha! You are nothing! Where is your land? You became a beggar. You are "
 "as pathetic as your father!"
@@ -2374,7 +2396,7 @@ msgstr ""
 "mendicante. Sei patetico come tuo padre!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:141
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:140
 msgid ""
 "How can you talk that way about my father, you miserable coward?! I’ll make "
 "a mug from your skull!"
@@ -2383,33 +2405,33 @@ msgstr ""
 "il tuo teschio!"
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:145
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:144
 msgid "Really? What would you drink with it? Mint cordial?"
 msgstr "Davvero? E cosa ci berrai? Un cordiale alla menta?"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:150
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:149
 msgid ""
 "Exasperated, Kapou’e launched an attack on his fellow orc Shan Taum the Smug."
 msgstr "Esasperato, Kapou’e lanciò un attacco contro Shan Taum il presuntuoso."
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:157
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:156
 msgid "Fabstep"
 msgstr "Fabstep"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:158
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:157
 msgid "Klebar"
 msgstr "Klebar"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:159
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:158
 msgid "Echarp"
 msgstr "Echarp"
 
 #. [message]: speaker=Echarp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:162
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:161
 msgid ""
 "What is this? Are you mad?! Humans are to besiege our fortress at Prestim "
 "and you are fighting each other?!"
@@ -2418,12 +2440,12 @@ msgstr ""
 "fortezze a Prestim e vi mettete a litigare tra di voi?!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:167
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:165
 msgid "Well, ermmm..."
 msgstr "Ehmmm...."
 
 #. [message]: speaker=Echarp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:171
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:169
 msgid ""
 "Kapou’e, rumors tell of you making a long trip to seek assistance from us, "
 "and escorting Pirk, Gork and Vraurk. The Council is grateful for that."
@@ -2433,17 +2455,17 @@ msgstr ""
 "riconoscente."
 
 #. [message]: speaker=Fabstep
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:175
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:173
 msgid "I know what you want from us but I’m afraid we can’t help you."
 msgstr "So che cosa cerchi da noi ma ho paura che non possiamo aiutarti."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:179
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:177
 msgid "But my people..."
 msgstr "Ma la mia gente..."
 
 #. [message]: speaker=Echarp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:183
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:181
 msgid ""
 "You don’t understand. Orcs have been divided for ages. The only one who gave "
 "us some unity was your father, Black-Eye Karun. When we heard rumors of your "
@@ -2454,7 +2476,7 @@ msgstr ""
 "delle tue imprese, abbiamo capito che sei valoroso come tuo padre."
 
 #. [message]: speaker=Vraurk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:187
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:185
 msgid ""
 "This is true. Now we are pressed from all sides by humans and elves; we need "
 "a leader that can unite all banners. This one is <i>you</i>!"
@@ -2464,17 +2486,17 @@ msgstr ""
 "sei <i>TU</i>!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:191
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:189
 msgid "Thank you."
 msgstr "Grazie."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:195
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:193
 msgid "Did you hear? There is a battle waiting for us at Prestim!"
 msgstr "Non hai sentito? C’è una battaglia che ci aspetta a Prestim!"
 
 #. [message]: speaker=Echarp
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:199
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:197
 msgid ""
 "Kapou’e, if Prestim falls, humans will have a strong bridgehead on this side "
 "of the river and your people won’t be safe. You are the only one that can "
@@ -2485,7 +2507,7 @@ msgstr ""
 "l’unico che può aiutarci a difendere Prestim!"
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:203
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:201
 msgid ""
 "Go defend Prestim, Kapou’e. In the meantime, now that the Council is "
 "complete again, we will decide. We may have to form the Great Horde again "
@@ -2496,7 +2518,7 @@ msgstr ""
 "la Grande Orda e dartene il comando."
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:248
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/09_Shan_Taum_the_Smug.cfg:246
 msgid "Nooo! Don’t kill me, I surrender to you, little earthworm."
 msgstr "Nooo! Non uccidermi, mi arrendo a te, vermiciattolo."
 
@@ -2507,51 +2529,56 @@ msgstr "Salvare Inarix"
 
 #. [objective]: condition=win
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:31
-msgid "Wait for Inarix’s arrival from the south on turn 4"
-msgstr "Attendi l’arrivo di Inarix da sud durante il quarto turno"
-
-#. [objective]: condition=win
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:41
 msgid "Destroy the southern part of the bridge"
 msgstr "Distruggi la parte meridionale del ponte"
 
 #. [objective]: condition=win
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:45
-msgid ""
-"In order to recruit saurians later on, bring Inarix and at least four "
-"saurians to safety"
-msgstr ""
-"Per poter reclutare in futuro i sauri, porta al sicuro Inarix e almeno "
-"quattro sauri"
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:35
+msgid "Wait for Inarix’s arrival from the south on turn 4"
+msgstr "Attendi l’arrivo di Inarix da sud durante il quarto turno"
+
+#. [objective]: condition=win
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:48
+msgid "Escort Inarix and at least four saurians to Prestim."
+msgstr "Scorta Inarix e almeno quattro sauri a Prestim."
 
 #. [note]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:65
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:75
 msgid "Whoever detonates the bridge will die."
 msgstr "Nota: chi fa detonare la carica morirà."
 
+#. [note]
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:78
+msgid ""
+"In order to recruit saurians later on, bring Inarix and at least four "
+"saurians to safety."
+msgstr ""
+"Per poter reclutare in futuro i sauri, porta al sicuro Inarix e almeno "
+"quattro sauri."
+
 #. [side]: type=Elvish Champion, id=Thelarion
 #. [unit]: type=Elvish Champion, id=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:88
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:101
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:63
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:189
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:134
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:190
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:135
 msgid "Thelarion"
 msgstr "Thelarion"
 
 #. [side]: type=Dwarvish Steelclad, id=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:117
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:85
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:76
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:130
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:90
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:77
 msgid "Darstang"
 msgstr "Darstang"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:146
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:159
 msgid "Plonk"
 msgstr "Plonk"
 
 #. [message]: speaker=Plonk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:192
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:205
 msgid ""
 "Reinforcements, at last! Whoever you are, you are welcome in Prestim! The "
 "fortified bridge over the River Bork was taken this morning by a small "
@@ -2563,12 +2590,12 @@ msgstr ""
 "successo."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:196
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:209
 msgid "Ah! They are no match against my hammer."
 msgstr "Ah! Non hanno speranze contro il mio martello."
 
 #. [message]: speaker=Plonk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:200
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:213
 msgid ""
 "There is worse; our scouts report that our saurian allies led by Inarix are "
 "still trapped on the other side of the river some miles away. They won’t be "
@@ -2579,7 +2606,7 @@ msgstr ""
 "alcune miglia di distanza. Non riusciranno ad attraversare il fiume."
 
 #. [message]: speaker=Plonk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:204
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:217
 msgid ""
 "Elves and dwarves have joined humans against us and have set up camp nearby. "
 "Humans will arrive soon. We must destroy the southern bridge on the river."
@@ -2589,7 +2616,7 @@ msgstr ""
 "distruggere il ponte a sud."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:208
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:221
 msgid ""
 "If Inarix falls prey to those humans, then we won’t be able to count on "
 "their help in this struggle. We must do something!"
@@ -2598,18 +2625,18 @@ msgstr ""
 "aiuto in questa contesa. Dobbiamo fare qualcosa!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:213
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:226
 msgid "I know what we must do. Kill elves and help Inarix cross."
 msgstr ""
 "So cosa dobbiamo fare. Uccidere gli elfi e aiutare Inarix ad attraversare."
 
 #. [message]: speaker=Plonk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:217
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:230
 msgid "It won’t be that easy! Our enemies are well entrenched."
 msgstr "Non sarà facile! i nostri nemici si sono fortificati bene."
 
 #. [message]: speaker=Plonk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:221
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:234
 msgid ""
 "We can capture the southern bridge and keep it open for the saurians. When "
 "the bulk of them have crossed, someone needs to go and light the barrel of "
@@ -2622,7 +2649,7 @@ msgstr ""
 "guerriero intrappolato sul ponte o sull’altra sponda del fiume morirà!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:228
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:241
 msgid ""
 "Hey look, that tribe of orcs that destroyed my enclave in the Silent Forest "
 "have reinforced Prestim. It is time to avenge the death of our fallen kin my "
@@ -2633,7 +2660,7 @@ msgstr ""
 "morte dei nostri compagni caduti, amici – prendiamoli!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:232
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:245
 msgid ""
 "Ahhh, it’s ‘the Prince’ from the Silent Forest. Unfortunately, I don’t think "
 "we can deal with him now, we have to focus on saving Inarix."
@@ -2643,12 +2670,12 @@ msgstr ""
 "Inarix."
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:239
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:252
 msgid "Inarix"
 msgstr "Inarix"
 
 #. [message]: speaker=Inarix
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:258
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:271
 msgid ""
 "Hurry-hurry, friends. Lanbec’h and his kind are right on our tails, we must "
 "reach Prestim quickly."
@@ -2657,91 +2684,91 @@ msgstr ""
 "sbrigarci."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:341
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:358
 msgid "Bah! I’m not going to blow myself to bits!"
 msgstr "Bah! Non mi farò saltare in aria da solo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:359
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:376
 msgid "Grüü, stay away from that thing! I still have a use for you!"
 msgstr "Grüü, stai alla larga da quella roba! Mi sevi ancora!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:365
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:382
 msgid "Uh... Fine, Chief!"
 msgstr "Uh... Bene, capo!"
 
 #. [message]: speaker=Inarix
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:383
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:400
 msgid "I’m not going to do it!"
 msgstr "Non lo farò!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:412
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:429
 msgid "Get away from there you idiot, I’m still over here!"
 msgstr "Vattene da lì, idiota, sono ancora qui!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:427
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:444
 msgid "Hey, don’t light it up, I’m not safe!"
 msgstr "Ehi, non accenderla, non sono al sicuro!"
 
 #. [message]: speaker=Grüü
 #. To "blow up" means "to make something explode".
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:451
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:468
 msgid "Chief, we can’t be blowing up the bridge before Inarix is here, can we?"
 msgstr ""
 "Capo, non possiamo far saltare il ponte prima che Inarix sia qui, vero?"
 
 #. [then]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:463
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:480
 msgid ""
 "Chief, Inarix hasn’t yet made it across! Are you really sure you want to do "
 "this?"
 msgstr "Capo, Inarix non ha ancora attraversato! Sei sicuro di volerlo fare?"
 
 #. [else]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:467
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:484
 msgid "I’m ready, Chief!"
 msgstr "Sono pronto, capo!"
 
 #. [option]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:476
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:493
 msgid "Let her blow!"
 msgstr "Fatela saltare!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:481
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:498
 msgid "Bye bye, $unit.name|!"
 msgstr "Addio, $unit.name|!"
 
 #. [message]: speaker=Inarix
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:493
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:510
 msgid "Damn you, Son of the Black-Eye! You’ll pay for this!"
 msgstr "Maledetto figlio di Occhionero! Me la pagherai per questo!"
 
 #. [message]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:507
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:524
 msgid "No, wait!"
 msgstr "No, aspetta!"
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:514
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:531
 msgid "Aaaaaaaargh!"
 msgstr "Aaaaaaargh!"
 
 #. [option]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:530
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:547
 msgid "Wait a moment."
 msgstr "Aspetta un attimo."
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:535
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:552
 msgid "<i>Phew!</i>"
 msgstr "<i>Phew!</i>"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:592
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:612
 msgid ""
 "Blast it! The saurians have had too many casualties in order for them to be "
 "of any real help to us. We won’t be able to recruit them in the future."
@@ -2750,7 +2777,7 @@ msgstr ""
 "davvero d’aiuto. In futuro non ne potremo più reclutare."
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:638
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:658
 msgid ""
 "This isn’t working. Mobilize all our troops and send these creatures back to "
 "hell."
@@ -2759,7 +2786,7 @@ msgstr ""
 "all’attacco e rispedire queste creature all’inferno."
 
 #. [message]: speaker=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:642
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:662
 msgid "It won’t be said that Elves were braver than us, everyone attack!"
 msgstr ""
 "Non vorrei mai che si dicesse che gli elfi sono più valorosi di noi, "
@@ -2768,26 +2795,26 @@ msgstr ""
 #. [unit]: type=General, id=Earl Lanbec'h
 #. [side]: type=General, id=Earl Lanbec'h
 #. [side]: type=Grand Marshal, id=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:661
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:691
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:144
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:681
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:711
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:154
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:86
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:80
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:79
 msgid "Earl Lanbec’h"
 msgstr "Conte Lanbec’h"
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:677
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:697
 msgid "At them! Rip them to the last!"
 msgstr "Attaccateli! Facciamoli a pezzi, una volta per tutte!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:681
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:701
 msgid "It is too late, we are defeated."
 msgstr "È troppo tardi, ci hanno sconfitto."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:701
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:721
 msgid ""
 "So, the elves and dwarves failed to take the fortress and the beasts were "
 "able to muster a defense. No matter. Once the vanguard of my army arrives, I "
@@ -2799,12 +2826,12 @@ msgstr ""
 "loro pietosa fortezza."
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:741
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:761
 msgid "The green earth will curse you for this..."
 msgstr "La terra verde ti maledirà per questo..."
 
 #. [message]: speaker=unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:753
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:773
 msgid "Curse you, foul orc!"
 msgstr "Sii maledetto, orco malvagio!"
 
@@ -2827,28 +2854,28 @@ msgstr ""
 "Non controlli tutti i villaggi sul lato nord del fiume al termine dei turni"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:233
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:246
 msgid "Telamir"
 msgstr "Telamir"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:234
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:247
 msgid "Angthur"
 msgstr "Angthur"
 
 #. [message]: role=cannonfodder
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:255
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:268
 msgid "So here we are, and they are preparing to assault."
 msgstr "Eccoci qua, si stanno preparando ad assaltarci."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:260
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:273
 msgid "Prestim’s walls are rock-hard, they’ll waste themselves on them."
 msgstr ""
 "Le mura di Prestim sono di dura pietra, non riusciranno mai ad abbatterle."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:265
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:278
 msgid ""
 "I’m not that sure. Every fortress has its own weakness. Prestim’s walls are "
 "strong but long, and it is difficult to defend them from many directions at "
@@ -2864,7 +2891,7 @@ msgstr ""
 "questo."
 
 #. [message]: role=cannonfodder
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:270
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:283
 msgid ""
 "We’ve received messengers from the Council, saying that they are gathering "
 "tribes into the Great Horde."
@@ -2873,17 +2900,17 @@ msgstr ""
 "tribù per formare di nuovo la Grande Orda."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:275
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:288
 msgid "Great! When do they arrive?"
 msgstr "Ottimo! Quando arriveranno?"
 
 #. [message]: role=cannonfodder
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:280
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:293
 msgid "In four days. I fear it will be too late."
 msgstr "Fra quattro giorni. Ho paura che sarà troppo tardi."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:285
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:298
 msgid ""
 "Fool! We can hold that long. But we have to have Prestim firmly in control "
 "when the shamans arrive with the Great Horde. We can’t let the humans "
@@ -2895,7 +2922,7 @@ msgstr ""
 "da questo lato del fiume..."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:295
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:308
 msgid ""
 "... because if we cannot decisively beat these humans, the other tribes "
 "won’t think us strong enough to lead them. Each chieftain will try to claim "
@@ -2908,42 +2935,42 @@ msgstr ""
 "facilmente a penetrare le nostre difese."
 
 #. [message]: role=cannonfodder
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:300
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:313
 msgid "Great."
 msgstr "Ottimo."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:379
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:392
 msgid "Look, the humans are boarding a ship!"
 msgstr "Guardate! Gli umani stanno attrezzando una nave!"
 
 #. [message]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:900
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:913
 msgid "Charge!"
 msgstr "Carica!"
 
 #. [message]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:909
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:922
 msgid "Get them!"
 msgstr "Prendeteli!"
 
 #. [unit]: type=Merman Warrior, id=Plouf
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1042
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1055
 msgid "Plouf"
 msgstr "Plouf"
 
 #. [message]: speaker=Plouf
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1053
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1066
 msgid "We arrive to honor our alliance, Earl Lanbec’h."
 msgstr "Siamo giunti per onorare l’alleanza, conte Lanbec’h."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1058
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1071
 msgid "Curses! They have fish-men on their side."
 msgstr "Ah, maledizione! Hanno gli uomini pesce dalla loro parte."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1141
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1154
 msgid ""
 "The Great Horde is almost here! Drive them out of our villages <b>now</b>!"
 msgstr ""
@@ -2951,12 +2978,12 @@ msgstr ""
 "<b>adesso</b>!"
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1178
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1191
 msgid "Here we are!"
 msgstr "Siamo qui!"
 
 #. [message]: role=greathordewarlord1
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1183
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1196
 msgid ""
 "What’s this? This weakling has let humans enter Prestim? I will lead the "
 "horde and push them to the river!"
@@ -2965,7 +2992,7 @@ msgstr ""
 "Prestim? Guiderò io l’orda e ricaccerò gli umani in mezzo al fiume!"
 
 #. [message]: role=greathordewarlord2
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1189
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1202
 msgid ""
 "Bah! I’m the only one strong enough to drive out the humans! The Great Horde "
 "follows me!"
@@ -2974,7 +3001,7 @@ msgstr ""
 "mi segua!"
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1195
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1208
 msgid ""
 "Look at that, the stupid orcs are starting to fight amongst themselves! "
 "Now’s our chance, everyone attack!"
@@ -2983,24 +3010,24 @@ msgstr ""
 "loro! Adesso è il nostro momento, tutti all’attacco!"
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1206
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1219
 msgid "Here we are! Hold on Prestim, we will help you push them to the river!"
 msgstr "Eccoci! Difendete Prestim, noi proveremo a ricacciarli nel fiume!"
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1211
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1224
 msgid "They are too numerous now, RETREAT!"
 msgstr "Adesso sono troppi, RITIRATA!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1233
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1246
 msgid ""
 "The Great Horde at last! I was beginning to think they would never come."
 msgstr ""
 "Finalmente la Grande Orda! Iniziavo a pensare che non sarebbero mai arrivati."
 
 #. [message]: speaker=Gork
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1238
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1251
 msgid ""
 "Your defense of Prestim was heroic, facing such opposition surely undermined "
 "the morale of the humans. Now they are retreating to their fortresses and "
@@ -3011,7 +3038,7 @@ msgstr ""
 "fortezze e non ne usciranno presto."
 
 #. [message]: speaker=Pirk
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1243
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/11_Clash_of_Armies.cfg:1256
 msgid ""
 "It is now time to show them who we are and to lead the Great Horde in "
 "pursuit. We will not rest until we destroy Earl Lanbec’h. Smite, stab, slay!"
@@ -3027,32 +3054,32 @@ msgstr "Resa dei conti"
 
 #. [objective]: condition=lose
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:33
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:31
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:33
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:32
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:34
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:34
 msgid "Death of Al’Brock"
 msgstr "Morte di Al’Brock"
 
 #. [objective]: condition=lose
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:37
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:35
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:37
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:36
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:38
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:38
 msgid "Death of Flar’Tar"
 msgstr "Morte di Flar’Tar"
 
 #. [side]: type=General, id=Arthain
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:80
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:78
 msgid "Arthain"
 msgstr "Arturo"
 
 #. [side]: type=Lieutenant, id=Hanak
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:101
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:99
 msgid "Hanak"
 msgstr "Hanak"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:120
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:118
 msgid ""
 "With the arrival of the Great Horde, and the humans having retreated, the "
 "united orcish forces held a council of war."
@@ -3061,7 +3088,7 @@ msgstr ""
 "degli orchi tennero un consiglio di guerra."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:126
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:124
 msgid ""
 "After a fair amount of squabbling — for some of the older warlords were "
 "reluctant to let this young upstart lead them — and a few consequent "
@@ -3073,7 +3100,7 @@ msgstr ""
 "dell’orda."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:132
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:130
 msgid ""
 "Riders were dispatched in all directions to gather intelligence and to "
 "pinpoint the exact locations of hostile forces."
@@ -3082,7 +3109,7 @@ msgstr ""
 "informazioni e individuare l’esatta posizione delle forze ostili."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:138
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:136
 msgid ""
 "The horde was then split into two forces. On the advice of the shamans, "
 "Kapou’e placed one force under the leadership of Shan Taum the Smug, who — "
@@ -3099,7 +3126,7 @@ msgstr ""
 "territorio degli orchi."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:145
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:142
 msgid ""
 "Kapou’e sent the shamans, Pirk, Gork and Vraurk back to Borstep — a city "
 "just north of the Mourned Hills — to organize any remaining orcish forces as "
@@ -3110,7 +3137,7 @@ msgstr ""
 "contemporaneamente creare un deposito di armi e rifornimenti."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:151
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:148
 msgid ""
 "Kapou’e himself — desiring to settle this business once and for all — led "
 "his remaining forces to Dorest, the human city due southeast of Prestim, to "
@@ -3121,7 +3148,7 @@ msgstr ""
 "dove si era ritirato il conte Lanbec’h."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:226
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:223
 msgid ""
 "Earl Lanbec’h, you slimy coward, come out and face me if you have the guts!"
 msgstr ""
@@ -3129,7 +3156,7 @@ msgstr ""
 "coraggio!"
 
 #. [message]: speaker=Arthain
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:232
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:229
 msgid ""
 "Sorry there, old chap. You’re deemed too insignificant for the likes of the "
 "Earl to deal with. He’s left that pleasure to me instead."
@@ -3139,7 +3166,7 @@ msgstr ""
 "piacere invece."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:237
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:234
 msgid ""
 "Foolish human. Attack, men! I want that city to be orcish territory within "
 "the week. Smite, stab, and slay!"
@@ -3148,7 +3175,7 @@ msgstr ""
 "territorio degli orchi entro una settimana. Taglia, colpisci e uccidi!"
 
 #. [message]: speaker=Al'Brock
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:244
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:241
 msgid ""
 "Easier said than done, Chief. There are many humans in that city. And they "
 "are well armed, too."
@@ -3157,7 +3184,7 @@ msgstr ""
 "città. E sono pure ben armati."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:249
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/12_Giving_Some_Back.cfg:246
 msgid "No matter. Horde smash!"
 msgstr "Non importa. Orda, all’attacco!"
 
@@ -3167,12 +3194,12 @@ msgid "The Dwarvish Stand"
 msgstr "La resistenza dei nani"
 
 #. [side]: type=Bandit, id=Sagmar
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:90
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:91
 msgid "Sagmar"
 msgstr "Sagmar"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:103
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:104
 msgid ""
 "After conquering and occupying Dorest, Kapou’e and his men set themselves to "
 "stabilizing the area and bringing it firmly under iron-hard orcish rule."
@@ -3182,7 +3209,7 @@ msgstr ""
 "ferrea legge degli orchi."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:109
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:110
 msgid ""
 "After a few weeks of putting down minor rebellions and clearing out the last "
 "human strongholds, the first snows of the long northern winter began to "
@@ -3198,7 +3225,7 @@ msgstr ""
 "fuorilegge ed elfi."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:115
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:116
 msgid ""
 "The orcish commanders were stunned. How had such a large enemy force "
 "penetrated so deep and so far into orcish territory, especially without "
@@ -3214,7 +3241,7 @@ msgstr ""
 "rifornimenti?"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:121
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:122
 msgid ""
 "Kapou’e suspected some sort of treachery. Under the assumption that human "
 "attacks would be minimal due to the harsh weather, he left only a small "
@@ -3227,7 +3254,7 @@ msgstr ""
 "mentre si affrettò con l’orda principale in aiuto a Borstep."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:127
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:128
 msgid ""
 "Rushing to reach Borstep before the river froze up for the winter, the orcs "
 "sailed up the River Bork. Paddling day and night, the horde barely managed "
@@ -3242,7 +3269,7 @@ msgstr ""
 "viaggio attraverso la neve sempre più alta delle Colline Luttuose."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:133
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:134
 msgid ""
 "As they crested the last hill before the city, the sight before them cast "
 "them into gloom; there was nothing left of Borstep. The walls had been "
@@ -3256,7 +3283,7 @@ msgstr ""
 "traccia."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:139
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:140
 msgid ""
 "With eyes burning with apprehension and rage, Kapou’e sent his riders out to "
 "scour the land in all directions for the culprits while he made camp with "
@@ -3271,7 +3298,7 @@ msgstr ""
 "diretto a est nelle montagne."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:145
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:146
 msgid ""
 "Breaking camp the following dusk, the horde set out in hot pursuit. By the "
 "third day, they caught up with their enemies."
@@ -3280,17 +3307,17 @@ msgstr ""
 "terzo giorno, raggiunsero i loro nemici."
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:195
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:196
 msgid "Pelondras"
 msgstr "Pelondras"
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:196
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:197
 msgid "Trithalsul"
 msgstr "Trithalsul"
 
 #. [message]: speaker=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:200
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:201
 msgid ""
 "My my, look at this, two abandoned keeps. Probably built by those orcs in "
 "one of their pointless wars against each other."
@@ -3299,12 +3326,12 @@ msgstr ""
 "durante una delle loro guerre interne prive di scopo."
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:250
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:251
 msgid "Blast it, the orcs have caught up to us."
 msgstr "Maledizione, gli orchi ci hanno raggiunto."
 
 #. [message]: speaker=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:255
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:256
 msgid ""
 "Elf, our kind can move and fight far better and faster in these conditions "
 "than your kind can. Take the orcish prisoners and hurry to Melmog. The "
@@ -3316,7 +3343,7 @@ msgstr ""
 "orchi!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:260
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:261
 msgid ""
 "Very well, but our human allies will also stay behind and help you. After "
 "all, we are dealing with the Son of the Black-Eye here."
@@ -3325,12 +3352,12 @@ msgstr ""
 "aiuteranno. Dopo tutto, qui stiamo trattando con il figlio di Occhionero."
 
 #. [message]: speaker=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:265
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:266
 msgid "Bah, have it your way then. Now, hurry on your way elf."
 msgstr "Bah, allora facciamo a modo tuo. Adesso spicciati, elfo."
 
 #. [message]: speaker=Darstang
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:281
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:282
 msgid ""
 "Bah, cowardly little elves. No dwarf would have ever agreed to such a "
 "proposal. Good riddance too, those elves just get in the way. Come on men, "
@@ -3341,24 +3368,24 @@ msgstr ""
 "uomini, è ora di far vedere agli orchi il nostro acciaio!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:287
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:288
 msgid "Ahhh, nice. I finally get chance to squash dwarves again."
 msgstr "Ah, magnifico! Finalmente ho l’occasione di pestare di nuovo i nani."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:293
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:294
 msgid "Let’s make them pay for what they did to our people. Blood and steel!"
 msgstr ""
 "Facciamogliela pagare per ciò che hanno fatto alla nostra gente. Sangue e "
 "acciaio!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:302
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:303
 msgid "Victory! ... Grüü, what <i>is</i> that you are eating?"
 msgstr "Vittoria... Grüü, che <i>cosa</i> stai mangiando?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:307
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/13_The_Dwarvish_Stand.cfg:308
 msgid ""
 "A human-worm’s dog. Animal meat very tasty. When we fight humans again, can "
 "I have a pony?"
@@ -3372,22 +3399,22 @@ msgid "Back Home"
 msgstr "Ritorno a casa"
 
 #. [side]: type=General, id=Telthys
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:115
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:116
 msgid "Telthys"
 msgstr "Telthys"
 
 #. [side]: type=General, id=Fredor
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:152
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:153
 msgid "Fredor"
 msgstr "Alfredo"
 
 #. [side]: type=General, id=Georan
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:170
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:171
 msgid "Georan"
 msgstr "Giorgino"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:187
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:188
 msgid ""
 "Having broken the dwarvish blockade, the horde continued on through the "
 "mountain pass. Kapou’e began to recognize the lands about them and sure "
@@ -3398,23 +3425,23 @@ msgstr ""
 "sicuro di ritrovarsi di nuovo nella sua terra natale."
 
 #. [event]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:198
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:199
 msgid "Valan"
 msgstr "Valan"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:268
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:269
 msgid "Well, boys, we’re home. I told you we would return one day."
 msgstr ""
 "Be’, ragazzi, siamo a casa. Ve l’avevo detto che un giorno saremmo tornati."
 
 #. [message]: role=army
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:275
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:276
 msgid "Boy, have they ever built this place up."
 msgstr "Ragazzo, non hanno mai sviluppato questo posto."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:281
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:282
 msgid ""
 "Listen up, orcs. Our main objective is to rescue the shamans. It won’t work "
 "to take the human runts head-on while they sneak the shamans out the back "
@@ -3425,12 +3452,12 @@ msgstr ""
 "di nascosto portano via gli sciamani dal retro."
 
 #. [message]: speaker=Flar'Tar
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:287
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:288
 msgid "What are you thinking, Chief?"
 msgstr "Cosa sta pensando, capo?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:293
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:294
 msgid ""
 "My men know the land well. Flar’Tar and Al’Brock, both of you take a scout "
 "and circle around to the northeast and southeast respectively. Grüü, you "
@@ -3443,17 +3470,17 @@ msgstr ""
 "avremo circondati."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:299
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:300
 msgid "I like this plan, Chief!"
 msgstr "Mi piace questo piano, capo!"
 
 #. [message]: role=army
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:305
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:306
 msgid "You always like his plans, Grüü."
 msgstr "Ti piacciono sempre i suoi piani, Grüü."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:311
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:312
 msgid ""
 "Of course. Squash elves, squash undead, squash dwarves, squash humans. "
 "Squash them all, very good plan!"
@@ -3462,12 +3489,12 @@ msgstr ""
 "quanti, ottimo piano!"
 
 #. [message]: role=army
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:317
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:318
 msgid "Well, he has the right idea, anyway."
 msgstr "Bene, ha sempre l’idea giusta."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:324
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:325
 msgid ""
 "Good, everyone move out. I will begin the attack from here. I want everyone "
 "to be in position by first watch at the latest. Is that clear?"
@@ -3477,68 +3504,68 @@ msgstr ""
 
 #. [message]: speaker=Flar'Tar
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:330
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:701
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:331
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:702
 msgid "Yes, Chief."
 msgstr "Sì, capo."
 
 #. [message]: speaker=Al'Brock
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:336
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:337
 msgid "Understood."
 msgstr "Capito."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:358
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:359
 msgid "Uh, Chief..."
 msgstr "Uh, capo..."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:364
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:365
 msgid "... Yes, Grüü?"
 msgstr "...sì, Grüü?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:370
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:371
 msgid "Can I get some gold with me?"
 msgstr "Posso prendere un po’ d’oro?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:376
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:377
 msgid "Fine, take a hundred. Don’t lose it."
 msgstr "Certo, prendi cento pezzi. Non perderli."
 
 #. [message]: speaker=Al'Brock
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:443
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:444
 msgid "I am in position, Chief."
 msgstr "Sono in posizione, capo."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:449
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:450
 msgid "Excellent. Now, where are the others?"
 msgstr "Perfetto. Adesso dove sono gli altri?"
 
 #. [message]: speaker=Flar'Tar
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:493
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:494
 msgid "We made it."
 msgstr "Ce l’abbiamo fatta."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:499
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:500
 msgid "Good, but where is Grüü?"
 msgstr "Bene, ma dov’è Grüü?"
 
 #. [message]: speaker=Flar'Tar
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:504
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:505
 msgid "Dumb trolls, you can never rely on them."
 msgstr "Stupidi troll, non ci puoi mai contare."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:566
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:567
 msgid "I’m here, Chief!"
 msgstr "Eccomi, capo!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:572
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:573
 msgid ""
 "Blood and stone, Grüü! You were supposed to be in position by first watch. "
 "It’s dawn!"
@@ -3547,12 +3574,12 @@ msgstr ""
 "spuntasse il sole. Adesso è l’alba!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:578
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:579
 msgid "Err, sorry, there were some humans in way. We squash, no problem."
 msgstr "Ehm, spiace, c’erano uomini per strada. Noi pestati, nessun problema."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:584
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:585
 msgid ""
 "Better late than never. Now it’s time to kill! Let nobody escape! Everyone, "
 "keep an eye out for the shamans."
@@ -3561,47 +3588,47 @@ msgstr ""
 "nessuno! E che tutti tengano un occhio sugli sciamani."
 
 #. [message]: speaker=Flar'Tar
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:589
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:590
 msgid "Sounds simple enough."
 msgstr "Sembra abbastanza semplice."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:612
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:613
 msgid "Miserable elf, we want some answers!"
 msgstr "Miserabile elfo, vogliamo risposte!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:617
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:618
 msgid "Ugh!"
 msgstr "Ugh!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:622
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:623
 msgid "SPEAK!"
 msgstr "PARLA!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:627
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:628
 msgid "... Well, what do you want to know?"
 msgstr "...be’, che cosa vuoi sapere?"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:632
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:633
 msgid "You can start by telling us who told you to strike at Borstep."
 msgstr "Potresti cominciare dicendoci chi vi ha detto di colpire a Borstep."
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:637
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:638
 msgid "Uh... we have intelligence."
 msgstr "Uh... abbiamo un servizio informazioni."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:642
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:643
 msgid "Don’t make me hurt you more."
 msgstr "Non fatevi picchiare ancora."
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:647
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:648
 msgid ""
 "I yield. Shan Taum the Smug told us that that’s where the shamans were, and "
 "that it was a rally point and weapons depot for you orcs."
@@ -3611,14 +3638,14 @@ msgstr ""
 "orchi."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:652
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:653
 msgid ""
 "Bah, do not think you can break the unity of the horde with your stupid lies!"
 msgstr ""
 "Bah, non credere di poter rompere l’unità dell’orda con le tue stupide bugie!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:657
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:658
 msgid ""
 "No really, it’s true. He is jealous of some young upstart called Kapou’e. He "
 "says all the shamans ‘suck up’ to him just because his father had a black "
@@ -3629,7 +3656,7 @@ msgstr ""
 "nero o qualcosa del genere."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:662
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:663
 msgid ""
 "Refer to Black-Eye Karun with respect, wose-born. Now, where are the shamans?"
 msgstr ""
@@ -3637,37 +3664,37 @@ msgstr ""
 "wose. Adesso dove sono gli sciamani?"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:667
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:668
 msgid "They’re... the humans killed them."
 msgstr "Sono... gli uomini li hanno uccisi."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:672
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:673
 msgid "You lie!"
 msgstr "Stai mentendo!"
 
 #. [message]: speaker=Thelarion
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:677
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:678
 msgid "I do not. Their bodies are frozen in the lake just over there."
 msgstr "No. I loro corpi sono ghiacciati nel lago proprio laggiù."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:689
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:690
 msgid "We had better go look."
 msgstr "È meglio andare a controllare."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:696
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:697
 msgid "You had better go look."
 msgstr "Faresti meglio ad andare a controllare."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:708
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:709
 msgid "A few minutes later..."
 msgstr "Pochi minuti dopo..."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:721
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:722
 msgid ""
 "The human-worms and tree-shaggers have gone too far! BLOOD AND STEEL! I want "
 "every human and elf in this area slaughtered! Show no mercy, give no quarter!"
@@ -3677,12 +3704,12 @@ msgstr ""
 "Nessuna pietà né quartiere!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:727
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:728
 msgid "Chief! It’s true, the shamans have been murdered!"
 msgstr "Capo! È vero, gli sciamani sono stati assassinati!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:733
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:734
 msgid ""
 "<i>What</i>?! The human-worms and tree-shaggers have gone too far! BLOOD AND "
 "STEEL! I want every human and elf in this area slaughtered! Show no mercy, "
@@ -3693,19 +3720,19 @@ msgstr ""
 "massacrato! Nessuna pietà né quartiere!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:738
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:739
 msgid "What should I do with this one?"
 msgstr "Che cosa devo farne di questo?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:744
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:745
 msgid "Throw him in the lake. If he freezes to death, all the better."
 msgstr "Gettatelo nel lago. Se muore congelato, sarà solo meglio."
 
 #. [message]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:767
-msgid "You retrieve $amount_gold of Grüü's leftover gold."
-msgstr "Recuperi $amount_gold dell’oro lasciato da Grüü."
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:768
+msgid "You retrieve $amount_gold of Grüü’s leftover gold."
+msgstr "Recuperi $amount_gold dell’oro abbandonato da Grüü."
 
 #. [scenario]: id=15_Civil_War
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:4
@@ -3713,22 +3740,22 @@ msgid "Civil War"
 msgstr "Guerra civile"
 
 #. [objective]: condition=win
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:24
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:25
 msgid "Defeat all rebel leaders and..."
 msgstr "Sconfiggi tutti i comandanti ribelli e..."
 
 #. [objective]: condition=win
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:37
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:34
 msgid "Then move Kapou’e to the signpost in the southwest"
 msgstr "Dopo sposta Kapou’e al cartello a sud-ovest"
 
 #. [objective]: condition=win
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:46
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:43
 msgid "Move Kapou’e to the signpost in the southwest"
 msgstr "Sposta Kapou’e al cartello a sud-ovest"
 
 #. [side]: type=Orcish Warlord, id=Braga
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:92
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:89
 msgid "Braga"
 msgstr "Braga"
 
@@ -3739,10 +3766,10 @@ msgstr "Braga"
 #. [side]: type=Orcish Warlord, id=Orga
 #. [side]: type=Orcish Warrior, id=Knorgh
 #. [side]: type=Orcish Warrior, id=Nofhug
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:100
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:121
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:142
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:163
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:97
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:118
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:139
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:160
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:67
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:88
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:102
@@ -3750,22 +3777,22 @@ msgid "Rebels"
 msgstr "Ribelli"
 
 #. [side]: type=Orcish Warlord, id=Meato
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:113
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:110
 msgid "Meato"
 msgstr "Meato"
 
 #. [side]: type=Orcish Warlord, id=Ragvan
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:134
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:131
 msgid "Ragvan"
 msgstr "Ragvan"
 
 #. [side]: type=Orcish Warlord, id=Kergai
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:155
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:152
 msgid "Kergai"
 msgstr "Kergai"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:175
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:172
 msgid ""
 "Infuriated by the murder of the shamans, the orcish horde massacred the "
 "humans and their allies. In their rage, they scoured the snow for hours "
@@ -3778,7 +3805,7 @@ msgstr ""
 "tutte le implicazioni della morte degli sciamani."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:181
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:178
 msgid ""
 "With the Council broken, there was now nothing left to hold the orcish "
 "forces together. And if the orcish forces began to fight amongst themselves, "
@@ -3790,7 +3817,7 @@ msgstr ""
 "avrebbero facilmente spazzati via."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:187
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:184
 msgid ""
 "Kapou’e vowed that this would not happen. Events had the smell of a "
 "treacherous plot aimed at destroying the unity of the orcs. Furthermore, if "
@@ -3812,7 +3839,7 @@ msgstr ""
 "maniera."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:193
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:190
 msgid ""
 "Furthermore, the troops who had been led by Kapou’e this far had grown to "
 "respect him as a wise and capable leader, and they proclaimed their loyalty "
@@ -3836,7 +3863,7 @@ msgstr ""
 "degli uomini che sarebbe sicuramente arrivato."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:199
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:196
 msgid ""
 "Having thus made his plans, Kapou’e set out for Bitok to get to the root of "
 "this treachery."
@@ -3845,7 +3872,7 @@ msgstr ""
 "complotto."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:224
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:221
 msgid ""
 "If we are going to make it to Bitok, and then back to Dorest before spring, "
 "we have to get a move on. Break camp as soon as possible. Destroy all "
@@ -3858,12 +3885,12 @@ msgstr ""
 "saldamente sotto il mio controllo mentre l’attraverseremo."
 
 #. [message]: speaker=Braga
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:230
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:227
 msgid "Black-Eye! We won’t submit to an upstart like you!"
 msgstr "Occhionero! Non ci arrenderemo a un arrivista come te!"
 
 #. [message]: speaker=Meato
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:236
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:233
 msgid ""
 "Turn around and go back to where you came from or you’ll find your head on a "
 "pike! Right?"
@@ -3873,15 +3900,15 @@ msgstr ""
 
 #. [message]: speaker=Ragvan
 #. [message]: speaker=Kergai
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:241
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:246
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:238
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:243
 msgid "Right!"
 msgstr "Giusto!"
 
 #. [message]: speaker=Kapou'e
 #. "whupping" is not a typo for "whipping"; it is a Southern
 #. American dialect word meaning "a severe beating".
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:254
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:250
 msgid ""
 "It’s been a chilly winter. How about we warm ourselves up a bit by giving "
 "these traitors a good whupping, boys?"
@@ -3890,55 +3917,55 @@ msgstr ""
 "lezione a questi traditori, ragazzi?"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:259
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:255
 msgid "Yeah!"
 msgstr "Sì!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:336
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:332
 msgid "Little orcs fun to squash too! Chief doesn’t let me too often."
 msgstr ""
 "I piccoli orchi sono divertenti da schiacciare! Il capo non me lo lascia "
 "fare spesso."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:341
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:337
 msgid "You can have as many as you want now, Grüü."
 msgstr "Adesso puoi averne quanti ne vuoi, Grüü."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:361
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:357
 msgid "This rabble won’t be a problem anymore."
 msgstr "Questa marmaglia non sarà più un problema."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:370
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:366
 msgid "Got this tribe under control."
 msgstr "Questa tribù è sotto controllo."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:379
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:375
 msgid "This is what you get for deserting the Son of the Black-Eye."
 msgstr ""
 "Questo è ciò che ti meriti per aver abbandonato il figlio di Occhionero."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:388
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:384
 msgid "This trash’s gone."
 msgstr "Questa spazzatura è andata."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:410
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:405
 msgid "Heehee, we wiped them out good."
 msgstr "Eh, eh! L’abbiamo spazzata via per bene."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:415
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:410
 msgid "Now let’s get going, we have an appointment with Shan Taum."
 msgstr "Ora riprendiamo la marcia, abbiamo un appuntamento con Shan Taum."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:565
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/15_Civil_War.cfg:560
 msgid ""
 "I can’t leave these renegades unguarded at our rear. I must take care of "
 "them before continuing."
@@ -4087,22 +4114,22 @@ msgid "Right... So what will it be, beheading or torture?"
 msgstr "Bene... dunque sarà decapitazione o tortura?"
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:251
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:250
 msgid "Orga, kill this kid for me. I’ll be in my keep."
 msgstr "Orga, uccidimi questo ragazzo. Sarò nella fortezza."
 
 #. [message]: speaker=Orga
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:257
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:256
 msgid "Yes, sir!"
 msgstr "Sissignore!"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:273
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:272
 msgid "What! Fight like an orc, you gutless coward!"
 msgstr "Cosa! Combatti come un orco, vigliacco senza fegato!"
 
 #. [message]: role=Helper
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:292
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:296
 msgid ""
 "Hey Chief, it’s pretty odd. Shan Taum doesn’t seem to have too many of his "
 "men around. He was given control of half the Great Horde. Do you think they "
@@ -4113,7 +4140,7 @@ msgstr ""
 "che lo abbiano abbandonato?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:297
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:301
 msgid ""
 "I doubt it. Shan Taum knows how to dissemble. I’ll bet he sent them out like "
 "we did to clobber the other tribes into his rule. In any case, it will be "
@@ -4124,7 +4151,7 @@ msgstr ""
 "Comunque, per noi è un vantaggio."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:306
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/16_The_Coward.cfg:310
 msgid ""
 "Good, we crushed this pocket of resistance too. Now where in the world did "
 "that coward Shan Taum run off to?"
@@ -4221,58 +4248,69 @@ msgid "Forward, men! Our wolves will feed well tonight!"
 msgstr "Avanti, uomini! I nostri lupi mangeranno bene questa sera!"
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:247
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:246
 msgid "Come here, human softlings. Grüü has a little present for you..."
 msgstr "Fatevi avanti, uomini pappemolli. Grüü ha un regalino per voi..."
 
 #. [message]: speaker=narrator
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:346
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:345
 msgid "As a fresh day dawned, more human forces arrived."
 msgstr "Con il nuovo giorno, arrivarono altre forze umane."
 
 #. [message]: speaker=Bruce
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:359
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:357
 msgid "We have arrived, my lord."
 msgstr "Siamo arrivati, mio signore."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:370
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:368
 msgid "Ahhh, perfect. More reinforcements."
 msgstr "Ahhh, perfetto, altri rinforzi."
 
 #. [unit]: type=General, id=Howgarth III
 #. [side]: type=General, id=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:388
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:152
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:386
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:151
 msgid "Howgarth III"
 msgstr "Howgarth III"
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:429
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:427
 msgid "Hold it! What in the wide green world is going on here!"
 msgstr "Fermi! Per tutto il verde mondo, cosa sta succedendo qua!"
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:435
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:433
 msgid ""
 "Howgarth? You and your interfering alliance always show up at the worst "
 "possible time."
 msgstr ""
-"Howgarth? Tu e la tua alleanza impiccione saltate sempre fuori al momento "
+"Howgarth? Tu e la tua alleanza impicciona saltate sempre fuori al momento "
 "peggiore."
 
+#. [message]: speaker=Earl Lanbec'h
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:439
+msgid ""
+"Curses! He is here already?! I had the messengers of the Alliance bribed to "
+"ensure no messages reached Dwarven Doors. I suppose it was only a matter of "
+"time..."
+msgstr ""
+"Maledizione! È già qui? Ho fatto in modo di corrompere i messaggeri "
+"dell’Alleanza per assicurarmi che nessun messaggio raggiungesse Porte dei "
+"Nani. Suppongo che fosse solo questione di tempo..."
+
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:440
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:444
 msgid "Just who do you think you are, slug?"
 msgstr "Ma chi diavolo pensi di essere, verme?"
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:446
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:450
 msgid "I am Howgarth of the Northern Alliance, successor to the late Rahul I."
 msgstr "Sono Howgarth dell’Alleanza del Nord, successore di Rahul I."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:452
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:456
 msgid ""
 "This is a strictly territorial matter, Howgarth. The Northern Alliance has "
 "no right to intervene in this affair."
@@ -4281,7 +4319,7 @@ msgstr ""
 "del nord non ha il diritto di interferire in questa faccenda."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:457
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:461
 msgid ""
 "The hell I don’t, Earl Lanbec’h, the Northern Alliance was witness to a "
 "treaty some seventeen years ago between your people and the orcs, which both "
@@ -4295,7 +4333,7 @@ msgstr ""
 "onorato."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:463
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:467
 msgid ""
 "Well, good for you. As a matter of fact, this land is clearly defined under "
 "your precious treaty as human territory. So if you are so keen on being all "
@@ -4307,7 +4345,7 @@ msgstr ""
 "respingere la minaccia degli orchi."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:468
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:472
 msgid ""
 "Cease your lies, Lanbec’h. We all know that you were the one who started "
 "this war. But enough. It is time for all this to end. I call for both sides "
@@ -4318,7 +4356,7 @@ msgstr ""
 "Convoco dei negoziati con entrambe le fazioni per discutere la situazione."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:473
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:477
 msgid ""
 "Ha ha, very funny, old fool. You think we are stupid enough to fall for "
 "that? I’ve not forgotten what you people did to my father."
@@ -4327,12 +4365,12 @@ msgstr ""
 "cascarci? Non abbiamo dimenticato cosa la tua gente fece a mio padre."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:479
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:483
 msgid "What in the world are you talking about?"
 msgstr "Ma di cosa diavolo stai parlando?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:484
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:488
 msgid ""
 "I am Kapou’e, son of the Black-Eye Karun. Seventeen years ago, you people "
 "assassinated my father after inviting him to join the Northern Alliance."
@@ -4341,7 +4379,7 @@ msgstr ""
 "ha assassinato mio padre dopo averlo invitato a unirsi all’Alleanza del Nord."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:490
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:494
 msgid ""
 "What? We received word that he declined our invitation and that was the end "
 "of the matter. I know nothing of his assassination. As a matter of fact, I "
@@ -4352,17 +4390,17 @@ msgstr ""
 "messaggero degli orchi portò la risposta di Rahul a Karun."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:495
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:499
 msgid "Messenger, what messenger?"
 msgstr "Messaggero? Quale messaggero?"
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:501
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:505
 msgid "If I remember correctly, it was some orc named Shan Taum."
 msgstr "Se mi ricordo bene, c’era un orco chiamato Shan Taum."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:506
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:510
 msgid "Funny, that name sounds oddly familiar..."
 msgstr "Strano, questi nomi mi suonano familiari..."
 
@@ -4382,7 +4420,7 @@ msgid "Death of Howgarth III"
 msgstr "Morte di Howgarth III"
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:180
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:179
 msgid ""
 "Kapou’e agreed to meet Howgarth III. Not trusting the human however, Kapou’e "
 "brought along Grüü, as well as one of his most trusted soldiers. Earl "
@@ -4393,7 +4431,7 @@ msgstr ""
 "semplicemente rifiutò di partecipare alla conferenza."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:186
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:185
 msgid ""
 "The human attack having stopped for the time being, both parties met in the "
 "middle of the battlefield. Howgarth III demanded that Kapou’e give Dorest "
@@ -4412,7 +4450,7 @@ msgstr ""
 "allora avrebbe restituito Dorest e sciolto l’orda."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:192
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:191
 msgid ""
 "Howgarth III agreed and further added that, if Earl Lanbec’h continued in "
 "aggression, then under the dictates of the Northern Alliance, he himself "
@@ -4424,7 +4462,7 @@ msgstr ""
 "contro il conte."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:198
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:197
 msgid ""
 "That having been settled, Kapou’e began to inquire about the death of his "
 "father. Howgarth III repeated his story, that the last thing they heard from "
@@ -4437,7 +4475,7 @@ msgstr ""
 "nell’Alleanza del Nord, messaggio consegnato da Shan Taum in persona."
 
 #. [part]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:204
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:203
 msgid ""
 "As they were discussing the matter, a group of orcs charged from the "
 "surrounding trees and hills and surrounded the parley."
@@ -4446,7 +4484,7 @@ msgstr ""
 "alberi e dalle colline circostanti e circondò la conferenza."
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:475
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:474
 msgid ""
 "Now now now, what do we have here? Collaborating with the enemy again just "
 "like your disgusting father, are you?"
@@ -4455,7 +4493,7 @@ msgstr ""
 "il nemico come il tuo schifoso padre, vero?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:481
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:479
 msgid ""
 "Collaborating with the humans, pfff. You’re one to talk. What are you doing "
 "here, Shan Taum?"
@@ -4463,22 +4501,22 @@ msgstr ""
 "Collaborare con gli uomini, tsé. Senti chi parla. Che ci fai qui Shan Taum?"
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:486
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:484
 msgid "I am here to do to you what I did to your father."
 msgstr "Sono qui per fare a te ciò che feci a tuo padre."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:491
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:489
 msgid "So you did kill my father then."
 msgstr "Dunque tu hai ucciso mio padre."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:496
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:494
 msgid "What did I tell you, Kapou’e?"
 msgstr "Che ti avevo detto, Kapou’e?"
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:502
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:500
 msgid ""
 "Ha ha! Good work Shan Taum. That will teach them. Attack, boys! I want "
 "Dorest recaptured by sunset."
@@ -4487,7 +4525,7 @@ msgstr ""
 "Voglio riconquistare Dorest prima del tramonto."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:507
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:505
 msgid ""
 "Hold, Earl Lanbec’h. I have reached an agreement with these orcs. Since your "
 "army has been the aggressor, you must immediately disperse it and withdraw "
@@ -4504,7 +4542,7 @@ msgstr ""
 "qui a proteggervi in caso di violazione del patto."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:513
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:511
 msgid ""
 "You and your damned compromises can go to hell! Your beloved Kapou’e will be "
 "joining you shortly."
@@ -4513,14 +4551,14 @@ msgstr ""
 "Kapou’e ti raggiungerà presto."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:518
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:516
 msgid "You leave us no choice but to take military action against you."
 msgstr ""
 "Non ci lasciate altra scelta che intraprendere un’azione militare contro di "
 "voi."
 
 #. [message]: speaker=Earl Lanbec'h
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:524
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:522
 msgid ""
 "Ha ha! Very funny, Howgarth. Look around you. You are going to be dead as "
 "soon as my orc friend here gives the order. And then your men will "
@@ -4531,12 +4569,12 @@ msgstr ""
 "Kapou’e ti ha teso una trappola e ucciso."
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:529
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:527
 msgid "Not today, my friend. (<i>Whistles</i>)"
 msgstr "Non oggi, amico mio. (<i>fischia</i>)"
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:637
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:635
 msgid ""
 "Kapou’e, it is essential that I make it back to my camp to bring news of our "
 "agreement and this treachery. One of my gryphon riders will take me. My "
@@ -4553,12 +4591,12 @@ msgstr ""
 "dispersi, confido che rispetterete gli accordi."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:642
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:640
 msgid "Agreed. Let’s get to it. BLOOD AND STEEL!"
 msgstr "D’accordo. Andiamo. SANGUE E ACCIAIO!"
 
 #. [message]: speaker=Shan Taum
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:666
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:664
 msgid ""
 "Blast! The human has escaped. Orcs, bring me Kapou’e’s head. I must get to "
 "my camp and assault the city."
@@ -4567,39 +4605,39 @@ msgstr ""
 "raggiungere l’accampamento e attaccare la città."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:695
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:693
 msgid "Shan Taum big coward. Never want to fight."
 msgstr "Shan Taum, gran codardo. Non vuole mai combattere."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:750
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:748
 msgid "Yeah, we finally got the coward."
 msgstr "Sì, finalmente abbiamo preso il codardo."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:756
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:754
 msgid ""
 "Yeah, we finally got the coward. What do you want us to do with him, Chief?"
 msgstr ""
 "Sì, finalmente abbiamo preso il codardo. Cosa vuoi che ne facciamo, capo?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:765
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:763
 msgid "Blood and steel! The traitor was mine!"
 msgstr "Sangue e acciaio! Il traditore era dalla mia parte!"
 
 #. [message]: speaker=Howgarth III
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:771
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:769
 msgid "I’m sorry, Kapou’e. I’ll have my men leave what remains of him to you."
 msgstr "Mi spiace, Kapou’e. I miei uomini ti porteranno i suoi resti."
 
 #. [message]
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:777
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:775
 msgid "What do you want us to do with him, Chief?"
 msgstr "Capo, cosa vuoi che ne facciamo di lui?"
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:784
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:782
 msgid ""
 "Stick his head at the end of a pike and let the buzzards pick it clean. I "
 "wasn’t joking about making a mug from his skull."
@@ -4608,12 +4646,12 @@ msgstr ""
 "stavo scherzando quando dicevo di volere fare del suo cranio un boccale."
 
 #. [message]: speaker=Kapou'e
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:797
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:795
 msgid "No! Without him the Northern Alliance will continue to fall apart."
 msgstr "No! Senza di lui l’Alleanza del Nord continuerà a cadere a pezzi."
 
 #. [message]: speaker=Grüü
-#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:810
+#: data/campaigns/Son_Of_The_Black_Eye/scenarios/18_Northern_Alliance.cfg:808
 msgid "YEAH!"
 msgstr "Sì!"
 
@@ -4781,6 +4819,174 @@ msgstr ""
 "anziani sono quelli che hanno padronanza della magia, anche se la loro forza "
 "fisica è scemata con l’età."
 
+#. [advancement]: id=wol_amla_hitpoints
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:25
+msgid "Endurance: +8 HP (Hitpoints)"
+msgstr "Resistenza: +8 PF (Punti Ferita)"
+
+#. [modify_unit_type]: type=Orcish Warlord
+#. [modify_unit_type]: type=Orcish Sovereign
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:71
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:207
+msgid "Melee: greatsword +1 damage"
+msgstr "Mischia; spadone +1 danni"
+
+#. [modify_unit_type]: type=Orcish Warlord
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:76
+msgid "Ranged: bow +1 damage"
+msgstr "A distanza: arco +1 danni"
+
+#. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:91
+msgid "Melee: short sword +1 damage"
+msgstr "Mischia: spada corta +1 danni"
+
+#. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:97
+msgid "Ranged: crossbow (pierce) +1 damage"
+msgstr "A distanza: balestra (perforazione) +1 danni"
+
+#. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:103
+msgid "Ranged: crossbow (fire) +2 damage"
+msgstr "A distanza: balestra (fuoco) +2 danni"
+
+#. [modify_unit_type]: type=Direwolf Rider
+#. [modify_unit_type]: type=Goblin Pillager
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:117
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:136
+msgid "Melee: fangs +1 damage"
+msgstr "Mischia: zanne +1 danni"
+
+#. [modify_unit_type]: type=Direwolf Rider
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:122
+msgid "Melee: claws +1 damage"
+msgstr "Mischia: artigli +1 danni"
+
+#. [modify_unit_type]: type=Goblin Pillager
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:141
+msgid "Melee: torch +1 damage"
+msgstr "Mischia: torcia +1 danni"
+
+#. [modify_unit_type]: type=Goblin Pillager
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:146
+msgid "Ranged: net +1 damage"
+msgstr "A distanza: rete +1 danni"
+
+#. [modify_unit_type]: type=Troll Warrior
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:160
+msgid "Melee: hammer +2 damage"
+msgstr "Mischia: martello +2 danni"
+
+#. [modify_unit_type]: type=Troll Rocklobber
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:174
+msgid "Melee: fist +2 damage"
+msgstr "Mischia; pugno +2 danni"
+
+#. [modify_unit_type]: type=Troll Rocklobber
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:179
+msgid "Melee: sling +4 damage"
+msgstr "Mischia: fionda +4 danni"
+
+#. [modify_unit_type]: type=Great Troll
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:193
+msgid "Melee: hammer +1 damage"
+msgstr "Mischia: martello +1 danni"
+
+#. [modify_unit_type]: type=Orcish Sovereign
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:212
+msgid "Ranged: crossbow +1 damage"
+msgstr "A distanza: balestra +1 danni"
+
+#. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:227
+msgid "Melee: blade +2 damage"
+msgstr "Mischia: lama +2 danni"
+
+#. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:233
+msgid "Melee: kick +2 damage"
+msgstr "Mischia: calcio +2 danni"
+
+#. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:238
+msgid "Ranged: throwing knives +1 damage"
+msgstr "A distanza: coltelli da lancio +2 danni"
+
+#. [modify_unit_type]: type=Saurian Flanker
+#. [modify_unit_type]: type=Saurian Javelineer
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:252
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:271
+msgid "Melee: +1 spear damage"
+msgstr "Mischia: +1 danni lancia"
+
+#. [modify_unit_type]: type=Saurian Flanker
+#. [modify_unit_type]: type=Saurian Javelineer
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:257
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:276
+msgid "Ranged: +1 spear damage"
+msgstr "A distanza: +1 danni lancia"
+
+#. [modify_unit_type]: type=Saurian Prophet
+#. [modify_unit_type]: type=Saurian Seer
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:290
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:309
+msgid "Melee: staff +1 damage"
+msgstr "Mischia: bastone +1 danni"
+
+#. [modify_unit_type]: type=Saurian Prophet
+#. [modify_unit_type]: type=Saurian Seer
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:295
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:314
+msgid "Ranged: curse +1 damage"
+msgstr "A distanza: maledizione +2 danni"
+
+#. [message]: speaker=narrator
+#. newlines at the end are deliberate, and function as spacers before the [option]s
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:350
+msgid ""
+"Congratulations, your $unit.language_name has leveled up... but they’re "
+"already at their max level!\n"
+"\n"
+"When this happens, <span color='#0D87B6'><b>some campaigns</b></span> — like "
+"this one — allow you to select a minor bonus to hitpoints or damage. These "
+"bonuses are called “AMLAs”: “After Maximum Level Advancements”. If your max-"
+"level units have normal, <span color='#0D87B6'><b>blue experience bars</b></"
+"span>, that means these AMLAs are available.\n"
+"\n"
+"<span color='#9608CF'><b><i>Other campaigns</i></b></span> don’t have these "
+"AMLA options, and instead always give max-level units +3 max hp when they "
+"level up. If your max-level units have <span color='#9608CF'><b>purple "
+"experience bars</b></span>, they’ll only get +3 max hp when they level up.\n"
+"\n"
+msgstr ""
+"Congratulazioni, la tua unità $unit.language_name ha guadagnato un "
+"livello...ma ha già raggiunto il suo massimo avanzamento!\n"
+"\n"
+"In questo caso, <span color='#0D87B6'><b>alcune campagne</b></span> — tipo "
+"questa — permettono la scelta di bonus minori, quali punti ferita o danni. "
+"Questi bonus si chiamano “AOLM”: “Avanzamento Oltre il Livello Massimo”. Se "
+"le tue unità al massimo livello di esperienza hanno normalmente delle <span "
+"color='#0D87B6'><b>barre di esperienza blu</b></span>, significa che per "
+"loro sono possibili degli AOLM.\n"
+"\n"
+"<span color='#9608CF'><b><i>Altre campagne</i></b></span> non hanno opzioni "
+"AOLM, e assegnano sempre ad una unità che avanza oltre il livello massimo un "
+"bonus +3 pf massimi. Se la tua unità ha una <span color='#9608CF'><b>barra "
+"di esperienza viola </b></span>, al prossimo avanzamento otterrà un bonus +3 "
+"pf massimi.\n"
+"\n"
+
+#. [option]
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:358
+msgid "Ok, continue with the game"
+msgstr "OK, continua a giocare"
+
+#. [option]
+#: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:361
+msgid "Don’t show this message again"
+msgstr "Non mostrare più questo messaggio"
+
 #. [message]: speaker=unit
 #: data/campaigns/Son_Of_The_Black_Eye/utils/deaths.cfg:17
 msgid "Ouch! This hurts!"
@@ -4815,16 +5021,16 @@ msgstr ""
 "Maledizione, senza Inarix alla guida dei sauri non potremo più contare sul "
 "loro aiuto."
 
-#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:76
+#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:85
 msgid "Al’Brock"
 msgstr "Al’Brock"
 
-#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:90
+#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:99
 msgid "Flar’Tar"
 msgstr "Flar’Tar"
 
 #. [note]
-#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:103
+#: data/campaigns/Son_Of_The_Black_Eye/utils/utils.cfg:112
 msgid "The Great Horde: upkeep cost of every unit decreased by one."
 msgstr ""
 "La Grande Orda: il costo di mantenimento di ogni unità è calato di uno."
