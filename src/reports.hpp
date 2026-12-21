@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -17,9 +17,13 @@
 
 #include "display_context.hpp"
 
-#include <vector>
-
+#include "config.hpp"
+#include "mouse_events.hpp"
 #include "utils/optional_reference.hpp"
+
+#include <map>
+#include <set>
+#include <vector>
 
 //this module is responsible for outputting textual reports of
 //various game and unit statistics
@@ -33,10 +37,6 @@ class display;
 
 namespace wb {
 	class manager;
-}
-
-namespace events {
-	class mouse_handler;
 }
 
 class reports
@@ -74,7 +74,11 @@ public:
 
 	void register_generator(const std::string &name, generator *);
 
-	config generate_report(const std::string &name, const context& ct, bool only_static = false);
+	/** Generate the specified report using the given context. */
+	config generate_report(const std::string& name, const context& ct);
+
+	/** Generate the specified report using the given context, excluding dynamic generators. */
+	config generate_builtin_report(const std::string& name, const context& rc);
 
 	const std::set<std::string> &report_list();
 

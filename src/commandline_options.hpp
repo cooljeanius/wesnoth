@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2011 - 2024
+	Copyright (C) 2011 - 2025
 	by Lukasz Dobrogowski <lukasz.dobrogowski@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -66,7 +66,7 @@ public:
 	/** Non-empty if --core was given on the command line. Chooses the core to be loaded. */
 	utils::optional<std::string> core_id;
 	/** True if --data-path was given on the command line. Prints path to data directory and exits. */
-	bool data_path;
+	bool print_data_path;
 	/** Non-empty if --data-dir was given on the command line. Sets the config dir to the specified one. */
 	utils::optional<std::string> data_dir;
 	/** True if --debug was given on the command line. Enables debug mode. */
@@ -81,6 +81,7 @@ public:
 	 * Should only ever be used for local testing.
 	 */
 	bool allow_insecure;
+	bool addon_server_info;
 #ifdef DEBUG_WINDOW_LAYOUT_GRAPHS
 	/** Non-empty if --debug-dot-domain was given on the command line. */
 	utils::optional<std::string> debug_dot_domain;
@@ -142,14 +143,14 @@ public:
 	bool noaddons;
 	/** True if --nocache was given on the command line. Disables cache usage. */
 	bool nocache;
-	/** True if --nodelay was given on the command line. */
-	bool nodelay;
 	/** True if --nogui was given on the command line. Disables GUI. */
 	bool nogui;
 	/** True if --nobanner was given on the command line. Disables startup banner. */
 	bool nobanner;
 	/** True if --nomusic was given on the command line. Disables music. */
 	bool nomusic;
+	/** True if --no-simd was given on the command line. Disables SIMD hardware acceleration. */
+	bool no_simd;
 	/** True if --nosound was given on the command line. Disables sound. */
 	bool nosound;
 	/** True if --new-widgets was given on the command line. Hidden option to enable the new widget toolkit. */
@@ -166,6 +167,8 @@ public:
 	utils::optional<std::string> preprocess_path;
 	/** Target (output) path that was given to the --preprocess option. */
 	utils::optional<std::string> preprocess_target;
+	/** String to preprocess */
+	utils::optional<std::string> preprocess_source_string;
 	/** Pair of AxB values specified after --resolution. Changes Wesnoth resolution. */
 	utils::optional<std::pair<int,int>> resolution;
 	/** RNG seed specified by --rng-seed option. Initializes RNG with given seed. */
@@ -180,7 +183,7 @@ public:
 	utils::optional<std::string> render_image;
 	/** Output file to put rendered image path in. Optional second parameter after --render-image */
 	utils::optional<std::string> render_image_dst;
-  /** Path of which to generate a spritesheet */
+	/** Path of which to generate a spritesheet */
 	utils::optional<std::string> generate_spritesheet;
 	/** True if --screenshot was given on the command line. Starts Wesnoth in screenshot mode. */
 	bool screenshot;
@@ -188,9 +191,7 @@ public:
 	utils::optional<std::string> screenshot_map_file;
 	/** Output file to put screenshot in. Second parameter given after --screenshot. */
 	utils::optional<std::string> screenshot_output_file;
-	/** File to load lua script from. */
-	utils::optional<std::string> script_file;
-	/** File to load a lua plugin (similar to a script) from. Experimental / may replace script. */
+	/** File to load a lua plugin script from. */
 	utils::optional<std::string> plugin_file;
 	/** Whether to load the "package" package for the scripting environment. (This allows to load arbitrary lua packages, and gives untrusted lua the same permissions as wesnoth executable) */
 	bool script_unsafe_mode;
@@ -198,6 +199,8 @@ public:
 	bool strict_validation;
 	/** Non-empty if --test was given on the command line. Goes directly into test mode, into a scenario, if specified. */
 	utils::optional<std::string> test;
+	/** True if --list-wml-tests was given. */
+	bool list_wml_tests;
 	/** Non-empty if --unit was given on the command line. Goes directly into unit test mode, into a scenario, if specified. */
 	std::vector<std::string> unit_test;
 	/** True if --unit is used and --showgui is not present. */
@@ -207,11 +210,11 @@ public:
 	/** True if --mp-test was given on the command line. */
 	bool mptest;
 	/** True if --usercache-path was given on the command line. Prints path to cache directory and exits. */
-	bool usercache_path;
+	bool print_usercache_path;
 	/** Non-empty if --usercache-dir was given on the command line. Sets the cache dir to the specified one. */
 	utils::optional<std::string> usercache_dir;
 	/** True if --userdata-path was given on the command line. Prints path to user data directory and exits. */
-	bool userdata_path;
+	bool print_userdata_path;
 	/** Non-empty if --userdata-dir was given on the command line. Sets the user data dir to the specified one. */
 	utils::optional<std::string> userdata_dir;
 	/** True if --validcache was given on the command line. Makes Wesnoth assume the cache is valid. */

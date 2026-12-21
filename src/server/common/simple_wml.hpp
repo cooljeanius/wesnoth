@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,10 +15,11 @@
 
 #pragma once
 
-#include <cstring>
-
+#include <cassert>
 #include <cstddef>
+#include <cstring>
 #include <iosfwd>
+#include <limits>
 #include <memory>
 #include <string>
 #include <vector>
@@ -36,16 +37,22 @@ class string_span
 public:
 	string_span() : str_(nullptr), size_(0)
 	{}
-	string_span(const char* str, int size) : str_(str), size_(size)
+	string_span(const char* str, size_t size) : str_(str), size_(size)
 	{}
 	string_span(const char* str) : str_(str), size_(strlen(str))
 	{}
 	string_span(const char* begin, const char* end) : str_(begin), size_(end - begin)
 	{}
+	string_span(const std::string& str) : str_(str.c_str()), size_(str.size())
+	{}
+	// Disallow temporaries to avoid dangling references.
+	string_span(std::string&&) = delete;
 
 	typedef const char* const_iterator;
 	typedef const char* iterator;
 	typedef const char value_type;
+
+	operator std::string_view() const { return std::string_view(str_, size_); }
 
 	bool operator==(const char* o) const {
 		const char* i1 = str_;
@@ -73,8 +80,8 @@ public:
 		return !operator==(o);
 	}
 	bool operator<(const string_span& o) const {
-		const int len = size_ < o.size_ ? size_ : o.size_;
-		for(int n = 0; n < len; ++n) {
+		const size_t len = size_ < o.size_ ? size_ : o.size_;
+		for(size_t n = 0; n < len; ++n) {
 			if(str_[n] != o.str_[n]) {
 				if(str_[n] < o.str_[n]) {
 					return true;
@@ -90,7 +97,7 @@ public:
 	const char* begin() const { return str_; }
 	const char* end() const { return str_ + size_; }
 
-	int size() const { return size_; }
+	size_t size() const { return size_; }
 	bool empty() const { return size_ == 0; }
 	bool is_null() const { return str_ == nullptr; }
 
@@ -103,7 +110,7 @@ public:
 
 private:
 	const char* str_;
-	unsigned int size_;
+	size_t size_;
 };
 
 std::ostream& operator<<(std::ostream& o, const string_span& s);
@@ -143,6 +150,8 @@ public:
 	//returns. The key buffer must remain valid for the lifetime of the node.
 	node& set_attr_dup(const char* key, const char* value);
 	node& set_attr_dup(const char* key, const string_span& value);
+	/** As above but convert @a value to a WML value  */
+	node& set_attr_esc(const char* key, string_span value);
 
 	node& set_attr_int(const char* key, int value);
 
@@ -153,6 +162,8 @@ public:
 
 	node* child(const char* name);
 	const node* child(const char* name) const;
+
+	node& child_or_add(const char* name);
 
 	const child_list& children(const char* name) const;
 
@@ -207,7 +218,10 @@ private:
 		node_pos(int child_map_index, int child_list_index)
 		  : child_map_index(static_cast<unsigned short>(child_map_index)),
 		  child_list_index(static_cast<unsigned short>(child_list_index))
-		{}
+		{
+			assert(child_map_index >= 0 && child_map_index <= std::numeric_limits<unsigned short>::max());
+			assert(child_list_index >= 0 && child_list_index <= std::numeric_limits<unsigned short>::max());
+		}
 		unsigned short child_map_index;
 		unsigned short child_list_index;
 	};
@@ -217,7 +231,6 @@ private:
 
 	void insert_ordered_child(int child_map_index, int child_list_index);
 	void remove_ordered_child(int child_map_index, int child_list_index);
-	void insert_ordered_child_list(int child_map_index);
 	void remove_ordered_child_list(int child_map_index);
 
 	void check_ordered_children() const;
@@ -240,6 +253,8 @@ public:
 	explicit document(string_span compressed_buf);
 	~document();
 	const char* dup_string(const char* str);
+	const char* dup_string(string_span str);
+	const char* esc_string(string_span str);
 	node& root() { if(!root_) { generate_root(); } return *root_; }
 	const node& root() const { if(!root_) { const_cast<document*>(this)->generate_root(); } return *root_; }
 
@@ -282,7 +297,7 @@ public:
 		buffers_.push_back(buffer);
 	}
 
-	void swap(document& o);
+	void swap(document& o) noexcept;
 	void clear();
 
 	static std::string stats();
@@ -306,6 +321,6 @@ private:
 };
 
 /** Implement non-member swap function for std::swap (calls @ref document::swap). */
-void swap(document& lhs, document& rhs);
+void swap(document& lhs, document& rhs) noexcept;
 
 }

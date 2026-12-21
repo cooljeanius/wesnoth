@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -37,6 +37,10 @@ public:
 			const config& level);
 
 	~game_display();
+
+	game_display(const game_display&) = delete;
+	game_display& operator=(const game_display&) = delete;
+
 	static game_display* get_singleton()
 	{
 		return static_cast<game_display*>(singleton_);
@@ -109,12 +113,25 @@ public:
 	 * valid after being set.
 	 */
 	void set_route(const pathfind::marked_route *route);
+
 	/**
 	 * Gets the route along which footsteps are drawn to show movement of a
 	 * unit. If no route is currently being shown, the array get_route().steps
 	 * will be empty.
 	 */
 	const pathfind::marked_route& get_route() { return route_; }
+
+	/**
+	 * Visualizes a path by flashing it white then fade out over 2 seconds.
+	 * Typically used to provide feedback when a unit is assigned
+	 * a multi-turn move that will be executed on future turns.
+	 * @param route The route path that should flash fade.
+	 */
+	void flash_fade_route(const pathfind::marked_route& route);
+
+	static constexpr std::chrono::milliseconds FLASH_FADE_ROUTE_FLASH_DURATION{ 500 };
+	static constexpr std::chrono::milliseconds FLASH_FADE_ROUTE_FADE_DURATION{ 1500 };
+	static constexpr std::chrono::milliseconds FLASH_FADE_ROUTE_TOTAL_DURATION{ 2000 };
 
 	/** Function to float a label above a tile */
 	void float_label(const map_location& loc, const std::string& text, const color_t& color);
@@ -168,6 +185,8 @@ protected:
 
 	std::set<map_location> units_that_can_reach_goal_;
 
+	std::vector<texture> get_reachmap_images(const map_location& loc) const;
+
 public:
 	/** Set the attack direction indicator. */
 	void set_attack_indicator(const map_location& src, const map_location& dst);
@@ -181,23 +200,7 @@ public:
 			attack_indicator_src_.get_relative_dir(attack_indicator_dst_));
 	}
 
-	// Functions used in the editor:
-
-	//void draw_terrain_palette(int x, int y, terrain_type::TERRAIN selected);
-	t_translation::terrain_code get_terrain_on(int palx, int paly, int x, int y);
-
 	virtual const map_location &displayed_unit_hex() const override { return displayedUnitHex_; }
-
-	/**
-	 * annotate hex with number, useful for debugging or UI prototype
-	 */
-	static int& debug_highlight(const map_location& loc);
-	static void clear_debug_highlights() { debugHighlights_.clear(); }
-
-	/** The playing team is the team whose turn it is. */
-	virtual int playing_side() const override { return static_cast<int>(activeTeam_) + 1; }
-
-	std::string current_team_name() const;
 
 	display_chat_manager & get_chat_manager() { return *chat_man_; }
 
@@ -227,9 +230,6 @@ public:
 	bool maybe_rebuild();
 
 private:
-	game_display(const game_display&);
-	void operator=(const game_display&);
-
 	overlay_map overlay_map_;
 
 	// Locations of the attack direction indicator's parts
@@ -248,9 +248,13 @@ private:
 
 	game_mode mode_;
 
-	// For debug mode
-	static std::map<map_location, int> debugHighlights_;
-
 	bool needs_rebuild_;
+
+	// Flash fading route for multi-turn movement feedback
+	pathfind::marked_route flash_fade_route_;
+	std::chrono::steady_clock::time_point flash_fade_route_start_time_;
+	bool flash_fade_route_active_;
+
+	void update_flash_fade_route();
 
 };

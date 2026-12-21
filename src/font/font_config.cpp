@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2016 - 2024
+	Copyright (C) 2016 - 2025
 	by Chris Beck<render787@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -29,6 +29,9 @@
 
 
 #include <fontconfig/fontconfig.h>
+#ifdef _WIN32
+#include <pango/pangocairo.h>
+#endif
 
 static lg::log_domain log_font("font");
 #define DBG_FT LOG_STREAM(debug, log_font)
@@ -36,80 +39,69 @@ static lg::log_domain log_font("font");
 #define WRN_FT LOG_STREAM(warn, log_font)
 #define ERR_FT LOG_STREAM(err, log_font)
 
-namespace font {
-
-
+namespace font
+{
 namespace
 {
 
-// Current font family for sanserif and monospace fonts in the game
+/** Records the game's families for sans serif, script, and monospace fonts */
+struct font_families
+{
+	font_families() = default;
 
-t_string family_order_sans;
-t_string family_order_mono;
-t_string family_order_light;
-t_string family_order_script;
+	explicit font_families(const config& cfg)
+		: sans(cfg["family_order"].t_str())
+		, mono(cfg["family_order_monospace"].t_str())
+		, script(cfg["family_order_script"].t_str())
+	{
+		if(mono.empty()) {
+			ERR_FT << "No monospace font family defined, falling back to sans serif";
+			mono = sans;
+		}
 
-} // end anon namespace
+		if(script.empty()) {
+			ERR_FT << "No script font family defined, falling back to sans serif";
+			script = sans;
+		}
+	}
+
+	t_string sans;
+	t_string mono;
+	t_string script;
+};
+
+font_families families;
+
+} //namespace
 
 /***
  * Public interface
  */
 
 bool load_font_config()
-{
-	config cfg;
-	try {
-		const auto cfg_path = filesystem::get_wml_location("hardwired/fonts.cfg");
-		if(!cfg_path) {
-			ERR_FT << "could not resolve path to fonts.cfg, file not found";
-			return false;
-		}
-
-		filesystem::scoped_istream stream = preprocess_file(cfg_path.value());
-		read(cfg, *stream);
-	} catch(const config::error &e) {
-		ERR_FT << "could not read fonts.cfg:\n" << e.message;
-		return false;
-	}
-
-	auto fonts_config = cfg.optional_child("fonts");
-	if (!fonts_config)
-		return false;
-
-	family_order_sans = fonts_config["family_order"];
-	family_order_mono = fonts_config["family_order_monospace"];
-	family_order_light = fonts_config["family_order_light"];
-	family_order_script = fonts_config["family_order_script"];
-
-	if(family_order_mono.empty()) {
-		ERR_FT << "No monospace font family order defined, falling back to sans serif order";
-		family_order_mono = family_order_sans;
-	}
-
-	if(family_order_light.empty()) {
-		ERR_FT << "No light font family order defined, falling back to sans serif order";
-		family_order_light = family_order_sans;
-	}
-
-	if(family_order_script.empty()) {
-		ERR_FT << "No script font family order defined, falling back to sans serif order";
-		family_order_script = family_order_sans;
-	}
-
+try {
+	auto stream = preprocess_file(filesystem::get_wml_location("hardwired/fonts.cfg").value());
+	families = font_families{ io::read(*stream).mandatory_child("fonts") };
 	return true;
+
+} catch(const utils::bad_optional_access&) {
+	ERR_FT << "could not resolve path to fonts.cfg, file not found";
+	return false;
+
+} catch(const config::error& e) {
+	ERR_FT << "could not read fonts.cfg:\n" << e.message;
+	return false;
 }
 
 const t_string& get_font_families(family_class fclass)
 {
 	switch(fclass) {
-	case FONT_MONOSPACE:
-		return family_order_mono;
-	case FONT_LIGHT:
-		return family_order_light;
-	case FONT_SCRIPT:
-		return family_order_script;
+	case family_class::monospace:
+		return families.mono;
+	case family_class::script:
+		return families.script;
 	default:
-		return family_order_sans;
+		return families.sans;
 	}
 }
 
@@ -149,6 +141,23 @@ manager::manager()
 	{
 		LOG_FT << "Local font configuration loaded";
 	}
+
+#ifdef _WIN32
+	// Pango's default Windows back-end is the native win32/GDI one, which never
+	// consults fontconfig and thus never sees the custom fonts registered above.
+	// Setting PANGOCAIRO_BACKEND=fontconfig in main() is meant to prevent this,
+	// but on some Windows builds it has not reliably taken effect (since the
+	// SDL3 migration) before Pango's default font map is first created, so force
+	// it explicitly here instead of relying on that environment variable being
+	// seen in time.
+	PangoFontMap* fc_font_map = pango_cairo_font_map_new_for_font_type(CAIRO_FONT_TYPE_FT);
+	if(fc_font_map) {
+		pango_cairo_font_map_set_default(PANGO_CAIRO_FONT_MAP(fc_font_map));
+		g_object_unref(fc_font_map);
+	} else {
+		ERR_FT << "Could not create a fontconfig-backed Pango font map";
+	}
+#endif
 }
 
 manager::~manager()

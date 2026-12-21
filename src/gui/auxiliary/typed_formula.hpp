@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -60,6 +60,11 @@ public:
 	 */
 	explicit typed_formula(const std::string& str, const T value = T());
 
+	explicit typed_formula(T value);
+
+	/** Set the value for this object */
+	void set_value(T value) { value_ = value; }
+
 	/**
 	 * Returns the value, can only be used if the data is no formula.
 	 *
@@ -98,6 +103,8 @@ public:
 		return formula_.has_value();
 	}
 
+	template <typename U>
+	friend std::ostream& operator<<(std::ostream& os, const typed_formula<U>& formula);
 private:
 	/**
 	 * Converts the string to the template type.
@@ -146,6 +153,12 @@ typed_formula<T>::typed_formula(const std::string& str, const T value)
 	} else {
 		convert(str);
 	}
+}
+
+template<typename T>
+typed_formula<T>::typed_formula(const T value)
+	: formula_(), value_(value)
+{
 }
 
 template<typename T>
@@ -272,6 +285,17 @@ template<class T>
 inline void typed_formula<T>::convert(const std::string& str)
 {
 	value_ = lexical_cast_default<T>(str);
+}
+
+template <typename U>
+std::ostream& operator<<(std::ostream& os, const typed_formula<U>& formula)
+{
+	if(formula.has_formula()) {
+		os << *formula.formula_;
+	} else {
+		os << formula.value_;
+	}
+	return os;
 }
 
 } // namespace gui2
