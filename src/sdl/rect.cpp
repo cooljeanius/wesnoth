@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2014 - 2024
+	Copyright (C) 2014 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -16,11 +16,13 @@
 #include "sdl/point.hpp"
 #include "sdl/rect.hpp"
 
+#include <cmath>
+#include <algorithm>
 #include <ostream>
 
 bool operator==(const SDL_Rect& a, const SDL_Rect& b)
 {
-	return SDL_RectEquals(&a, &b) != SDL_FALSE;
+	return SDL_RectsEqual(&a, &b) != false;
 }
 
 bool operator!=(const SDL_Rect& a, const SDL_Rect& b)
@@ -36,12 +38,12 @@ std::ostream& operator<<(std::ostream& s, const SDL_Rect& r)
 
 bool rect::operator==(const rect& r) const
 {
-	return SDL_RectEquals(this, &r) != SDL_FALSE;
+	return SDL_RectsEqual(this, &r) != false;
 }
 
 bool rect::operator==(const SDL_Rect& r) const
 {
-	return SDL_RectEquals(this, &r) != SDL_FALSE;
+	return SDL_RectsEqual(this, &r) != false;
 }
 
 bool rect::empty() const
@@ -52,15 +54,15 @@ bool rect::empty() const
 bool rect::contains(int x, int y) const
 {
 	SDL_Point p{x, y};
-	return SDL_PointInRect(&p, this) != SDL_FALSE;
+	return SDL_PointInRect(&p, this) != false;
 }
 
 bool rect::contains(const point& point) const
 {
-	return SDL_PointInRect(&point, this) != SDL_FALSE;
+	return SDL_PointInRect(&point, this) != false;
 }
 
-bool rect::contains(const SDL_Rect& r) const
+bool rect::contains(const rect& r) const
 {
 	if(this->x > r.x) return false;
 	if(this->y > r.y) return false;
@@ -69,34 +71,34 @@ bool rect::contains(const SDL_Rect& r) const
 	return true;
 }
 
-bool rect::overlaps(const SDL_Rect& r) const
+bool rect::overlaps(const rect& r) const
 {
-	return SDL_HasIntersection(this, &r);
+	return SDL_HasRectIntersection(this, &r);
 }
 
-rect rect::minimal_cover(const SDL_Rect& other) const
+rect rect::minimal_cover(const rect& other) const
 {
 	rect result;
-	SDL_UnionRect(this, &other, &result);
+	SDL_GetRectUnion(this, &other, &result);
 	return result;
 }
 
-rect& rect::expand_to_cover(const SDL_Rect& other)
+rect& rect::expand_to_cover(const rect& other)
 {
-	SDL_UnionRect(this, &other, this);
+	SDL_GetRectUnion(this, &other, this);
 	return *this;
 }
 
-rect rect::intersect(const SDL_Rect& other) const
+rect rect::intersect(const rect& other) const
 {
 	rect result;
-	if(!SDL_IntersectRect(this, &other, &result)) {
+	if(!SDL_GetRectIntersection(this, &other, &result)) {
 		return rect();
 	}
 	return result;
 }
 
-void rect::clip(const SDL_Rect& other)
+void rect::clip(const rect& other)
 {
 	*this = this->intersect(other);
 }
@@ -105,6 +107,27 @@ void rect::shift(const point& other)
 {
 	this->x += other.x;
 	this->y += other.y;
+}
+
+rect rect::shifted_by(int x, int y) const
+{
+	rect res = *this;
+	res.x += x;
+	res.y += y;
+	return res;
+}
+
+rect rect::shifted_by(const point& other) const
+{
+	return shifted_by(other.x, other.y);
+}
+
+point rect::point_at(double x, double y) const
+{
+	return {
+		static_cast<int>(this->x + std::round(this->w * std::clamp(x, 0.0, 1.0))),
+		static_cast<int>(this->y + std::round(this->h * std::clamp(y, 0.0, 1.0)))
+	};
 }
 
 std::ostream& operator<<(std::ostream& s, const rect& r)

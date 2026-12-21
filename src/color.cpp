@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
 	This program is free software; you can redistribute it and/or modify
@@ -15,7 +15,7 @@
 #include "color.hpp"
 
 #include "serialization/string_utils.hpp"
-#include "utils/from_chars.hpp"
+#include "utils/charconv.hpp"
 
 #include <iomanip>
 #include <sstream>
@@ -71,7 +71,7 @@ color_t color_t::from_hex_string(std::string_view c)
 		throw std::invalid_argument("Color hex string should be exactly 6 digits (leading '#' optional)");
 	}
 
-	if(std::any_of(c.begin(), c.end(), [](const char& ch) { return std::isxdigit(ch) == 0; })) {
+	if(std::any_of(c.begin(), c.end(), [](const char& ch) { return utils::portable_isxdigit(ch) == 0; })) {
 		throw std::invalid_argument("Color hex string contains invalid characters");
 	}
 

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2024 - 2024
+	Copyright (C) 2024 - 2025
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
 	This program is free software; you can redistribute it and/or modify
@@ -30,6 +30,10 @@ struct preferences_list_defines
 	ADDPREF(_last_cache_cleaned_ver)
 	/** achievements completed for add-ons/UMC, are not steam achievements */
 	ADDPREF(achievements)
+	/** player names marked as either friends or as ignored */
+	ADDPREF(acquaintance)
+	/** whether to get the add-on icons when downloading the add-ons list */
+	ADDPREF(addon_icons)
 	/** the sort direction, ie: ascending */
 	ADDPREF(addon_manager_saved_order_direction)
 	/** the name of the column in the add-ons manager to use by default to sort results */
@@ -54,6 +58,8 @@ struct preferences_list_defines
 	ADDPREF(bell_volume)
 	/** whether to show the map before being given a side in online multiplayer */
 	ADDPREF(blindfold_replay)
+	/** the most recently selected RNG mode in the campaign selection dialog */
+	ADDPREF(campaign_rng_mode)
 	/** the add-ons server name, ie: add-ons.wesnoth.org */
 	ADDPREF(campaign_server)
 	/** the number of lines of chat to display in-game */
@@ -77,8 +83,8 @@ struct preferences_list_defines
 	ADDPREF(dir_bookmarks)
 	/** whether to automatically move units that were previously told to move towards hexes more than one turn away */
 	ADDPREF(disable_auto_moves)
-	/** used to enforce the FPS limit - minimum time between frame updates if the player's PC is capable of updating the screen faster than this */
-	ADDPREF(draw_delay)
+	/** maximum FPS, if set, at which to refresh the screen */
+	ADDPREF(refresh_rate)
 	/** whether to have the editor automatically update terrain transitions when placing terrain immediately, after the mouse click is released, or not at all */
 	ADDPREF(editor_auto_update_transitions)
 	/** the current add-on being used in the editor */
@@ -113,6 +119,8 @@ struct preferences_list_defines
 	ADDPREF(floating_labels)
 	/** whether to use fullscreen mode */
 	ADDPREF(fullscreen)
+	/** saved options for game creation */
+	ADDPREF(game_preset)
 	/** whether to show a hex grid overlay on the map */
 	ADDPREF(grid)
 	/** the gui2 theme name */
@@ -123,6 +131,8 @@ struct preferences_list_defines
 	ADDPREF(history)
 	/** the most recent multiplayer server hostname */
 	ADDPREF(host)
+	/** changed hotkeys */
+	ADDPREF(hotkey)
 	/** whether to play idle animations */
 	ADDPREF(idle_anim)
 	/** how frequently to play idle animations */
@@ -172,6 +182,8 @@ struct preferences_list_defines
 	ADDPREF(mp_level)
 	/** most recently selected type of game: scenario, campaign, random map, etc */
 	ADDPREF(mp_level_type)
+	/** most recently selected mp playing mode/connection type */
+	ADDPREF(mp_connect_type)
 	/** list of the last selected multiplayer modifications */
 	ADDPREF(mp_modifications)
 	/** whether to use a random start time for the scenario */
@@ -206,8 +218,6 @@ struct preferences_list_defines
 	ADDPREF(random_faction_mode)
 	/** whether to remember passwords typed into password fields */
 	ADDPREF(remember_password)
-	/** audio sample rate */
-	ADDPREF(sample_rate)
 	/** whether to save replays of games */
 	ADDPREF(save_replays)
 	/** the scroll speed */
@@ -216,6 +226,8 @@ struct preferences_list_defines
 	ADDPREF(scroll_threshold)
 	/** the most recently selected achievement group in the achievements dialog */
 	ADDPREF(selected_achievement_group)
+	/** contains the list of any player-entered multiplayer servers */
+	ADDPREF(server)
 	/** whether to show an orb over allied units */
 	ADDPREF(show_ally_orb)
 	/** whether to show an orb over disengaged units */
@@ -230,6 +242,8 @@ struct preferences_list_defines
 	ADDPREF(show_side_colors)
 	/** whether to show unit status (moved, unmoved, etc) for allied units as well */
 	ADDPREF(show_status_on_ally_orb)
+	/** whether to show the tips panel on titlescreen */
+	ADDPREF(show_tips)
 	/** whether to show an orb over units that haven't done anything */
 	ADDPREF(show_unmoved_orb)
 	/** whether to randomly assign sides in multiplayer games */
@@ -240,8 +254,6 @@ struct preferences_list_defines
 	ADDPREF(skip_mp_replay)
 	/** whether to play non-UI sounds */
 	ADDPREF(sound)
-	/** audio buffer size */
-	ADDPREF(sound_buffer_size)
 	/** the volume for playing sounds */
 	ADDPREF(sound_volume)
 	/** list of the last selected single player modifications */
@@ -314,6 +326,18 @@ struct preferences_list_defines
 	ADDPREF(server_message_notif)
 	/** whether to show the enabled server message sound or notification in the lobby as well */
 	ADDPREF(server_message_lobby)
+	/** opacity of the reach map border, 100 being 100% of the original image opacity, 0 being invisible */
+	ADDPREF(reach_map_border_opacity)
+	/** the color of the reach map */
+	ADDPREF(reach_map_color)
+	/** the color of tile borders of the reach map that are next to an enemy */
+	ADDPREF(reach_map_enemy_color)
+	/** opacity of the reach map tint, 100 being 100% of the original image opacity, 0 being invisible */
+	ADDPREF(reach_map_tint_opacity)
+	/** opacity of the reach map darkening, 100 being 100% of the original image opacity, 0 being invisible */
+	ADDPREF(reach_map_darken_opacity)
+	/** whether to darken unreachable areas with textured or solid black */
+	ADDPREF(reach_map_darken_tex)
 	/** whether to play a sound when the game is ready to be started */
 	ADDPREF(ready_for_start_sound)
 	/** whether to show a notification when the game is ready to be started */
@@ -367,6 +391,8 @@ struct preferences_list_defines
 	ADDPREF(middle_click_scrolls)
 	/** whether moving the mouse to the sides of the window scrolls around the map */
 	ADDPREF(mouse_scrolling)
+	/** whether to scale mouse cursors by the pixel scale multiplier */
+	ADDPREF(scale_cursors)
 	/** whether to scroll to a unit when an action is taken */
 	ADDPREF(scroll_to_action)
 	/** keep scrolling when the mouse moves outside the wesnoth window */
@@ -377,12 +403,17 @@ struct preferences_list_defines
 	ADDPREF(show_combat)
 	/** whether to show deprecation warnings for WML, lua, etc APIs */
 	ADDPREF(show_deprecation)
+	/** whether to show an indicator above defenders when an attack misses */
+	ADDPREF(show_attack_miss_indicator)
+	/** whether to use SIMD hardware acceleration for pixel operations */
+	ADDPREF(simd_enabled)
 	/** whether to use a 12 hour vs 24 hours clock in various places on the UI */
 	ADDPREF(use_twelve_hour_clock_format)
 
 	ENUM_AND_ARRAY(
 		_last_cache_cleaned_ver,
 		achievements,
+		acquaintance,
 		addon_manager_saved_order_direction,
 		addon_manager_saved_order_name,
 		alias,
@@ -395,6 +426,7 @@ struct preferences_list_defines
 		auto_save_max,
 		bell_volume,
 		blindfold_replay,
+		campaign_rng_mode,
 		campaign_server,
 		chat_lines,
 		chat_timestamp,
@@ -405,7 +437,7 @@ struct preferences_list_defines
 		delete_saves,
 		dir_bookmarks,
 		disable_auto_moves,
-		draw_delay,
+		refresh_rate,
 		editor_auto_update_transitions,
 		editor_chosen_addon,
 		editor_draw_hex_coordinates,
@@ -422,11 +454,13 @@ struct preferences_list_defines
 		fi_vacant_slots,
 		floating_labels,
 		fullscreen,
+		game_preset,
 		grid,
 		gui2_theme,
 		hide_whiteboard,
 		history,
 		host,
+		hotkey,
 		idle_anim,
 		idle_anim_rate,
 		lobby_joins,
@@ -441,6 +475,7 @@ struct preferences_list_defines
 		minimap_movement_coding,
 		minimap_terrain_coding,
 		moved_orb_color,
+		mp_connect_type,
 		mp_countdown,
 		mp_countdown_action_bonus,
 		mp_countdown_init_time,
@@ -467,11 +502,11 @@ struct preferences_list_defines
 		pixel_scale,
 		random_faction_mode,
 		remember_password,
-		sample_rate,
 		save_replays,
 		scroll,
 		scroll_threshold,
 		selected_achievement_group,
+		server,
 		show_ally_orb,
 		show_disengaged_orb,
 		show_enemy_orb,
@@ -479,12 +514,12 @@ struct preferences_list_defines
 		show_partial_orb,
 		show_side_colors,
 		show_status_on_ally_orb,
+		show_tips,
 		show_unmoved_orb,
 		shuffle_sides,
 		skip_ai_moves,
 		skip_mp_replay,
 		sound,
-		sound_buffer_size,
 		sound_volume,
 		sp_modifications,
 		stop_music_in_background,
@@ -513,11 +548,14 @@ struct preferences_list_defines
 		lobby_auto_open_whisper_windows,
 		middle_click_scrolls,
 		mouse_scrolling,
+		scale_cursors,
 		scroll_to_action,
 		scroll_when_mouse_outside,
 		show_all_units_in_help,
 		show_combat,
 		show_deprecation,
+		show_attack_miss_indicator,
+		simd_enabled,
 		use_twelve_hour_clock_format,
 		player_joins_sound,
 		player_joins_notif,
@@ -548,7 +586,14 @@ struct preferences_list_defines
 		turn_changed_lobby,
 		game_created_sound,
 		game_created_notif,
-		game_created_lobby
+		game_created_lobby,
+		addon_icons,
+		reach_map_border_opacity,
+		reach_map_tint_opacity,
+		reach_map_darken_opacity,
+		reach_map_darken_tex,
+		reach_map_color,
+		reach_map_enemy_color
 	)
 };
 using prefs_list = string_enums::enum_base<preferences_list_defines>;

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2014 - 2024
+	Copyright (C) 2014 - 2025
 	by Guorui Xi <kevin.xgr@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -126,7 +126,7 @@ bool simulated_move(int side, const map_location& from, const map_location& to, 
 bool simulated_recall(int side, const std::string& unit_id, const map_location& recall_location){
 	LOG_AI_SIM_ACTIONS << "Simulated recall";
 
-	team own_team = resources::gameboard->get_team(side);
+	team& own_team = resources::gameboard->get_team(side);
 	unit_ptr recall_unit = own_team.recall_list().extract_if_matches_id(unit_id);
 
 	helper_place_unit(*recall_unit, recall_location);
@@ -192,12 +192,12 @@ void helper_check_village(const map_location& loc, int side){
 
 	// Strip the village off all other sides.
 	int old_owner_side = 0;
-	for(std::vector<team>::iterator i = teams.begin(); i != teams.end(); ++i){
-		int i_side = std::distance(teams.begin(), i) + 1;
+	for(team& tm : teams) {
+		int i_side = tm.side();
 		if(!t || has_leader || t->is_enemy(i_side)){
-			if(i->owns_village(loc)){
+			if(tm.owns_village(loc)){
 				old_owner_side = i_side;
-				i->lose_village(loc);
+				tm.lose_village(loc);
 				DBG_AI_SIM_ACTIONS << "side " << i_side << " losts village at " << loc;
 			}
 		}

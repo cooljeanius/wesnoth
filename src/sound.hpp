@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -16,54 +16,49 @@
 #pragma once
 
 #include "events.hpp"
+#include "map/location.hpp"
+#include "sound_tracks.hpp"
 #include "sound_music_track.hpp"
 #include "utils/optional_fwd.hpp"
 
+#include <map>
 #include <string>
 
 class config;
 
 namespace sound {
 
-enum channel_group {
-	NULL_CHANNEL = -1,
-	SOUND_SOURCES = 0,
-	SOUND_BELL,
-	SOUND_TIMER,
-	SOUND_UI,
-	SOUND_FX
-};
-
 std::string current_driver();
 std::vector<std::string> enumerate_drivers();
 
 struct driver_status
 {
-	bool initialized;
-	int frequency;
-	uint16_t format;
-	int channels;
-	int chunk_size;
+	bool initialized{false};
+	int frequency{0};
+	SDL_AudioFormat format{SDL_AUDIO_UNKNOWN};
+	int channels{0};
 
 	static driver_status query();
 };
 
 bool init_sound();
 void close_sound();
-void reset_sound();
 
 void stop_music();
 void stop_sound();
 void stop_UI_sound();
 void stop_bell();
 
+void restart_music();
+void restart_sound();
+void restart_bell();
+void restart_UI_sound();
+
 // Read config entry, alter track list accordingly.
 void play_music_config(const config &music_node, bool allow_interrupt_current_track = false, int i = -1);
 // Act on any track list changes from above.
 void commit_music_changes();
 
-// Play this particular music file over and over and over.
-void play_music_repeatedly(const std::string& id);
 // Play this particular music file once, then silence.
 void play_music_once(const std::string& id);
 // Empty the playlist
@@ -72,34 +67,36 @@ void empty_playlist();
 void play_music();
 
 // Change parameters of a playing sound, given its id
-void reposition_sound(int id, unsigned int distance);
-#define DISTANCE_SILENT		255
+void reposition_sound(unsigned id, unsigned int distance);
+
+constexpr inline int distance_silent = 255;
+constexpr inline int distance_none = 0;
 
 // Check if there's a sound associated with given id playing
 bool is_sound_playing(int id);
 
 // Stop sound associated with a given id
-void stop_sound(int id);
+void stop_sound(unsigned id);
 
 // Play sound, or random one of comma-separated sounds.
-void play_sound(const std::string& files, channel_group group = SOUND_FX, unsigned int repeats = 0);
+void play_sound(const std::string& files, sound_tracks::type group = sound_tracks::type::sound_fx, unsigned int repeats = 0);
 
 // Play sound, or random one of comma-separated sounds. Use specified
 // distance and associate it with specified id (of a sound source).
-void play_sound_positioned(const std::string &files, int id, int repeats, unsigned int distance);
+void play_sound_positioned(const std::string &files, int repeats, unsigned int distance, unsigned int id);
 
 // Play sound, or random one of comma-separated sounds in bell channel
 void play_bell(const std::string& files);
 
 // Play sound, or random one of comma-separated sounds in timer channel
-void play_timer(const std::string& files, int loop_ticks, int fadein_ticks);
+void play_timer(const std::string& files, const std::chrono::milliseconds& loop_ticks, const std::chrono::milliseconds& fadein_ticks);
 
 // Play user-interface sound, or random one of comma-separated sounds.
 void play_UI_sound(const std::string& files);
 
 // A class to periodically check for new music that needs to be played
 class music_thinker : public events::pump_monitor {
-	void process(events::pump_info &info);
+	void process();
 };
 
 // A class to mute music when the game is in background
@@ -113,17 +110,55 @@ public:
 // Save music playlist for snapshot
 void write_music_play_list(config& snapshot);
 
-int get_music_volume();
-int get_sound_volume();
-void set_music_volume(int vol);
-void set_sound_volume(int vol);
-void set_bell_volume(int vol);
-void set_UI_volume(int vol);
+class volume
+{
+public:
+	constexpr explicit volume(float factor)
+		: gain(factor)
+	{
+	}
 
-utils::optional<unsigned int> get_current_track_index();
+	constexpr static volume from_percent(float percentage)
+	{ return volume{percentage / 100.f}; }
+
+	constexpr float as_percent() const
+	{ return gain * 100.f; }
+
+	/** Implicit conversion for use with SDL. */
+	constexpr operator float() const
+	{ return gain; }
+
+	constexpr auto operator*(const volume& other) const
+	{ return volume{gain * other.gain}; }
+
+	constexpr auto operator/(const volume& other) const
+	{ return volume{gain / other.gain}; }
+
+	constexpr auto operator+(const volume& other) const
+	{ return volume{gain + other.gain}; }
+
+	constexpr auto operator-(const volume& other) const
+	{ return volume{gain - other.gain}; }
+
+private:
+	float gain{1.0};
+};
+
+constexpr inline volume silence{0.f};
+constexpr inline volume full_volume{1.f};
+constexpr inline volume max_volume{1.28f};
+
+volume get_music_volume();
+volume get_sound_volume();
+
+void set_music_volume(volume vol);
+void set_sound_volume(volume vol);
+void set_bell_volume(volume vol);
+void set_UI_volume(volume vol);
+
+utils::optional<std::size_t> get_current_track_index();
 std::shared_ptr<sound::music_track> get_current_track();
 std::shared_ptr<sound::music_track> get_previous_music_track();
-void set_previous_track(std::shared_ptr<music_track>);
 unsigned int get_num_tracks();
 void remove_track(unsigned int i);
 void play_track(unsigned int i);

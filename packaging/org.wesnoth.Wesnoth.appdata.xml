@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright 2017 The Battle for Wesnoth Project -->
-<component type="desktop">
+<?xml version="1.0" ?><!-- Copyright 2017 The Battle for Wesnoth Project --><component type="desktop">
   <id>org.wesnoth.Wesnoth</id>
   <replaces>
     <id>org.wesnoth.Wesnoth.desktop</id>
@@ -119,7 +117,6 @@
   <translation type="gettext">wesnoth-anl</translation>
   <translation type="gettext">wesnoth-tutorial</translation>
   <translation type="gettext">wesnoth-did</translation>
-  <translation type="gettext">wesnoth-dm</translation>
   <translation type="gettext">wesnoth-dw</translation>
   <translation type="gettext">wesnoth-ei</translation>
   <translation type="gettext">wesnoth-httt</translation>
@@ -132,6 +129,7 @@
   <translation type="gettext">wesnoth-tb</translation>
   <translation type="gettext">wesnoth-thow</translation>
   <translation type="gettext">wesnoth-trow</translation>
+  <translation type="gettext">wesnoth-tdg</translation>
   <translation type="gettext">wesnoth-tsg</translation>
   <translation type="gettext">wesnoth-utbs</translation>
-</component>
+<releases><release version="1.19.28" date="2026-09-21T00:48:35Z"/></releases></component>

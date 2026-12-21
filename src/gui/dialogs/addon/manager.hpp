@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -22,6 +22,8 @@
 #include "gui/dialogs/modal_dialog.hpp"
 #include "gui/widgets/addon_list.hpp"
 
+#include "utils/optional_fwd.hpp"
+
 
 namespace gui2
 {
@@ -34,7 +36,7 @@ namespace dialogs
 class addon_manager : public modal_dialog
 {
 public:
-	explicit addon_manager(addons_client& client);
+	explicit addon_manager(addons_client& client, const utils::optional<ADDON_TYPE> initial_type_filter = utils::nullopt);
 
 	bool get_need_wml_cache_refresh() const
 	{
@@ -67,17 +69,19 @@ private:
 
 	virtual const std::string& window_id() const override;
 
-	virtual void pre_show(window& window) override;
+	virtual void pre_show() override;
 
 	void fetch_addons_list();
 	void load_addon_list();
 
-	void reload_list_and_reselect_item(const std::string id);
+	void reload_list_and_reselect_item(const std::string& id);
 
 	/** Config which contains the list with the campaigns. */
 	config cfg_;
 
 	addons_client& client_;
+
+	utils::optional<ADDON_TYPE> initial_type_filter_;
 
 	addons_list addons_;
 
@@ -130,6 +134,7 @@ private:
 	}
 
 	void update_all_addons();
+	void info();
 
 	void apply_filters();
 	void order_addons();
@@ -143,7 +148,7 @@ private:
 	boost::dynamic_bitset<> get_lang_filter_visibility() const;
 
 	void on_selected_version_change();
-	bool exit_hook(window& window);
+	bool exit_hook();
 };
 
 } // namespace dialogs

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,19 +15,23 @@
 
 #pragma once
 
-#include <SDL2/SDL_events.h>
+#include <SDL3/SDL_events.h>
 #include <vector>
 #include <list>
 #include <functional>
 
+#ifdef _WIN32
+// Win32 API forward declaration (full definition in WinUser.h)
+typedef struct tagMSG MSG;
+#endif
+
 //our user-defined double-click event type
-#define DOUBLE_CLICK_EVENT SDL_USEREVENT
-#define TIMER_EVENT (SDL_USEREVENT + 1)
-#define HOVER_REMOVE_POPUP_EVENT (SDL_USEREVENT + 2)
-#define DRAW_EVENT (SDL_USEREVENT + 3)
-#define CLOSE_WINDOW_EVENT (SDL_USEREVENT + 4)
-#define SHOW_HELPTIP_EVENT (SDL_USEREVENT + 5)
-#define INVOKE_FUNCTION_EVENT (SDL_USEREVENT + 6)
+#define TIMER_EVENT (SDL_EVENT_USER + 1)
+#define HOVER_REMOVE_POPUP_EVENT (SDL_EVENT_USER + 2)
+#define DRAW_EVENT (SDL_EVENT_USER + 3)
+#define CLOSE_WINDOW_EVENT (SDL_EVENT_USER + 4)
+#define SHOW_HELPTIP_EVENT (SDL_EVENT_USER + 5)
+#define INVOKE_FUNCTION_EVENT (SDL_EVENT_USER + 6)
 
 namespace events
 {
@@ -120,6 +124,8 @@ void focus_handler(const sdl_handler* ptr);
 
 bool has_focus(const sdl_handler* ptr, const SDL_Event* event);
 
+void set_main_thread();
+
 // whether the currently executing thread is the main thread.
 bool is_in_main_thread();
 
@@ -150,20 +156,12 @@ void draw();
 inline void pump_and_draw() { pump(); draw(); }
 // TODO: draw_manager - should this also raise_process_event? Some things do some don't
 
-struct pump_info {
-	pump_info() : resize_dimensions(), ticks_(0) {}
-	std::pair<int,int> resize_dimensions;
-	int ticks(unsigned *refresh_counter=nullptr, unsigned refresh_rate=1);
-private:
-	int ticks_; //0 if not calculated
-};
-
 class pump_monitor {
 //pump_monitors receive notification after an events::pump() occurs
 public:
 	pump_monitor();
 	virtual ~pump_monitor();
-	virtual void process(pump_info& info) = 0;
+	virtual void process() = 0;
 };
 
 void raise_process_event();
@@ -178,12 +176,43 @@ void process_tooltip_strings(int mousex, int mousey);
 /**
  * Is the event an input event?
  *
- * @returns                       Whether or not the event is an input event.
+ * @returns     Whether or not the event is an input event.
  */
 bool is_input(const SDL_Event& event);
 
+/**
+ * Check if this mouse button event is caused by a touch
+ *
+ * @returns      Whether or not this event is caused by a touch
+ */
+bool is_touch(const SDL_MouseButtonEvent& event);
+
+/**
+ * Check if this mouse motion event is caused by a touch
+ *
+ * @returns      Whether or not this event is caused by a touch
+ */
+bool is_touch(const SDL_MouseMotionEvent& event);
+
 /** Discards all input events. */
 void discard_input();
+
+#ifdef _WIN32
+/**
+ * Callback passed to SDL_SetWindowsMessageHook.
+ *
+ * Handles anything which interacts with the Windows event loop.
+ * Currently, this is limited to interactions with taskbar toast
+ * notifications.
+ *
+ * @param userdata    Arbitrary userdata passed to SDL_SetWindowsMessageHook.
+ * @param msg         A pointer to a Win32 event structure to process.
+ *
+ * @returns           Whether the Windows event loop should continue
+ *                    processing this message.
+ */
+bool handle_windows_message(void* userdata, MSG* msg);
+#endif
 
 }
 
