@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
 	This program is free software; you can redistribute it and/or modify
@@ -20,7 +20,7 @@
 #include "filesystem.hpp"
 #include "game_version.hpp"
 #include "gettext.hpp"
-#include "gui/auxiliary/find_widget.hpp"
+#include "gui/gui.hpp"
 #include "gui/dialogs/message.hpp"
 #include "gui/widgets/listbox.hpp"
 #include "gui/widgets/window.hpp"
@@ -41,10 +41,14 @@ REGISTER_DIALOG(migrate_version_selection)
 
 void migrate_version_selection::execute()
 {
-	migrate_version_selection mig = migrate_version_selection();
+	migrate_version_selection mig;
 	if(mig.versions_.size() > 0) {
 		mig.show();
 	} else {
+		// Select initial theme for Wesnoth, fresh install
+		prefs::get().set_initial_gui2_theme();
+		gui2::switch_theme(prefs::get().gui2_theme());
+
 		gui2::show_message(_("No Other Version Found"), _("This would import settings from a previous version of Wesnoth, but no other version was found on this device"), gui2::dialogs::message::button_style::auto_close);
 	}
 }
@@ -67,26 +71,20 @@ migrate_version_selection::migrate_version_selection()
 	}
 }
 
-void migrate_version_selection::pre_show(window& window)
+void migrate_version_selection::pre_show()
 {
-	listbox& version_list = find_widget<listbox>(&window, "versions_listbox", false);
+	listbox& version_list = find_widget<listbox>("versions_listbox");
 
 	for(const auto& version : versions_) {
-		widget_data data;
-		widget_item item_label;
-
-		item_label["label"] = version;
-		data["version_label"] = item_label;
-
-		version_list.add_row(data);
+		version_list.add_row(widget_data{{ "version_label", {{ "label", version }}}});
 	}
 }
 
-void migrate_version_selection::post_show(window& window)
+void migrate_version_selection::post_show()
 {
 	if(get_retval() == gui2::OK) {
 		std::string current_version_str = filesystem::get_version_path_suffix();
-		listbox& version_list = find_widget<listbox>(&window, "versions_listbox", false);
+		listbox& version_list = find_widget<listbox>("versions_listbox");
 		int selected_row = version_list.get_selected_row();
 		std::string selected = versions_.at(selected_row);
 
@@ -143,7 +141,13 @@ void migrate_version_selection::post_show(window& window)
 		// otherwise the copied files won't be used and also will get overwritten/deleted when Wesnoth closes
 
 		prefs::get().reload_preferences();
+
+		// TODO: remove after 1.20. (Not used after that. Needs no replacement.)
+		prefs::get().set_campaign_rng_mode_default_for_migration();
 	}
+
+	prefs::get().set_initial_gui2_theme();
+	gui2::switch_theme(prefs::get().gui2_theme());
 }
 
 /**

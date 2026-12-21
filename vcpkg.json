@@ -2,15 +2,15 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "wesnoth-dependencies",
   "version": "0.0.1",
-  "builtin-baseline": "1580d2238574df45fa018afcfb375fffbebca244",
+  "builtin-baseline": "ba33ef1a2fb3c6519e819cd767bb8fd1677f1323",
   "dependencies": [
-    "sdl2",
+    "sdl3",
     {
-      "name": "sdl2-image",
-      "features": [ "libjpeg-turbo", "libwebp" ]
+      "name": "sdl3-image",
+      "features": [ "jpeg", "png", "webp" ]
     },
     "libwebp",
-    "sdl2-mixer",
+    "sdl3-mixer",
     "bzip2",
     "zlib",
     "pango",
@@ -19,6 +19,18 @@
     "libvorbis",
     "libogg",
     "openssl",
+    {
+      "name": "gettext-libintl",
+      "platform": "osx"
+    },
+    {
+      "name": "readline",
+      "platform": "osx"
+    },
+    {
+      "name": "wavpack",
+      "platform": "osx"
+    },
     "boost-filesystem",
     "boost-graph",
     "boost-iostreams",
@@ -44,6 +56,8 @@
     "boost-spirit",
     "boost-test",
     "boost-process",
+    "boost-multi-array",
+    "boost-coroutine",
     {
       "name": "curl",
       "features": [ "openssl" ]

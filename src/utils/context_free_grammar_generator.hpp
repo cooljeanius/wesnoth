@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2016 - 2024
+	Copyright (C) 2016 - 2025
 	by Ján Dugáček
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -50,6 +50,7 @@ public:
 	 * @return the word
 	 */
 	std::string generate() const override;
+	std::string type() const override { return "cfg"; }
 
 	~context_free_grammar_generator();
 };

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2014 - 2024
+	Copyright (C) 2014 - 2025
 	by Chris Beck <render787@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -86,5 +86,5 @@ private :
 public:
 
 	explicit operator bool() const
-	{ return unit_.get() != nullptr; }
+	{ return unit_ != nullptr; }
 };

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2009 - 2024
+	Copyright (C) 2009 - 2025
 	by Tomasz Sniatowski <kailoran@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,10 +15,9 @@
 
 #include "gui/dialogs/multiplayer/lobby_player_list_helper.hpp"
 
-#include "font/text_formatting.hpp"
+#include "serialization/markup.hpp"
 #include "game_initialization/lobby_data.hpp"
 #include "gettext.hpp"
-#include "gui/auxiliary/find_widget.hpp"
 #include "gui/widgets/label.hpp"
 #include "gui/widgets/toggle_panel.hpp"
 #include "gui/widgets/tree_view.hpp"
@@ -40,7 +39,7 @@ lobby_player_list_helper::sub_list::sub_list(tree_view* parent_tree, const std::
 		root->unfold();
 	}
 
-	label_player_count = find_widget<label>(root, "player_count", false, true);
+	label_player_count = root->find_widget<label>("player_count", false, true);
 	assert(label_player_count);
 }
 
@@ -77,11 +76,11 @@ void lobby_player_list_helper::update(const std::vector<mp::user_info>& user_inf
 			icon_ss << "-lobby";
 			break;
 		case mp::user_info::user_state::SEL_GAME:
-			name = font::span_color({0, 255, 255}, name);
+			name = markup::span_color(color_t(0, 255, 255), name);
 			icon_ss << (user.observing ? "-obs" : "-playing");
 			break;
 		case mp::user_info::user_state::GAME:
-			name = font::span_color(font::GRAY_COLOR, name);
+			name = markup::span_color(font::GRAY_COLOR, name);
 			icon_ss << (user.observing ? "-obs" : "-playing");
 			break;
 		}
@@ -150,7 +149,7 @@ void lobby_player_list_helper::update(const std::vector<mp::user_info>& user_inf
 			info_map.try_emplace(node, info);
 
 			connect_signal_mouse_left_double_click(
-				find_widget<toggle_panel>(node, "tree_view_node_label", false),
+				node->find_widget<toggle_panel>("tree_view_node_label"),
 				std::bind(user_callback, info)
 			);
 		}
@@ -166,7 +165,11 @@ void lobby_player_list_helper::update(const std::vector<mp::user_info>& user_inf
 
 void lobby_player_list_helper::init(window& w)
 {
-	tree = find_widget<tree_view>(&w, "player_tree", false, true);
+	tree = w.find_widget<tree_view>("player_tree", false, true);
+
+	// Jump to a newly-selected player's game if they are in one.
+	// A non-visible game will just leave no game selected.
+	connect_signal_notify_modified(*tree, std::bind(&lobby_player_list_helper::selected_node_changed, this));
 
 	player_lists = {
 		sub_list{tree, _("Selected Game"), true},
@@ -178,6 +181,18 @@ void lobby_player_list_helper::init(window& w)
 const mp::user_info* lobby_player_list_helper::get_selected_info() const
 {
 	return info_map.at(tree->selected_item());
+}
+
+void lobby_player_list_helper::selected_node_changed()
+{
+	// Group headers ('Selected Game', 'Lobby', 'Other Games') are tree_view_nodes
+	// too and can become the selected node (eg by clicking one to fold/unfold it)
+	// but only player leaf nodes are ever added to info_map. So look up here
+	// rather than using get_selected_info(), which would throw an exception via
+	// info_map.at() in that case.
+	if(const auto it = info_map.find(tree->selected_item()); it != info_map.end()) {
+		game_select_callback(it->second);
+	}
 }
 
 } // namespace gui2

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2006 - 2024
+	Copyright (C) 2006 - 2025
 	by Karol Nowak <grzywacz@sul.uni.lodz.pl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,22 +15,22 @@
 
 #include "display.hpp"
 #include "random.hpp"
+#include "serialization/chrono.hpp"
 #include "sound.hpp"
 #include "soundsource.hpp"
 
-#include <SDL2/SDL_timer.h>
-
 namespace soundsource {
 
+using namespace std::chrono_literals;
 const unsigned DEFAULT_CHANCE           = 100;
-const unsigned DEFAULT_DELAY            = 1000;
+const auto DEFAULT_DELAY                = 1000ms;
 
 unsigned int positional_source::last_id = 0;
 
-manager::manager(const display &disp) :
-	observer(),
-	sources_(),
-	disp_(disp)
+manager::manager(const display& disp)
+	: observer()
+	, sources_()
+	, disp_(disp)
 {
 	disp_.scroll_event().attach_handler(this);
 	update_positions();
@@ -80,48 +80,48 @@ bool manager::contains(const std::string& id)
 
 void manager::update()
 {
-	unsigned int time = SDL_GetTicks();
+	auto time = std::chrono::steady_clock::now();
 
-	for(positional_source_iterator it = sources_.begin(); it != sources_.end(); ++it) {
-		(*it).second->update(time, disp_);
+	for(const auto& [source_id, source] : sources_) {
+		source->update(time, disp_);
 	}
 }
 
 void manager::update_positions()
 {
-	unsigned int time = SDL_GetTicks();
+	auto time = std::chrono::steady_clock::now();
 
-	for(positional_source_iterator it = sources_.begin(); it != sources_.end(); ++it) {
-		(*it).second->update_positions(time, disp_);
+	for(const auto& [source_id, source] : sources_) {
+		source->update_positions(time, disp_);
 	}
 }
 
 void manager::write_sourcespecs(config& cfg) const
 {
-	for(positional_source_const_iterator i = sources_.begin(); i != sources_.end(); ++i) {
-		assert(i->second);
+	for(const auto& [source_id, source] : sources_) {
+		assert(source);
 
 		config& child = cfg.add_child("sound_source");
-		child["id"] = i->first;
-		i->second->write_config(child);
+		child["id"] = source_id;
+		source->write_config(child);
 	}
 }
 
-positional_source::positional_source(const sourcespec &spec) :
-	last_played_(0),
-	min_delay_(spec.minimum_delay()),
-	chance_(spec.chance()),
-	loops_(spec.loops()),
-	id_(last_id++),
-	range_(spec.full_range()),
-	faderange_(spec.fade_range()),
-	check_fogged_(spec.check_fogged()),
-	check_shrouded_(spec.check_shrouded()),
-	files_(spec.files()),
-	locations_(spec.get_locations())
+positional_source::positional_source(const sourcespec& spec)
+	: last_played_()
+	, min_delay_(spec.minimum_delay())
+	, chance_(spec.chance())
+	, loops_(spec.loops())
+	, id_(last_id++)
+	, range_(spec.full_range())
+	, faderange_(spec.fade_range())
+	, check_fogged_(spec.check_fogged())
+	, check_shrouded_(spec.check_shrouded())
+	, files_(spec.files())
+	, locations_(spec.get_locations())
 {
-	assert(range_ > 0);
-	assert(faderange_ > 0);
+	assert(range_ >= 0);
+	assert(faderange_ >= 0);
 }
 
 positional_source::~positional_source()
@@ -134,9 +134,9 @@ bool positional_source::is_global() const
 	return locations_.empty();
 }
 
-void positional_source::update(unsigned int time, const display &disp)
+void positional_source::update(const std::chrono::steady_clock::time_point& time, const display &disp)
 {
-	if (time - last_played_ < static_cast<unsigned>(min_delay_) || sound::is_sound_playing(id_))
+	if (time - last_played_ < min_delay_ || sound::is_sound_playing(id_))
 		return;
 
 	int i = randomness::rng::default_instance().get_random_int(1, 100);
@@ -147,11 +147,11 @@ void positional_source::update(unsigned int time, const display &disp)
 		// If no locations have been specified, treat the source as if
 		// it was present everywhere on the map
 		if(locations_.empty()) {
-			sound::play_sound_positioned(files_, id_, loops_, 0);	// max volume
+			sound::play_sound_positioned(files_, loops_, 0, id_);	// max volume
 			return;
 		}
 
-		int distance_volume = DISTANCE_SILENT;
+		int distance_volume = sound::distance_silent;
 		for(const map_location& l : locations_) {
 			int v = calculate_volume(l, disp);
 			if(v < distance_volume) {
@@ -159,22 +159,22 @@ void positional_source::update(unsigned int time, const display &disp)
 			}
 		}
 
-		if(distance_volume >= DISTANCE_SILENT)
+		if(distance_volume >= sound::distance_silent)
 			return;
 
-		sound::play_sound_positioned(files_, id_, loops_, distance_volume);
+		sound::play_sound_positioned(files_, loops_, distance_volume, id_);
 	}
 }
 
-void positional_source::update_positions(unsigned int time, const display &disp)
+void positional_source::update_positions(const std::chrono::steady_clock::time_point& time, const display &disp)
 {
 	if(is_global()) {
 		return;
 	}
 
-	int distance_volume = DISTANCE_SILENT;
-	for(std::vector<map_location>::iterator i = locations_.begin(); i != locations_.end(); ++i) {
-		int v = calculate_volume(*i, disp);
+	int distance_volume = sound::distance_silent;
+	for(const map_location& loc : locations_) {
+		int v = calculate_volume(loc, disp);
 		if(v < distance_volume) {
 			distance_volume = v;
 		}
@@ -189,13 +189,13 @@ void positional_source::update_positions(unsigned int time, const display &disp)
 
 int positional_source::calculate_volume(const map_location &loc, const display &disp)
 {
-	assert(range_ > 0);
-	assert(faderange_ > 0);
+	assert(range_ >= 0);
+	assert(faderange_ >= 0);
 
 	if((check_shrouded_ && disp.shrouded(loc)) || (check_fogged_ && disp.fogged(loc)))
-		return DISTANCE_SILENT;
+		return sound::distance_silent;
 
-	SDL_Rect area = disp.map_area();
+	rect area = disp.map_area();
 	map_location center = disp.hex_clicked_on(area.x + area.w / 2, area.y + area.h / 2);
 	int distance = distance_between(loc, center);
 
@@ -203,8 +203,12 @@ int positional_source::calculate_volume(const map_location &loc, const display &
 		return 0;
 	}
 
+	if(faderange_ == 0) {
+		return sound::distance_silent;
+	}
+
 	return static_cast<int>((((distance - range_)
-			/ static_cast<double>(faderange_)) * DISTANCE_SILENT));
+			/ static_cast<double>(faderange_)) * sound::distance_silent));
 }
 
 void positional_source::write_config(config& cfg) const
@@ -234,19 +238,18 @@ void sourcespec::write(config& cfg) const
 	write_locations(locations_, cfg);
 }
 
-sourcespec::sourcespec(const config& cfg) :
-	id_(cfg["id"]),
-	files_(cfg["sounds"]),
-	min_delay_(cfg["delay"].to_int(DEFAULT_DELAY)),
-	chance_(cfg["chance"].to_int(DEFAULT_CHANCE)),
-	loops_(cfg["loop"]),
-	range_(cfg["full_range"].to_int(3)),
-	faderange_(cfg["fade_range"].to_int(14)),
-	check_fogged_(cfg["check_fogged"].to_bool(true)),
-	check_shrouded_(cfg["check_shrouded"].to_bool(true)),
-	locations_()
+sourcespec::sourcespec(const config& cfg)
+	: id_(cfg["id"])
+	, files_(cfg["sounds"])
+	, min_delay_(chrono::parse_duration(cfg["delay"], DEFAULT_DELAY))
+	, chance_(cfg["chance"].to_int(DEFAULT_CHANCE))
+	, loops_(cfg["loop"].to_int())
+	, range_(cfg["full_range"].to_int(3))
+	, faderange_(cfg["fade_range"].to_int(14))
+	, check_fogged_(cfg["check_fogged"].to_bool(true))
+	, check_shrouded_(cfg["check_shrouded"].to_bool(true))
+	, locations_(read_locations(cfg))
 {
-	read_locations(cfg, locations_);
 }
 
 } // namespace soundsource

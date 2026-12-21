@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2012 - 2024
+	Copyright (C) 2012 - 2025
 	by Iris Morelle <shadowm2006@gmail.com>
 	Copyright (C) 2008 - 2018 by Jörg Hinrichs <joerg.hinrichs@alice-dsl.de>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
@@ -28,6 +28,14 @@ public:
 
 	/** The execute function. See @ref modal_dialog for more information. */
 	DEFINE_SIMPLE_EXECUTE_WRAPPER(mp_host_game_prompt)
+
+	/**
+	 * Shows the prompt unless the player has disabled it.
+	 *
+	 * @returns true if hosting should go ahead, i.e. the prompt is
+	 *          disabled or the player accepted it.
+	 */
+	static bool execute_if_enabled();
 
 private:
 	virtual const std::string& window_id() const override;
