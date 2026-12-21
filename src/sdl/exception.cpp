@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2014 - 2024
+	Copyright (C) 2014 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,7 +15,7 @@
 
 #include "sdl/exception.hpp"
 
-#include <SDL2/SDL_error.h>
+#include <SDL3/SDL_error.h>
 
 namespace sdl
 {

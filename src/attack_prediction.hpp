@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2007 - 2024
+	Copyright (C) 2007 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -34,7 +34,7 @@ struct combatant
 	combatant& operator=(const combatant &) = delete;
 
 	/** Simulate a fight!  Can be called multiple times for cumulative calculations. */
-	void fight(combatant &opponent, bool levelup_considered=true);
+	void fight(combatant &opponent, bool levelup_considered=true, bool use_biased_rng=false);
 
 	/** Resulting probability distribution (might be not as large as max_hp) */
 	std::vector<double> hp_dist;

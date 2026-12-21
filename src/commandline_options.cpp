@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2011 - 2024
+	Copyright (C) 2011 - 2025
 	by Lukasz Dobrogowski <lukasz.dobrogowski@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -29,6 +29,11 @@
 #include <boost/program_options/variables_map.hpp>  // for variables_map, etc
 
 #include <array>
+#include <string>
+
+#ifndef _WIN32
+# include <unistd.h>  // for isatty
+#endif
 
 namespace po = boost::program_options;
 
@@ -70,12 +75,13 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, campaign_skip_story(false)
 	, clock(false)
 	, core_id()
-	, data_path(false)
+	, print_data_path(false)
 	, data_dir()
 	, debug(false)
 	, debug_lua(false)
 	, strict_lua(false)
 	, allow_insecure(false)
+	, addon_server_info(false)
 #ifdef DEBUG_WINDOW_LAYOUT_GRAPHS
 	, debug_dot_domain()
 	, debug_dot_level()
@@ -105,10 +111,10 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, max_fps()
 	, noaddons(false)
 	, nocache(false)
-	, nodelay(false)
 	, nogui(false)
 	, nobanner(false)
 	, nomusic(false)
+	, no_simd(false)
 	, nosound(false)
 	, new_widgets(false)
 	, preprocess(false)
@@ -128,18 +134,18 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, screenshot(false)
 	, screenshot_map_file()
 	, screenshot_output_file()
-	, script_file()
 	, plugin_file()
 	, script_unsafe_mode(false)
 	, strict_validation(false)
 	, test()
+	, list_wml_tests(false)
 	, unit_test()
 	, headless_unit_test(false)
 	, noreplaycheck(false)
 	, mptest(false)
-	, usercache_path(false)
+	, print_usercache_path(false)
 	, usercache_dir()
-	, userdata_path(false)
+	, print_userdata_path(false)
 	, userdata_dir()
 	, validcache(false)
 	, validate_core(false)
@@ -161,7 +167,13 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 #endif
 	, no_log_sanitize(false)
 	, log_to_file(false)
-	, no_log_to_file(false)
+	, no_log_to_file(
+#ifdef _WIN32
+					 false
+#else
+					 isatty(STDOUT_FILENO) // default to no log file if stdout is a tty
+#endif
+	  )
 	, translation_percent()
 	, args_(args.begin() + 1, args.end())
 	, args0_(*args.begin())
@@ -175,13 +187,14 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	general_opts.add_options()
 		("all-translations", "Show all translations, even incomplete ones.")
 		("clock", "Adds the option to show a clock for testing the drawing timer.")
-		("core", po::value<std::string>(), "overrides the loaded core with the one whose id is specified.")
-		("data-dir", po::value<std::string>(), "overrides the data directory with the one specified.")
+		("core", po::value<std::string>(), "Overrides the loaded core with the one whose id is specified.")
+		("data-dir", po::value<std::string>(), "Overrides the data directory with the one specified. The data directory is the one that contains subdirectories 'data', 'fonts', 'images' and others.")
 		("data-path", "prints the path of the data directory and exits." IMPLY_TERMINAL)
 		("debug,d", "enables additional command mode options in-game.")
 		("debug-lua", "enables some Lua debugging mechanisms")
 		("strict-lua", "disallow deprecated Lua API calls")
 		("allow-insecure", "Allows sending a plaintext password over an unencrypted connection. Should only ever be used for local testing.")
+		("addon-server-info", "Shows a button on the add-ons manager to query the add-ons server for various information.")
 #ifdef DEBUG_WINDOW_LAYOUT_GRAPHS
 		("debug-dot-level", po::value<std::string>(), "sets the level of the debug dot files. <arg> should be a comma separated list of levels. These files are used for debugging the widgets especially the for the layout engine. When enabled the engine will produce dot files which can be converted to images with the dot tool. Available levels: size (generate the size info of the widget), state (generate the state info of the widget).")
 		("debug-dot-domain", po::value<std::string>(), "sets the domain of the debug dot files. <arg> should be a comma separated list of domains. See --debug-dot-level for more info. Available domains: show (generate the data when the dialog is about to be shown), layout (generate the data during the layout phase - might result in multiple files). The data can also be generated when the F12 is pressed in a dialog.")
@@ -192,17 +205,16 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("load,l", po::value<std::string>(), "loads the save <arg> from the standard save game directory. When launching the map editor via -e, the map <arg> is loaded, relative to the current directory. If it is a directory, the editor will start with a load map dialog opened there.")
 		("noaddons", "disables the loading of all add-ons.")
 		("nocache", "disables caching of game data.")
-		("nodelay", "runs the game without any delays.")
 		("nomusic", "runs the game without music.")
+		("no-simd", "disables SIMD hardware acceleration.")
 		("nosound", "runs the game without sounds and music.")
 		("password", po::value<std::string>(), "uses <password> when connecting to a server, ignoring other preferences.")
-		("plugin", po::value<std::string>(), "(experimental) load a script which defines a wesnoth plugin. similar to --script below, but Lua file should return a function which will be run as a coroutine and periodically woken up with updates.")
+		("plugin", po::value<std::string>(), "load a script which defines a wesnoth plugin. Lua file should return a function which will be run as a coroutine and periodically woken up with updates.")
 		("render-image", po::value<two_strings>()->multitoken(), "takes two arguments: <image> <output>. Like screenshot, but instead of a map, takes a valid Wesnoth 'image path string' with image path functions, and writes it to a .png file." IMPLY_TERMINAL)
 		("generate-spritesheet", po::value<std::string>(), "generates a spritesheet from all png images in the given path, recursively (one sheet per directory)")
     ("report,R", "initializes game directories, prints build information suitable for use in bug reports, and exits." IMPLY_TERMINAL)
 		("rng-seed", po::value<unsigned int>(), "seeds the random number generator with number <arg>. Example: --rng-seed 0")
 		("screenshot", po::value<two_strings>()->multitoken(), "takes two arguments: <map> <output>. Saves a screenshot of <map> to <output> without initializing a screen. Editor must be compiled in for this to work." IMPLY_TERMINAL)
-		("script", po::value<std::string>(), "(experimental) file containing a Lua script to control the client")
 		("server,s", po::value<std::string>()->implicit_value(std::string()), "connects to the host <arg> if specified or to the first host in your preferences.")
 		("strict-validation", "makes validation errors fatal")
 		("translations-over", po::value<unsigned int>(), "Specify the standard for determining whether a translation is complete.")
@@ -274,6 +286,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	po::options_description testing_opts("Testing options");
 	testing_opts.add_options()
 		("test,t", po::value<std::string>()->implicit_value(std::string()), "runs the game in a small test scenario. If specified, scenario <arg> will be used instead.")
+		("list-wml-tests", "list the scenario IDs of every WML test.")
 		("unit,u", po::value<std::vector<std::string>>(), "runs a unit test scenario. The GUI is not shown and the exit code of the program reflects the victory / defeat conditions of the scenario.\n\t0 - PASS\n\t1 - FAIL\n\t3 - FAIL (INVALID REPLAY)\n\t4 - FAIL (ERRORED REPLAY)\n\t5 - FAIL (BROKE STRICT)\n\t6 - FAIL (WML EXCEPTION)\n\tMultiple tests can be run by giving this option multiple times, in this case the test run will stop immediately after any test which doesn't PASS and the return code will be the status of the test that caused the stop." IMPLY_TERMINAL)
 		("showgui", "don't run headlessly (for debugging a failing test)")
 		("log-strict", po::value<std::string>(), "sets the strict level of the logger. any messages sent to log domains of this level or more severe will cause the unit test to fail regardless of the victory result.")
@@ -293,6 +306,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("output,o", po::value<std::string>(), "output to specified file")
 		("patch,P", po::value<two_strings>()->multitoken(), "apply a patch to a preprocessed WML document." IMPLY_TERMINAL)
 		("preprocess,p", po::value<two_strings>()->multitoken(), "requires two arguments: <file/folder> <target directory>. Preprocesses a specified file/folder. The preprocessed file(s) will be written in the specified target directory: a plain cfg file and a processed cfg file." IMPLY_TERMINAL)
+		("preprocess-string", po::value<std::string>(), "preprocesses the given string." IMPLY_TERMINAL)
 		("preprocess-defines", po::value<std::string>(), "comma separated list of defines to be used by '--preprocess' command. If 'SKIP_CORE' is in the define list the data/core won't be preprocessed. Example: --preprocess-defines=FOO,BAR")
 		("preprocess-input-macros", po::value<std::string>(), "used only by the '--preprocess' command. Specifies source file <arg> that contains [preproc_define]s to be included before preprocessing.")
 		("preprocess-output-macros", po::value<std::string>()->implicit_value(std::string()), "used only by the '--preprocess' command. Will output all preprocessed macros in the target file <arg>. If the file is not specified the output will be file '_MACROS_.cfg' in the target directory of preprocess's command.")
@@ -340,7 +354,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	if(vm.count("data-dir"))
 		data_dir = vm["data-dir"].as<std::string>();
 	if(vm.count("data-path"))
-		data_path = true;
+		print_data_path = true;
 	if(vm.count("debug"))
 		debug = true;
 	if(vm.count("debug-lua"))
@@ -349,6 +363,8 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		strict_lua = true;
 	if(vm.count("allow-insecure"))
 		allow_insecure = true;
+	if(vm.count("addon-server-info"))
+		addon_server_info = true;
 #ifdef DEBUG_WINDOW_LAYOUT_GRAPHS
 	if(vm.count("debug-dot-domain")) {
 		debug_dot_domain = vm["debug-dot-domain"].as<std::string>();
@@ -397,12 +413,12 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		noaddons = true;
 	if(vm.count("nocache"))
 		nocache = true;
-	if(vm.count("nodelay"))
-		nodelay = true;
 	if(vm.count("nomusic"))
 		nomusic = true;
 	if(vm.count("noreplaycheck"))
 		noreplaycheck = true;
+	if(vm.count("no-simd"))
+		no_simd = true;
 	if(vm.count("nosound"))
 		nosound = true;
 	if(vm.count("nogui"))
@@ -416,6 +432,10 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		preprocess = true;
 		preprocess_path = vm["preprocess"].as<two_strings>().first;
 		preprocess_target = vm["preprocess"].as<two_strings>().second;
+	}
+	if(vm.count("preprocess-string"))
+	{
+		preprocess_source_string = vm["preprocess-string"].as<std::string>();
 	}
 	if(vm.count("diff"))
 	{
@@ -458,8 +478,6 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		screenshot_map_file = vm["screenshot"].as<two_strings>().first;
 		screenshot_output_file = vm["screenshot"].as<two_strings>().second;
 	}
-	if(vm.count("script"))
-		script_file = vm["script"].as<std::string>();
 	if(vm.count("unsafe-scripts"))
 		script_unsafe_mode = true;
 	if(vm.count("plugin"))
@@ -476,6 +494,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		multiplayer_side = parse_to_uint_string_tuples_(vm["side"].as<std::vector<std::string>>());
 	if(vm.count("test"))
 		test = vm["test"].as<std::string>();
+	if(vm.count("list-wml-tests")) list_wml_tests = true;
 	if(vm.count("unit"))
 	{
 		unit_test = vm["unit"].as<std::vector<std::string>>();
@@ -492,11 +511,11 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	if(vm.count("usercache-dir"))
 		usercache_dir = vm["usercache-dir"].as<std::string>();
 	if(vm.count("usercache-path"))
-		usercache_path = true;
+		print_usercache_path = true;
 	if(vm.count("userdata-dir"))
 		userdata_dir = vm["userdata-dir"].as<std::string>();
 	if(vm.count("userdata-path"))
-		userdata_path = true;
+		print_userdata_path = true;
 	if(vm.count("validcache"))
 		validcache = true;
 	// If you add a new validate-* option, remember the any_validation_option() function

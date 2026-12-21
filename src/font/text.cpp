@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -17,6 +17,8 @@
 
 #include "font/text.hpp"
 
+#include "font/attributes.hpp"
+#include "font/cairo.hpp"
 #include "font/font_config.hpp"
 
 #include "font/pango/escape.hpp"
@@ -32,10 +34,12 @@
 #include "preferences/preferences.hpp"
 #include "video.hpp"
 
-
+#include <algorithm>
 #include <cassert>
+#include <cctype>
 #include <cstring>
 #include <stdexcept>
+#include <string_view>
 
 static lg::log_domain log_font("font");
 #define DBG_FT LOG_STREAM(debug, log_font)
@@ -45,22 +49,27 @@ namespace font
 
 namespace
 {
-/**
- * The text texture cache.
- *
- * Each time a specific bit of text is rendered, a corresponding texture is created and
- * added to the cache. We don't store the surface since there isn't really any use for
- * it. If we need texture size that can be easily queried.
- *
- * @todo Figure out how this can be optimized with a texture atlas. It should be possible
- * to store smaller bits of text in the atlas and construct new textures from hem.
- */
-std::map<std::size_t, texture> rendered_cache{};
-} // anon namespace
-
-void flush_texture_cache()
+void render_image_shape(cairo_t* cr, PangoAttrShape* pShape, int /* do_path */, void* /* data */)
 {
-	rendered_cache.clear();
+	// NOTE: this data is owned by the underlying SDL_Surface. See add_attribute_image_shape
+	cairo_surface_t* img = static_cast<cairo_surface_t*>(pShape->data);
+
+	cairo_rel_move_to (cr,
+		pShape->ink_rect.x/PANGO_SCALE,
+		pShape->ink_rect.y/PANGO_SCALE);
+	double x, y;
+	cairo_get_current_point (cr, &x, &y);
+	cairo_translate (cr, x, y);
+	cairo_scale(cr, video::get_pixel_scale(), video::get_pixel_scale());
+
+	cairo_set_source_surface(cr, img, 0, 0);
+	cairo_rectangle(cr,
+		0,
+		0,
+		pShape->ink_rect.width/PANGO_SCALE,
+		pShape->ink_rect.height/PANGO_SCALE);
+	cairo_fill(cr);
+}
 }
 
 pango_text::pango_text()
@@ -71,7 +80,7 @@ pango_text::pango_text()
 	, markedup_text_(false)
 	, link_aware_(false)
 	, link_color_()
-	, font_class_(font::FONT_SANS_SERIF)
+	, font_class_(font::family_class::sans_serif)
 	, font_size_(14)
 	, font_style_(STYLE_NORMAL)
 	, foreground_color_() // solid white
@@ -79,26 +88,23 @@ pango_text::pango_text()
 	, maximum_width_(-1)
 	, characters_per_line_(0)
 	, maximum_height_(-1)
+	, multiline_(false)
 	, ellipse_mode_(PANGO_ELLIPSIZE_END)
 	, alignment_(PANGO_ALIGN_LEFT)
 	, maximum_length_(std::string::npos)
 	, calculation_dirty_(true)
 	, length_(0)
-	, attribute_start_offset_(0)
-	, attribute_end_offset_(0)
-	, highlight_color_()
 	, pixel_scale_(1)
 	, surface_buffer_()
 {
-	// Initialize global list
-	global_attribute_list_ = pango_attr_list_new();
-
 	// With 72 dpi the sizes are the same as with SDL_TTF so hardcoded.
 	pango_cairo_context_set_resolution(context_.get(), 72.0);
 
 	pango_layout_set_ellipsize(layout_.get(), ellipse_mode_);
 	pango_layout_set_alignment(layout_.get(), alignment_);
 	pango_layout_set_wrap(layout_.get(), PANGO_WRAP_WORD_CHAR);
+
+	// TODO: phase this out in favor of a global line height attribute.
 	pango_layout_set_line_spacing(layout_.get(), get_line_spacing_factor());
 
 	cairo_font_options_t *fo = cairo_font_options_create();
@@ -108,23 +114,43 @@ pango_text::pango_text()
 
 	pango_cairo_context_set_font_options(context_.get(), fo);
 	cairo_font_options_destroy(fo);
+
+	pango_cairo_context_set_shape_renderer(context_.get(), render_image_shape, nullptr, nullptr);
 }
 
-texture pango_text::render_texture(const SDL_Rect& viewport)
+texture pango_text::render_texture(const rect& viewport)
 {
 	return with_draw_scale(texture(render_surface(viewport)));
 }
 
 texture pango_text::render_and_get_texture()
 {
-	update_pixel_scale(); // TODO: this should be in recalculate()
 	recalculate();
 	return with_draw_scale(texture(create_surface()));
 }
 
-surface pango_text::render_surface(const SDL_Rect& viewport)
+texture pango_text::render_and_get_texture(const rect& viewport)
 {
-	update_pixel_scale(); // TODO: this should be in recalculate()
+	recalculate();
+
+	// Convert to render-space and limit to the area create_surface() would use.
+	rect area{
+		viewport.x * pixel_scale_,
+		viewport.y * pixel_scale_,
+		viewport.w * pixel_scale_,
+		viewport.h * pixel_scale_
+	};
+	area.clip(rect{0, 0, rect_.x + rect_.width, rect_.y + rect_.height});
+
+	if(area.empty()) {
+		return texture{};
+	}
+
+	return render_texture(area);
+}
+
+surface pango_text::render_surface(const rect& viewport)
+{
 	recalculate();
 	return create_surface(viewport);
 }
@@ -149,20 +175,19 @@ point pango_text::to_draw_scale(const point& p) const
 
 point pango_text::get_size()
 {
-	update_pixel_scale(); // TODO: this should be in recalculate()
-	this->recalculate();
+	recalculate();
 
 	return to_draw_scale({rect_.width, rect_.height});
 }
 
 bool pango_text::is_truncated() const
 {
-	this->recalculate();
+	recalculate();
 
 	return (pango_layout_is_ellipsized(layout_.get()) != 0);
 }
 
-unsigned pango_text::insert_text(const unsigned offset, const std::string& text)
+unsigned pango_text::insert_text(const unsigned offset, const std::string& text, const bool use_markup)
 {
 	if (text.empty() || length_ == maximum_length_) {
 		return 0;
@@ -177,15 +202,13 @@ unsigned pango_text::insert_text(const unsigned offset, const std::string& text)
 	}
 	const std::string insert = text.substr(0, utf8::index(text, len));
 	std::string tmp = text_;
-	this->set_text(utf8::insert(tmp, offset, insert), false);
+	set_text(utf8::insert(tmp, offset, insert), use_markup);
 	// report back how many characters were actually inserted (e.g. to move the cursor selection)
 	return len;
 }
 
-point pango_text::get_cursor_position(const unsigned column, const unsigned line) const
+unsigned pango_text::get_byte_index(const unsigned offset, const unsigned line) const
 {
-	this->recalculate();
-
 	// Determing byte offset
 	std::unique_ptr<PangoLayoutIter, std::function<void(PangoLayoutIter*)>> itor(
 		pango_layout_get_iter(layout_.get()), pango_layout_iter_free);
@@ -194,7 +217,7 @@ point pango_text::get_cursor_position(const unsigned column, const unsigned line
 	if(line != 0) {
 
 		if(static_cast<int>(line) >= pango_layout_get_line_count(layout_.get())) {
-			return point(0, 0);
+			return 0;
 		}
 
 		for(std::size_t i = 0; i < line; ++i) {
@@ -203,32 +226,82 @@ point pango_text::get_cursor_position(const unsigned column, const unsigned line
 	}
 
 	// Go the wanted column.
-	for(std::size_t i = 0; i < column; ++i) {
+	for(std::size_t i = 0; i < offset; ++i) {
 		if(!pango_layout_iter_next_char(itor.get())) {
 			// It seems that the documentation is wrong and causes and off by
 			// one error... the result should be false if already at the end of
 			// the data when started.
-			if(i + 1 == column) {
+			if(i + 1 == offset) {
 				break;
 			}
 			// Beyond data.
-			return point(0, 0);
+			return 0;
 		}
 	}
 
 	// Get the byte offset
-	const int offset = pango_layout_iter_get_index(itor.get());
+	return pango_layout_iter_get_index(itor.get());
+}
 
-	return get_cursor_pos_from_index(offset);
+point pango_text::get_cursor_position(const unsigned offset, const unsigned line) const
+{
+	recalculate();
+	return get_cursor_pos_from_index(get_byte_index(offset, line));
 }
 
 point pango_text::get_cursor_pos_from_index(const unsigned offset) const
 {
-	// Convert the byte offset in a position.
+	// Convert the byte offset to a position.
 	PangoRectangle rect;
 	pango_layout_get_cursor_pos(layout_.get(), offset, &rect, nullptr);
 
 	return to_draw_scale({PANGO_PIXELS(rect.x), PANGO_PIXELS(rect.y)});
+}
+
+std::vector<std::pair<point, int>> pango_text::get_line_spans(const unsigned start, const unsigned end) const
+{
+	recalculate();
+
+	const int start_index = get_byte_index(start);
+	const int end_index = get_byte_index(end);
+	const std::string_view text = pango_layout_get_text(layout_.get());
+
+	// Byte index of the UTF-8 character before index. Continuation bytes have
+	// the form 10xxxxxx, ie (byte & 0xC0) == 0x80.
+	const auto prev_char = [&text](int index) {
+		do {
+			--index;
+		} while(index > 0 && (static_cast<unsigned char>(text[index]) & 0xC0) == 0x80);
+		return index;
+	};
+
+	std::vector<std::pair<point, int>> res;
+
+	using layout_iterator = std::unique_ptr<PangoLayoutIter, std::function<void(PangoLayoutIter*)>>;
+	layout_iterator i{pango_layout_get_iter(layout_.get()), pango_layout_iter_free};
+
+	do {
+		const PangoLayoutLine* ll = pango_layout_iter_get_line_readonly(i.get());
+		const int span_start = std::max(start_index, ll->start_index);
+		int span_end = std::min(end_index, ll->start_index + ll->length);
+
+		// Leave out the whitespace where the line wraps. Only ASCII whitespace is checked;
+		// the last byte of a multi-byte character is never ASCII.
+		while(span_end > span_start && utils::portable_isspace(text[span_end - 1])) {
+			--span_end;
+		}
+
+		if(span_end > span_start) {
+			// The cursor position after the last character may be on the next line,
+			// so use the trailing edge of that character instead
+			PangoRectangle last_rect;
+			pango_layout_index_to_pos(layout_.get(), prev_char(span_end), &last_rect);
+
+			res.emplace_back(get_cursor_pos_from_index(span_start), to_draw_scale(PANGO_PIXELS(last_rect.x + last_rect.width)));
+		}
+	} while(pango_layout_iter_next_line(i.get()));
+
+	return res;
 }
 
 std::size_t pango_text::get_maximum_length() const
@@ -236,69 +309,50 @@ std::size_t pango_text::get_maximum_length() const
 	return maximum_length_;
 }
 
-std::string pango_text::get_token(const point & position, const char * delim) const
+std::string pango_text::get_token(const point& position, const std::string_view delim) const
 {
-	this->recalculate();
-
 	// Get the index of the character.
-	int index, trailing;
-	if (!pango_layout_xy_to_index(layout_.get(), position.x * PANGO_SCALE,
-		position.y * PANGO_SCALE, &index, &trailing)) {
-		return "";
-	}
-
+	const auto [index, _, inside_bounds] = xy_to_index(position);
 	std::string txt = pango_layout_get_text(layout_.get());
 
-	std::string d(delim);
-
-	if (index < 0 || (static_cast<std::size_t>(index) >= txt.size()) || d.find(txt.at(index)) != std::string::npos) {
+	if (!inside_bounds || index < 0 || (static_cast<std::size_t>(index) >= txt.size()) || delim.find(txt.at(index)) != std::string::npos) {
 		return ""; // if the index is out of bounds, or the index character is a delimiter, return nothing
 	}
 
 	std::size_t l = index;
-	while (l > 0 && (d.find(txt.at(l-1)) == std::string::npos)) {
+	while (l > 0 && (delim.find(txt.at(l-1)) == std::string::npos)) {
 		--l;
 	}
 
 	std::size_t r = index + 1;
-	while (r < txt.size() && (d.find(txt.at(r)) == std::string::npos)) {
+	while (r < txt.size() && (delim.find(txt.at(r)) == std::string::npos)) {
 		++r;
 	}
 
 	return txt.substr(l,r-l);
 }
 
-std::string pango_text::get_link(const point & position) const
+std::string pango_text::get_link(const point& position) const
 {
 	if (!link_aware_) {
 		return "";
 	}
 
-	std::string tok = this->get_token(position, " \n\r\t");
-
-	if (looks_like_url(tok)) {
-		return tok;
-	} else {
-		return "";
-	}
+	std::string tok = get_token(position);
+	return looks_like_url(tok) ? tok : "";
 }
 
 point pango_text::get_column_line(const point& position) const
 {
-	this->recalculate();
-
 	// Get the index of the character.
-	int index, trailing;
-	pango_layout_xy_to_index(layout_.get(), position.x * PANGO_SCALE,
-		position.y * PANGO_SCALE, &index, &trailing);
+	const auto [index, trailing, _] = xy_to_index(position);
 
-	// Extract the line and the offset in pixels in that line.
-	int line, offset;
-	pango_layout_index_to_line_x(layout_.get(), index, trailing, &line, &offset);
-	offset = PANGO_PIXELS(offset);
-
-	// Now convert this offset to a column, this way is a bit hacky but haven't
-	// found a better solution yet.
+	// Find the line containing it.
+	const int line = index_to_line_x(index, trailing).first;
+	const PangoLayoutLine* ll = pango_layout_get_line_readonly(layout_.get(), line);
+	if(!ll) {
+		return point(0, 0);
+	}
 
 	/**
 	 * @todo There's still a bug left. When you select a text which is in the
@@ -308,194 +362,64 @@ point pango_text::get_column_line(const point& position) const
 	 * text is available. Haven't found what the best thing to do would be.
 	 * Until that time leave it as is.
 	 */
-	for(std::size_t i = 0; ; ++i) {
-		const int pos = this->get_cursor_position(i, line).x;
 
-		if(pos == offset) {
-			return  point(i, line);
-		}
-	}
+	// Convert the byte index to a column by counting the characters from the
+	// start of the line. A non-zero trailing means the position is on the
+	// trailing edge of the character, so the cursor goes after it.
+	const std::string_view text = pango_layout_get_text(layout_.get());
+	const std::string_view line_text = text.substr(ll->start_index, ll->length);
+
+	const std::size_t char_start = std::max(index, ll->start_index) - ll->start_index;
+	const std::size_t cursor = char_start + utf8::index(line_text.substr(std::min(char_start, line_text.size())), trailing);
+
+	return point(static_cast<int>(utf8::size(line_text.substr(0, std::min(cursor, line_text.size())))), line);
 }
 
-void pango_text::add_attribute_size(const unsigned start_offset, const unsigned end_offset, int size)
+std::tuple<int, int, bool> pango_text::xy_to_index(const point& position) const
 {
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
+	recalculate();
 
-	if (attribute_start_offset_ != attribute_end_offset_) {
-		PangoAttribute *attr = pango_attr_size_new_absolute(PANGO_SCALE * size);
-		attr->start_index = attribute_start_offset_;
-		attr->end_index = attribute_end_offset_;
-
-		DBG_GUI_D << "attribute: size";
-		DBG_GUI_D << "attribute start: " << start_offset << " end : " << end_offset;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
-	}
+	// Get the index of the character.
+	int index, trailing;
+	// The layout is in render-space, position is in draw-space.
+	int res = pango_layout_xy_to_index(layout_.get(),
+		position.x * pixel_scale_ * PANGO_SCALE, position.y * pixel_scale_ * PANGO_SCALE, &index, &trailing);
+	// res is gboolean
+	return { index, trailing, res != 0 };
 }
 
-void pango_text::add_attribute_weight(const unsigned start_offset, const unsigned end_offset, PangoWeight weight)
+void pango_text::clear_attributes()
 {
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-
-	if (attribute_start_offset_ != attribute_end_offset_) {
-		PangoAttribute *attr = pango_attr_weight_new(weight);
-		attr->start_index = attribute_start_offset_;
-		attr->end_index = attribute_end_offset_;
-
-		DBG_GUI_D << "attribute: weight";
-		DBG_GUI_D << "attribute start: " << start_offset << " end : " << end_offset;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
-	}
+	pango_layout_set_attributes(layout_.get(), nullptr);
 }
 
-void pango_text::add_attribute_style(const unsigned start_offset, const unsigned end_offset, PangoStyle style)
+void pango_text::apply_attributes(const font::attribute_list& attrs)
 {
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-
-	if (attribute_start_offset_ != attribute_end_offset_) {
-
-		PangoAttribute *attr = pango_attr_style_new(style);
-		attr->start_index = attribute_start_offset_;
-		attr->end_index = attribute_end_offset_;
-
-		DBG_GUI_D << "attribute: style";
-		DBG_GUI_D << "attribute start: " << attribute_start_offset_ << " end : " << attribute_end_offset_;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
+	if(PangoAttrList* current_attrs = pango_layout_get_attributes(layout_.get())) {
+		attrs.splice_into(current_attrs);
+	} else {
+		attrs.apply_to(layout_.get());
 	}
-}
-
-void pango_text::add_attribute_underline(const unsigned start_offset, const unsigned end_offset, PangoUnderline underline)
-{
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-
-	if (attribute_start_offset_ != attribute_end_offset_) {
-		PangoAttribute *attr = pango_attr_underline_new(underline);
-		attr->start_index = attribute_start_offset_;
-		attr->end_index = attribute_end_offset_;
-
-		DBG_GUI_D << "attribute: underline";
-		DBG_GUI_D << "attribute start: " << start_offset << " end : " << end_offset;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
-	}
-}
-
-
-void pango_text::add_attribute_fg_color(const unsigned start_offset, const unsigned end_offset, const color_t& color)
-{
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-
-	if (attribute_start_offset_ != attribute_end_offset_) {
-		int col_r = color.r / 255.0 * 65535.0;
-		int col_g = color.g / 255.0 * 65535.0;
-		int col_b = color.b / 255.0 * 65535.0;
-
-		PangoAttribute *attr = pango_attr_foreground_new(col_r, col_g, col_b);
-		attr->start_index = start_offset;
-		attr->end_index = end_offset;
-
-		DBG_GUI_D << "attribute: fg color";
-		DBG_GUI_D << "attribute start: " << attribute_start_offset_ << " end : " << attribute_end_offset_;
-		DBG_GUI_D << "color: " << col_r << "," << col_g << "," << col_b;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
-	}
-}
-
-void pango_text::add_attribute_font_family(const unsigned start_offset, const unsigned end_offset, std::string family)
-{
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-
-	if (attribute_start_offset_ != attribute_end_offset_) {
-		PangoAttribute *attr = pango_attr_family_new(family.c_str());
-		attr->start_index = attribute_start_offset_;
-		attr->end_index = attribute_end_offset_;
-
-		DBG_GUI_D << "attribute: font family";
-		DBG_GUI_D << "attribute start: " << start_offset << " end : " << end_offset;
-		DBG_GUI_D << "font family: " << family;
-
-		// Insert all attributes
-		pango_attr_list_insert(global_attribute_list_, attr);
-	}
-}
-
-void pango_text::set_highlight_area(const unsigned start_offset, const unsigned end_offset, const color_t& color) {
-	attribute_start_offset_ = start_offset;
-	attribute_end_offset_ = end_offset;
-	highlight_color_ = color;
-
-	// Highlight
-	int col_r = highlight_color_.r / 255.0 * 65535.0;
-	int col_g = highlight_color_.g / 255.0 * 65535.0;
-	int col_b = highlight_color_.b / 255.0 * 65535.0;
-
-	DBG_GUI_D << "highlight start: " << attribute_start_offset_ << "end : " << attribute_end_offset_;
-	DBG_GUI_D << "highlight color: " << col_r << "," << col_g << "," << col_b;
-
-	PangoAttribute *attr = pango_attr_background_new(col_r, col_g, col_b);
-	attr->start_index = attribute_start_offset_;
-	attr->end_index = attribute_end_offset_;
-
-	// Insert all attributes
-	pango_attr_list_change(global_attribute_list_, attr);
-}
-
-void pango_text::clear_attribute_list() {
-	global_attribute_list_ = pango_attr_list_new();
-	pango_layout_set_attributes(layout_.get(), global_attribute_list_);
 }
 
 bool pango_text::set_text(const std::string& text, const bool markedup)
 {
 	if(markedup != markedup_text_ || text != text_) {
-		if(layout_ == nullptr) {
-			layout_.reset(pango_layout_new(context_.get()));
-		}
-
 		const std::u32string wide = unicode_cast<std::u32string>(text);
-		const std::string narrow = unicode_cast<std::string>(wide);
+		std::string narrow = unicode_cast<std::string>(wide);
 		if(text != narrow) {
-			ERR_GUI_L << "pango_text::" << __func__
-					<< " text '" << text
-					<< "' contains invalid utf-8, trimmed the invalid parts.";
+			ERR_GUI_L
+				<< "pango_text::" << __func__
+				<< " text '" << text
+				<< "' contains invalid utf-8, trimmed the invalid parts.";
 		}
 
-		pango_layout_set_attributes(layout_.get(), global_attribute_list_);
-		// Clear list. Using pango_attr_list_unref() causes segfault
-		global_attribute_list_ = pango_attr_list_new();
-
-		if(markedup) {
-			if(!this->set_markup(narrow, *layout_)) {
-				return false;
-			}
-		} else {
-			if (attribute_start_offset_ == attribute_end_offset_) {
-				/*
-				 * pango_layout_set_text after pango_layout_set_markup might
-				 * leave the layout in an undefined state regarding markup so
-				 * clear it unconditionally.
-				 */
-				pango_layout_set_attributes(layout_.get(), nullptr);
-			}
-
+		if(!markedup || !set_markup(narrow, *layout_)) {
 			pango_layout_set_text(layout_.get(), narrow.c_str(), narrow.size());
+			clear_attributes();
 		}
 
-		text_ = narrow;
+		text_ = std::move(narrow);
 		length_ = wide.size();
 		markedup_text_ = markedup;
 		calculation_dirty_ = true;
@@ -516,7 +440,7 @@ pango_text& pango_text::set_family_class(font::family_class fclass)
 
 pango_text& pango_text::set_font_size(unsigned font_size)
 {
-	font_size = prefs::get().font_scaled(font_size) * pixel_scale_;
+	font_size = prefs::get().font_scaled(font_size);
 
 	if(font_size != font_size_) {
 		font_size_ = font_size;
@@ -547,8 +471,6 @@ pango_text& pango_text::set_foreground_color(const color_t& color)
 
 pango_text& pango_text::set_maximum_width(int width)
 {
-	width *= pixel_scale_;
-
 	if(width <= 0) {
 		width = -1;
 	}
@@ -574,23 +496,15 @@ pango_text& pango_text::set_characters_per_line(const unsigned characters_per_li
 
 pango_text& pango_text::set_maximum_height(int height, bool multiline)
 {
-	height *= pixel_scale_;
-
 	if(height <= 0) {
 		height = -1;
 		multiline = false;
 	}
 
-	if(height != maximum_height_) {
-		// assert(context_);
-
+	if(height != maximum_height_ || multiline != multiline_) {
 		// The maximum height is handled in this class' calculate_size() method.
-		//
-		// Although we also pass it to PangoLayout if multiline is true, the documentation of pango_layout_set_height
-		// makes me wonder whether we should avoid that function completely. For example, "at least one line is included
-		// in each paragraph regardless" and "may be changed in future, file a bug if you rely on the current behavior".
-		pango_layout_set_height(layout_.get(), !multiline ? -1 : height * PANGO_SCALE);
 		maximum_height_ = height;
+		multiline_ = multiline;
 		calculation_dirty_ = true;
 	}
 
@@ -605,13 +519,6 @@ pango_text& pango_text::set_ellipse_mode(const PangoEllipsizeMode ellipse_mode)
 		pango_layout_set_ellipsize(layout_.get(), ellipse_mode);
 		ellipse_mode_ = ellipse_mode;
 		calculation_dirty_ = true;
-	}
-
-	// According to the docs of pango_layout_set_height, the behavior is undefined if a height other than -1 is combined
-	// with PANGO_ELLIPSIZE_NONE. Wesnoth's code currently always calls set_ellipse_mode after set_maximum_height, so do
-	// the cleanup here. The code in calculate_size() will still apply the maximum height after Pango's calculations.
-	if(ellipse_mode_ == PANGO_ELLIPSIZE_NONE) {
-		pango_layout_set_height(layout_.get(), -1);
 	}
 
 	return *this;
@@ -633,7 +540,7 @@ pango_text& pango_text::set_maximum_length(const std::size_t maximum_length)
 		maximum_length_ = maximum_length;
 		if(length_ > maximum_length_) {
 			std::string tmp = text_;
-			this->set_text(utf8::truncate(tmp, maximum_length_), false);
+			set_text(utf8::truncate(tmp, maximum_length_), false);
 		}
 	}
 
@@ -671,7 +578,8 @@ pango_text& pango_text::set_add_outline(bool do_add)
 
 int pango_text::get_max_glyph_height() const
 {
-	p_font font{ get_font_families(font_class_), font_size_, font_style_ };
+	update_pixel_scale();
+	p_font font{ get_font_families(font_class_), font_size_ * pixel_scale_, font_style_ };
 
 	PangoFont* f = pango_font_map_load_font(
 		pango_cairo_font_map_get_default(),
@@ -689,32 +597,22 @@ int pango_text::get_max_glyph_height() const
 	return ceil(pango_units_to_double(ascent + descent) / pixel_scale_);
 }
 
-void pango_text::update_pixel_scale()
+void pango_text::update_pixel_scale() const
 {
 	const int ps = video::get_pixel_scale();
-	if (ps == pixel_scale_) {
-		return;
+	if(ps != pixel_scale_) {
+		pixel_scale_ = ps;
+		calculation_dirty_ = true;
 	}
-
-	font_size_ = (font_size_ / pixel_scale_) * ps;
-
-	if (maximum_width_ != -1) {
-		maximum_width_ = (maximum_width_ / pixel_scale_) * ps;
-	}
-
-	if (maximum_height_ != -1) {
-		maximum_height_ = (maximum_height_ / pixel_scale_) * ps;
-	}
-
-	calculation_dirty_ = true;
-	pixel_scale_ = ps;
 }
 
 void pango_text::recalculate() const
 {
 	// TODO: clean up this "const everything then mutable everything" mess.
-	// update_pixel_scale() should go in here. But it can't. Because things
-	// are declared const which are not const.
+
+	// The size calculation scales the font size and maximum width and height
+	// by the pixel scale, so make sure it's current first.
+	update_pixel_scale();
 
 	if(calculation_dirty_) {
 		assert(layout_ != nullptr);
@@ -728,17 +626,14 @@ PangoRectangle pango_text::calculate_size(PangoLayout& layout) const
 {
 	PangoRectangle size;
 
-	p_font font{ get_font_families(font_class_), font_size_, font_style_ };
+	// The font size and maximum width and height are stored in draw-space,
+	// but the layout is in render-space.
+	const unsigned font_size = font_size_ * pixel_scale_;
+	const int maximum_width_scaled = maximum_width_ == -1 ? -1 : maximum_width_ * pixel_scale_;
+	const int maximum_height = maximum_height_ == -1 ? -1 : maximum_height_ * pixel_scale_;
+
+	p_font font{ get_font_families(font_class_), font_size, font_style_ };
 	pango_layout_set_font_description(&layout, font.get());
-
-	if(font_style_ & pango_text::STYLE_UNDERLINE) {
-		PangoAttrList *attribute_list = pango_attr_list_new();
-		pango_attr_list_insert(attribute_list
-			, pango_attr_underline_new(PANGO_UNDERLINE_SINGLE));
-
-		pango_layout_set_attributes(&layout, attribute_list);
-		pango_attr_list_unref(attribute_list);
-	}
 
 	int maximum_width = 0;
 	if(characters_per_line_ != 0) {
@@ -757,17 +652,82 @@ PangoRectangle pango_text::calculate_size(PangoLayout& layout) const
 		pango_font_metrics_unref(m);
 		g_object_unref(f);
 	} else {
-		maximum_width = maximum_width_;
+		maximum_width = maximum_width_scaled;
 	}
 
-	if(maximum_width_ != -1) {
-		maximum_width = std::min(maximum_width, maximum_width_);
+	if(maximum_width_scaled != -1) {
+		maximum_width = std::min(maximum_width, maximum_width_scaled);
 	}
 
-	pango_layout_set_width(&layout, maximum_width == -1
-		? -1
-		: maximum_width * PANGO_SCALE);
+	// The maximum height is mostly handled below, rather than by Pango. Although
+	// we also pass it to the layout for multi-line text, the documentation of
+	// pango_layout_set_height possibly suggests that we should avoid that
+	// function completely. For example, "at least one line is included in each
+	// paragraph regardless" and "may be changed in future, file a bug if you
+	// rely on the current behavior". It also says the behaviour is undefined if
+	// a height other than -1 is combined with PANGO_ELLIPSIZE_NONE.
+	pango_layout_set_height(&layout, multiline_ && ellipse_mode_ != PANGO_ELLIPSIZE_NONE
+		? maximum_height * PANGO_SCALE
+		: -1);
+
+	pango_layout_set_width(&layout, maximum_width == -1 ? -1 : maximum_width * PANGO_SCALE);
 	pango_layout_get_pixel_extents(&layout, nullptr, &size);
+
+	const int measured_width = size.x + size.width;
+	const int measured_height = size.y + size.height;
+
+	/*
+	 * Pango does not guarantee that a layout’s reported extent can be
+	 * reused as its width constraint while preserving line breaks.
+	 * (That is what GUI2 relies on though by using the resulting width
+	 * from the layout phase as the width constraint in the render phase
+	 * expecting the same layout.)
+	 * The extent describes the completed layout; the width is an input to
+	 * line breaking. Re-layout at the reported extent can therefore
+	 * produce different breaks.
+	 * If we have a width constraint and no ellipsization, check if a small
+	 * font-proportional slack prevents premature wrapping without pushing
+	 * the new width past maximum_width.
+	 */
+	if(ellipse_mode_ == PANGO_ELLIPSIZE_NONE && measured_width > 0 && measured_width != maximum_width) {
+		PangoRectangle test_size;
+		pango_layout_set_width(&layout, measured_width * PANGO_SCALE);
+		pango_layout_get_pixel_extents(&layout, nullptr, &test_size);
+
+		// If laying out at measured_width wrapped differently (e.g., height grew), find the smallest slack that preserves it
+		if(test_size.x + test_size.width != measured_width || test_size.y + test_size.height != measured_height) {
+		int max_slack = std::max(4, static_cast<int>(font_size_));
+		if(maximum_width != -1) { // make sure we don't exceed maximum_width while adding slack
+			max_slack = std::min(max_slack, maximum_width - measured_width);
+		}
+
+		int working_slack = 0;
+		for(int slack = 1; slack <= max_slack; ++slack) {
+			pango_layout_set_width(&layout, (measured_width + slack) * PANGO_SCALE);
+			pango_layout_get_pixel_extents(&layout, nullptr, &test_size);
+
+			if(test_size.x + test_size.width == measured_width && test_size.y + test_size.height == measured_height) {
+				working_slack = slack;
+				break;
+			}
+		}
+
+		if(working_slack > 0) {
+			DBG_GUI_L << "pango_text::" << __func__
+				  << " round-trip wrap mismatch for '" << gui2::debug_truncate(text_)
+				  << "' at measured_width " << measured_width
+				  << " (maximum_width " << maximum_width
+				  << ", font_size " << font_size_ << ") but fixed with " << working_slack << "px slack!\n";
+			size.width += working_slack;
+		} else {
+			WRN_GUI_L << "pango_text::" << __func__
+				  << " round-trip wrap mismatch for '" << gui2::debug_truncate(text_)
+				  << "' at measured_width " << measured_width
+				  << " (maximum_width " << maximum_width
+				  << ", font_size " << font_size_ << ").\n";
+			}
+		}
+	}
 
 	DBG_GUI_L << "pango_text::" << __func__
 		<< " text '" << gui2::debug_truncate(text_)
@@ -777,11 +737,11 @@ PangoRectangle pango_text::calculate_size(PangoLayout& layout) const
 
 	DBG_GUI_L << "pango_text::" << __func__
 		<< " text '" << gui2::debug_truncate(text_)
-		<< "' font_size " << font_size_
+		<< "' font_size " << font_size
 		<< " markedup_text " << markedup_text_
 		<< " font_style " << std::hex << font_style_ << std::dec
 		<< " maximum_width " << maximum_width
-		<< " maximum_height " << maximum_height_
+		<< " maximum_height " << maximum_height
 		<< " result " << size
 		<< ".";
 
@@ -793,14 +753,14 @@ PangoRectangle pango_text::calculate_size(PangoLayout& layout) const
 			<< ".";
 	}
 
-	// The maximum height is handled here instead of using the library - see the comments in set_maximum_height()
-	if(maximum_height_ != -1 && size.y + size.height > maximum_height_) {
+	// The maximum height is handled here instead of using the library - see the comments above
+	if(maximum_height != -1 && size.y + size.height > maximum_height) {
 		DBG_GUI_L << "pango_text::" << __func__
 			<< " text '" << gui2::debug_truncate(text_)
 			<< " ' height " << size.y + size.height
-			<< " greater as the wanted maximum of " << maximum_height_
+			<< " greater as the wanted maximum of " << maximum_height
 			<< ".";
-		size.height = maximum_height_ - std::max(0, size.y);
+		size.height = maximum_height - std::max(0, size.y);
 	}
 
 	return size;
@@ -863,22 +823,20 @@ static void from_cairo_format(uint32_t & c)
 	c = (static_cast<uint32_t>(a) << 24) | (static_cast<uint32_t>(r) << 16) | (static_cast<uint32_t>(g) << 8) | static_cast<uint32_t>(b);
 }
 
-void pango_text::render(PangoLayout& layout, const SDL_Rect& viewport, const unsigned stride)
+void pango_text::render(PangoLayout& layout, const rect& viewport)
 {
-	cairo_format_t format = CAIRO_FORMAT_ARGB32;
+	auto cairo_surface = cairo::create_surface(&surface_buffer_[0], point{ viewport.w, viewport.h }); // TODO: use rect::size
+	auto cairo_context = cairo::create_context(cairo_surface);
 
-	uint8_t* buffer = &surface_buffer_[0];
+	// Convenience pointer
+	cairo_t* cr = cairo_context.get();
 
-	std::unique_ptr<cairo_surface_t, std::function<void(cairo_surface_t*)>> cairo_surface(
-		cairo_image_surface_create_for_data(buffer, format, viewport.w, viewport.h, stride), cairo_surface_destroy);
-	std::unique_ptr<cairo_t, std::function<void(cairo_t*)>> cr(cairo_create(cairo_surface.get()), cairo_destroy);
-
-	if(cairo_status(cr.get()) == CAIRO_STATUS_INVALID_SIZE) {
+	if(cairo_status(cr) == CAIRO_STATUS_INVALID_SIZE) {
 		throw std::length_error("Text is too long to render");
 	}
 
 	// The top-left of the text, which can be outside the area to be rendered
-	cairo_move_to(cr.get(), -viewport.x, -viewport.y);
+	cairo_move_to(cr, -viewport.x, -viewport.y);
 
 	//
 	// TODO: the outline may be slightly cut off around certain text if it renders too
@@ -891,27 +849,36 @@ void pango_text::render(PangoLayout& layout, const SDL_Rect& viewport, const uns
 	//
 	if(add_outline_) {
 		// Add a path to the cairo context tracing the current text.
-		pango_cairo_layout_path(cr.get(), &layout);
+		pango_cairo_layout_path(cr, &layout);
 
 		// Set color for background outline (black).
-		cairo_set_source_rgba(cr.get(), 0.0, 0.0, 0.0, 1.0);
+		cairo_set_source_rgba(cr, 0.0, 0.0, 0.0, 1.0);
 
-		cairo_set_line_join(cr.get(), CAIRO_LINE_JOIN_ROUND);
-		cairo_set_line_width(cr.get(), 3.0); // Adjust as necessary
+		cairo_set_line_join(cr, CAIRO_LINE_JOIN_ROUND);
+		cairo_set_line_width(cr, 3.0); // Adjust as necessary
 
 		// Stroke path to draw outline.
-		cairo_stroke(cr.get());
+		cairo_stroke(cr);
+
+		// Stroking clears the current point, so move back to the top-left.
+		cairo_move_to(cr, -viewport.x, -viewport.y);
 	}
 
 	// Set main text color.
-	cairo_set_source_rgba(cr.get(),
+	cairo_set_source_rgba(cr,
 		foreground_color_.r / 255.0,
 		foreground_color_.g / 255.0,
 		foreground_color_.b / 255.0,
 		foreground_color_.a / 255.0
 	);
 
-	pango_cairo_show_layout(cr.get(), &layout);
+	if(font_style_ & pango_text::STYLE_UNDERLINE) {
+		font::attribute_list list;
+		list.insert(pango_attr_underline_new(PANGO_UNDERLINE_SINGLE));
+		apply_attributes(list);
+	}
+
+	pango_cairo_show_layout(cr, &layout);
 }
 
 surface pango_text::create_surface()
@@ -919,7 +886,7 @@ surface pango_text::create_surface()
 	return create_surface({0, 0, rect_.x + rect_.width, rect_.y + rect_.height});
 }
 
-surface pango_text::create_surface(const SDL_Rect& viewport)
+surface pango_text::create_surface(const rect& viewport)
 {
 	assert(layout_.get());
 
@@ -948,7 +915,7 @@ surface pango_text::create_surface(const SDL_Rect& viewport)
 	// Try rendering the whole text in one go. If this throws a length_error
 	// then leave it to the caller to handle; one reason it may throw is that
 	// cairo surfaces are limited to approximately 2**15 pixels in height.
-	render(*layout_, viewport, stride);
+	render(*layout_, viewport);
 
 	// The cairo surface is in CAIRO_FORMAT_ARGB32 which uses
 	// pre-multiplied alpha. SDL doesn't use that so the pixels need to be
@@ -960,16 +927,14 @@ surface pango_text::create_surface(const SDL_Rect& viewport)
 		}
 	}
 
-	return SDL_CreateRGBSurfaceWithFormatFrom(
-		&surface_buffer_[0], viewport.w, viewport.h, 32, stride, SDL_PIXELFORMAT_ARGB8888);
+	return SDL_CreateSurfaceFrom(viewport.w, viewport.h, SDL_PIXELFORMAT_ARGB8888, &surface_buffer_[0], stride);
 }
 
 bool pango_text::set_markup(std::string_view text, PangoLayout& layout)
 {
-	char* raw_text;
 	std::string semi_escaped;
-	bool valid = validate_markup(text, &raw_text, semi_escaped);
-	if(semi_escaped != "") {
+	bool valid = validate_markup(text, semi_escaped);
+	if(!semi_escaped.empty()) {
 		text = semi_escaped;
 	}
 
@@ -980,11 +945,6 @@ bool pango_text::set_markup(std::string_view text, PangoLayout& layout)
 		} else {
 			pango_layout_set_markup(&layout, text.data(), text.size());
 		}
-	} else {
-		ERR_GUI_L << "pango_text::" << __func__
-			<< " text '" << text
-			<< "' has broken markup, set to normal text.";
-		set_text(_("The text contains invalid Pango markup: ") + std::string(text), false);
 	}
 
 	return valid;
@@ -1032,10 +992,10 @@ std::string pango_text::format_links(std::string_view text) const
 	return result.str();
 }
 
-bool pango_text::validate_markup(std::string_view text, char** raw_text, std::string& semi_escaped) const
+bool pango_text::validate_markup(std::string_view text, std::string& semi_escaped) const
 {
 	if(pango_parse_markup(text.data(), text.size(),
-		0, nullptr, raw_text, nullptr, nullptr)) {
+		0, nullptr, nullptr, nullptr, nullptr)) {
 		return true;
 	}
 
@@ -1047,7 +1007,7 @@ bool pango_text::validate_markup(std::string_view text, char** raw_text, std::st
 	 * So only try to recover from broken ampersands, by simply replacing them
 	 * with the escaped version.
 	 */
-	semi_escaped = semi_escape_text(std::string(text));
+	semi_escaped = semi_escape_text(text);
 
 	/*
 	 * If at least one ampersand is replaced the semi-escaped string
@@ -1056,7 +1016,7 @@ bool pango_text::validate_markup(std::string_view text, char** raw_text, std::st
 	 */
 	if(text.size() == semi_escaped.size()
 			|| !pango_parse_markup(semi_escaped.c_str(), semi_escaped.size()
-				, 0, nullptr, raw_text, nullptr, nullptr)) {
+				, 0, nullptr, nullptr, nullptr, nullptr)) {
 
 		/* Fixing the ampersands didn't work. */
 		return false;
@@ -1070,16 +1030,9 @@ bool pango_text::validate_markup(std::string_view text, char** raw_text, std::st
 	return true;
 }
 
-void pango_text::copy_layout_properties(PangoLayout& src, PangoLayout& dst)
-{
-	pango_layout_set_alignment(&dst, pango_layout_get_alignment(&src));
-	pango_layout_set_height(&dst, pango_layout_get_height(&src));
-	pango_layout_set_ellipsize(&dst, pango_layout_get_ellipsize(&src));
-}
-
 std::vector<std::string> pango_text::get_lines() const
 {
-	this->recalculate();
+	recalculate();
 
 	PangoLayout* const layout = layout_.get();
 	std::vector<std::string> res;
@@ -1108,11 +1061,11 @@ PangoLayoutLine* pango_text::get_line(int index)
 	return pango_layout_get_line_readonly(layout_.get(), index);
 }
 
-int pango_text::get_line_num_from_offset(const unsigned offset)
+std::pair<int, int> pango_text::index_to_line_x(const unsigned offset, const bool trailing) const
 {
-	int line_num = 0;
-	pango_layout_index_to_line_x(layout_.get(), offset, 0, &line_num, nullptr);
-	return line_num;
+	int line_num = 0, x_pos = 0;
+	pango_layout_index_to_line_x(layout_.get(), offset, trailing, &line_num, &x_pos);
+	return { line_num, x_pos };
 }
 
 pango_text& get_text_renderer()

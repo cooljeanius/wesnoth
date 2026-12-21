@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -19,9 +19,11 @@ class config;
 class color_range;
 
 #include "color.hpp"
+#include "color_range.hpp"
 #include "tstring.hpp"
 #include "game_config_view.hpp"
 
+#include <chrono>
 #include <vector>
 #include <map>
 
@@ -37,8 +39,8 @@ namespace game_config
 	extern int kill_experience;
 	extern int combat_experience;
 	extern unsigned int tile_size;
-	extern unsigned lobby_network_timer;
-	extern unsigned lobby_refresh;
+	extern std::chrono::milliseconds lobby_network_timer;
+	extern std::chrono::milliseconds lobby_refresh;
 	extern const std::string default_title_string;
 	extern std::string default_terrain;
 
@@ -58,9 +60,11 @@ namespace game_config
 	extern const int gold_carryover_percentage;
 
 	extern bool debug_lua, strict_lua, editor, ignore_replay_errors, mp_debug,
-		exit_at_end, no_delay, disable_autosave, no_addons;
+		exit_at_end, disable_autosave, no_addons;
 
 	extern bool allow_insecure;
+	extern bool addon_server_info;
+	extern bool no_simd;
 
 	extern const bool& debug;
 	void set_debug(bool new_debug);
@@ -85,6 +89,8 @@ namespace game_config
 	extern std::string moved_orb_color;
 	extern std::string partial_orb_color;
 	extern std::string unmoved_orb_color;
+	extern std::string reach_map_color;
+	extern std::string reach_map_enemy_color;
 	extern std::string default_color_list;
 	} // colors
 
@@ -95,6 +101,10 @@ namespace game_config
 	extern bool show_partial_orb;
 	extern bool show_status_on_ally_orb;
 	extern bool show_unmoved_orb;
+	extern int reach_map_border_opacity;
+	extern int reach_map_tint_opacity;
+	extern int reach_map_darken_opacity;
+	extern bool reach_map_darken_tex;
 
 	namespace images {
 	extern std::string game_title,
@@ -127,10 +137,6 @@ namespace game_config
 			observer,
 			tod_bright,
 			tod_dark,
-			selected_menu,
-			deselected_menu,
-			checked_menu,
-			unchecked_menu,
 			wml_menu,
 			level,
 			ellipsis,
@@ -141,15 +147,16 @@ namespace game_config
 	} //images
 
 
-	extern std::string shroud_prefix, fog_prefix;
+	extern std::string shroud_prefix, fog_prefix, reach_map_prefix;
 
 	extern double hp_bar_scaling, xp_bar_scaling;
 
 	extern std::string flag_rgb, unit_rgb;
 	extern std::vector<color_t> red_green_scale;
 	extern std::vector<color_t> red_green_scale_text;
+	extern std::vector<color_t> blue_white_scale;
+	extern std::vector<color_t> blue_white_scale_text;
 
-	extern std::vector<std::string> foot_speed_prefix;
 	extern std::string foot_teleport_enter, foot_teleport_exit;
 
 	/**
@@ -158,8 +165,18 @@ namespace game_config
 	 */
 	extern std::map<std::string, color_range, std::less<>> team_rgb_range;
 	extern std::map<std::string, t_string, std::less<>> team_rgb_name;
+	/**
+	 * For colors defined by WML [color_range] tags, the palettes for team-based recoloring.
+	 *
+	 * This is data calculated from the color_range structs, but isn't in those structs,
+	 * allowing them to be Plain Old Data.
+	 */
 	extern std::map<std::string, std::vector<color_t>, std::less<>> team_rgb_colors;
 
+	/**
+	 * The [color_range]id= attributes, equivalently the keys in the team_rgb_* maps,
+	 * for which [color_range]default=yes.
+	 */
 	extern std::vector<std::string> default_colors;
 
 	/**
