@@ -28,6 +28,7 @@
 #include "gui/dialogs/achievements_dialog.hpp"
 #include "gui/dialogs/core_selection.hpp"
 #include "gui/dialogs/debug_clock.hpp"
+#include "gui/dialogs/end_credits.hpp"
 #include "gui/dialogs/help_browser.hpp"
 #include "gui/dialogs/lua_interpreter.hpp"
 #include "gui/dialogs/message.hpp"
@@ -189,6 +190,9 @@ void title_screen::init_callbacks()
 
 	register_hotkey(hotkey::TITLE_SCREEN__CORES,
 		[this](auto&&...) { button_callback_cores(); return true; });
+
+	register_hotkey(hotkey::TITLE_SCREEN__CREDITS,
+		[](auto&&...) { dialogs::end_credits::display(); return true; });
 
 	register_hotkey(hotkey::LUA_CONSOLE,
 		[](auto&&...) { show_lua_console(); return true; });
@@ -408,21 +412,21 @@ void title_screen::update_static_labels()
 		const auto& locale = translation::get_effective_locale_info();
 		// Just assume everything is UTF-8 (it should be as long as we're called Wesnoth)
 		// and strip the charset from the Boost locale identifier.
-		const auto& boost_name = boost::algorithm::erase_first_copy(locale.name(), ".UTF-8");
-		const auto& langs = get_languages(true);
+		const auto& locale_id = boost::algorithm::erase_first_copy(locale.name(), ".UTF-8");
 
-		auto lang_def = utils::ranges::find(langs, boost_name, &language_def::localename);
-		if(lang_def != langs.end()) {
-			lang_button->set_label(lang_def->language.str());
-		} else if(boost_name == "c" || boost_name == "C") {
-			// HACK: sometimes System Default doesn't match anything on the list. If you fork
-			// Wesnoth and change the neutral language to something other than US English, you
-			// want to change this too.
+		if(locale_id == "c" || locale_id == "C") {
+			// If you fork Wesnoth and change the neutral language to something other than US English,
+			// you want to change this too.
 			lang_button->set_label("English (US)");
 		} else {
-			// If somehow the locale doesn't match a known translation, use the
-			// locale identifier as a last resort
-			lang_button->set_label(boost_name);
+			std::string lname = get_translation_name(locale_id);
+			if(!lname.empty()) {
+				lang_button->set_label(lname);
+			} else {
+				// If somehow the locale doesn't match a known locale,
+				// use the locale identifier as a last resort
+				lang_button->set_label(locale_id);
+			}
 		}
 	}
 }
@@ -495,7 +499,7 @@ void title_screen::hotkey_callback_select_tests()
 
 void title_screen::show_preferences()
 {
-	gui2::dialogs::preferences_dialog pref_dlg;
+	gui2::dialogs::preferences_dialog pref_dlg(pref_constants::VIEW_DEFAULT, true);
 	pref_dlg.show();
 	if (pref_dlg.get_retval() == RELOAD_UI) {
 		set_retval(RELOAD_UI);
@@ -530,10 +534,8 @@ void title_screen::button_callback_multiplayer()
 
 		const auto res = dlg.get_choice();
 
-		if(res == decltype(dlg)::choice::HOST && prefs::get().mp_server_warning_disabled() < 2) {
-			if(!gui2::dialogs::mp_host_game_prompt::execute()) {
-				continue;
-			}
+		if(res == decltype(dlg)::choice::HOST && !gui2::dialogs::mp_host_game_prompt::execute_if_enabled()) {
+			continue;
 		}
 
 		switch(res) {

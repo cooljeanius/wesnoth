@@ -336,7 +336,14 @@ void playsingle_controller::play_scenario_main_loop()
 				resources::gameboard->teams()[i].set_local(local_players[i]);
 			}
 
-			// TODO: we currently don't set the music to the initial playlist, should we?
+			// Restore the play-list saved with the level, as play_scenario() does on load.
+			// The end-of-level music empties it, so without this the music stops once the
+			// victory/defeat track finishes - GitHub #10968
+			for(const config& m : ex.level->child_range("music")) {
+				sound::play_music_config(m, true);
+			}
+
+			sound::commit_music_changes();
 
 			play_scenario_init(*ex.level);
 
@@ -485,7 +492,7 @@ void playsingle_controller::play_idle_loop()
 
 void playsingle_controller::play_side_impl()
 {
-	if(replay_controller_.get() != nullptr) {
+	if(replay_controller_) {
 		replay_controller_->play_side_impl();
 
 		if(player_type_changed_) {
@@ -622,7 +629,7 @@ void playsingle_controller::linger()
 
 	update_gui_linger();
 
-	if(replay_controller_.get() != nullptr) {
+	if(replay_controller_) {
 		replay_controller_->play_side_impl();
 		if(player_type_changed_) {
 			replay_controller_.reset();
@@ -846,7 +853,7 @@ bool playsingle_controller::should_return_to_play_side() const
 		return true;
 	} else if(gamestate().in_phase(game_data::TURN_ENDED)) {
 		return true;
-	} else if((gamestate().in_phase(game_data::TURN_STARTING_WAITING) || end_turn_requested_) && replay_controller_.get() == nullptr && current_team().is_local() && !current_team().is_idle()) {
+	} else if((gamestate().in_phase(game_data::TURN_STARTING_WAITING) || end_turn_requested_) && !replay_controller_ && current_team().is_local() && !current_team().is_idle()) {
 		// When we are a locally controlled side and havent done init_side yet also return to play_side
 		return true;
 	} else {

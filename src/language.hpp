@@ -31,6 +31,17 @@ struct language_def
 
 	std::string localename;
 	std::vector<std::string> alternates;
+
+	/**
+	 * Windows has no knowledge of most POSIX locale IDs, so on that platform the OS-level
+	 * setlocale() call (LC_COLLATE/LC_TIME only) uses these instead. Everything else —
+	 * translation catalogue look-up, preferences saving, language_selection matching — always
+	 * uses localename/alternates above, so languages with no real Windows locale don't
+	 * collide with each other or lose their translations.
+	 */
+	std::string windows_locale;
+	std::vector<std::string> windows_alternates;
+
 	t_string language;
 	std::string sort_name;
 
@@ -70,6 +81,14 @@ struct symbol_table
 inline auto string_table = symbol_table{};
 
 bool& time_locale_correct();
+
+/**
+ * @param locale_id a posix or windows locale id based on the OS,
+ *                  like "en_US" or "en-US".
+ * @return name of the translation corresponding to that locale
+ * if available, or an empty string if no such name exists.
+ */
+std::string get_translation_name(const std::string& locale_id);
 
 /**
  * Return a list of available translations.

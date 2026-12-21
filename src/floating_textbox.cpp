@@ -20,10 +20,12 @@
 #include "floating_label.hpp"
 #include "font/standard_colors.hpp"
 #include "game_display.hpp"
+#include "platform.hpp"
 #include "preferences/preferences.hpp"
+#include "video.hpp"
 #include "log.hpp"
 
-#include <SDL2/SDL_keyboard.h>
+#include <SDL3/SDL_keyboard.h>
 #include <ctime>
 
 static lg::log_domain log_display("display");
@@ -54,9 +56,9 @@ void floating_textbox::close()
 	font::remove_floating_label(label_);
 	mode_ = TEXTBOX_NONE;
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	// Hide onscreen keyboard
-	SDL_StopTextInput();
+	SDL_StopTextInput(video::get_window());
 #endif
 }
 
@@ -87,6 +89,13 @@ void floating_textbox::update_location(game_display& gui)
 	flabel.set_position(area.x + border_size, ypos);
 	flabel.set_alignment(font::LEFT_ALIGN);
 	flabel.set_clip_rect(area);
+
+	// This label should always be a single line and never wrap. Without explicitly setting -1, Pango
+	// will measure it against a full-screen-wide wrap box (floating label's clip_rect width), and for
+	// a pure RTL caption (eg Arabic, Hebrew) Pango inflates the measured width to practically the
+	// entire screen width - therefore there is no room for the text-box and it appears as though it
+	// doesn't work for RTL text. Refer GitHub #8673.
+	flabel.set_width(-1);
 
 	label_ = font::add_floating_label(flabel);
 
@@ -136,9 +145,9 @@ void floating_textbox::show(
 
 	update_location(gui);
 
-#if defined(__ANDROID__) || defined(__IPHONEOS__)
+#if WESNOTH_PLATFORM(MOBILE)
 	// Show onscreen keyboard
-	SDL_StartTextInput();
+	SDL_StartTextInput(video::get_window());
 #endif
 }
 

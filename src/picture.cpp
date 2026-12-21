@@ -29,7 +29,7 @@
 #include "sdl/rect.hpp"
 #include "sdl/texture.hpp"
 
-#include <SDL2/SDL_image.h>
+#include <SDL3_image/SDL_image.h>
 
 #include <boost/algorithm/string.hpp>
 
@@ -205,6 +205,114 @@ parsed_data_URI::parsed_data_URI(std::string_view data_URI)
 	good = (scheme == "data" && base64 == "base64" && mime.length() > 0 && data.length() > 0);
 }
 
+/**
+ * Cache for intermediate images that are not the final result but get reused a lot,
+ * mostly modified images that are later cut into several tiles, such as water tiles.
+ * Entries are purged based on time since last access and remaining space (TTL + LRU).
+ */
+class intermediate_cache
+{
+public:
+	/** Finds a surface, refreshing the entry's TTL and LRU position on a hit. Returns null on a miss. */
+	surface find(const image::locator& key)
+	{
+		entry_map::iterator it = lookup_.find(key);
+		if(it == lookup_.end()) {
+			return nullptr;
+		}
+
+		entry_list::iterator lru_it = it->second;
+		lru_it->second.last_access = std::chrono::steady_clock::now();
+		lru_list_.splice(lru_list_.begin(), lru_list_, lru_it);
+		return lru_it->second.surf;
+	}
+
+	/** Adds a surface, evicting least recently used entries to stay within the size limit. */
+	void add(const image::locator& key, const surface& surf)
+	{
+		if(!surf) {
+			return;
+		}
+
+		std::size_t size_bytes = static_cast<std::size_t>(surf->h) * surf->pitch;
+		if(size_bytes > max_size) {
+			return;
+		}
+
+		if(lookup_.find(key) != lookup_.end()) {
+			return;
+		}
+
+		prune_oversized(size_bytes);
+		lru_list_.emplace_front(key, entry{surf, size_bytes, std::chrono::steady_clock::now()});
+		lookup_[key] = lru_list_.begin();
+		size_ += size_bytes;
+	}
+
+	/**
+	 * Evicts entries not accessed within the TTL.
+	 * Intermediate images tend to be reused in bursts and then never again, since
+	 * the final images are cached elsewhere, so they don't need to stay around long.
+	 */
+	void prune_stale()
+	{
+		std::chrono::steady_clock::time_point now = std::chrono::steady_clock::now();
+		if(now - last_stale_check_ < prune_interval) {
+			return;
+		}
+		last_stale_check_ = now;
+
+		while(!lru_list_.empty() && now - lru_list_.back().second.last_access > ttl) {
+			evict_oldest();
+		}
+	}
+
+	void clear()
+	{
+		lookup_.clear();
+		lru_list_.clear();
+		size_ = 0;
+	}
+
+private:
+	struct entry
+	{
+		surface surf;
+		std::size_t size_bytes;
+		std::chrono::steady_clock::time_point last_access;
+	};
+
+	using entry_list = std::list<std::pair<image::locator, entry>>;
+	using entry_map = cache_map<image::locator, entry_list::iterator>;
+
+	// Arbitrary limit; from testing, a 2.5 MB png file took up 14 MB in cache.
+	static constexpr std::size_t max_size = 200 * 1024 * 1024;
+	static constexpr std::chrono::seconds ttl{10};
+	static constexpr std::chrono::seconds prune_interval = ttl + std::chrono::seconds(1);
+
+	void evict_oldest()
+	{
+		const std::pair<image::locator, entry>& lru_item = lru_list_.back();
+		size_ -= lru_item.second.size_bytes;
+		lookup_.erase(lru_item.first);
+		lru_list_.pop_back();
+	}
+
+	void prune_oversized(std::size_t space_needed)
+	{
+		while(size_ + space_needed > max_size && !lru_list_.empty()) {
+			evict_oldest();
+		}
+	}
+
+	entry_list lru_list_;
+	entry_map lookup_;
+	std::size_t size_ = 0;
+	std::chrono::steady_clock::time_point last_stale_check_ = std::chrono::steady_clock::now();
+};
+
+intermediate_cache intermediate_surfaces_;
+
 } // end anon namespace
 
 void flush_cache()
@@ -223,6 +331,7 @@ void flush_cache()
 	texture_tod_colored_.clear();
 	image_existence_map.clear();
 	precached_dirs.clear();
+	intermediate_surfaces_.clear();
 }
 
 locator locator::clone(const std::string& mods) const
@@ -327,8 +436,7 @@ bool locator::operator<(const locator& a) const
 // Load overlay image and compose it with the original surface.
 static void add_localized_overlay(const std::string& ovr_file, surface& orig_surf)
 {
-	filesystem::rwops_ptr rwops = filesystem::make_read_RWops(ovr_file);
-	surface ovr_surf = IMG_Load_RW(rwops.release(), true); // SDL takes ownership of rwops
+	surface ovr_surf = IMG_Load(ovr_file.c_str());
 	if(!ovr_surf) {
 		return;
 	}
@@ -366,8 +474,10 @@ static surface load_image_file(const image::locator& loc)
 				location = loc_location.value();
 			}
 
-			filesystem::rwops_ptr rwops = filesystem::make_read_RWops(location.value());
-			res = IMG_Load_RW(rwops.release(), true); // SDL takes ownership of rwops
+			res = IMG_Load(location.value().c_str());
+			if(!res) {
+				ERR_IMG << "Failed to load image with reason: " << SDL_GetError();
+			}
 
 			// If there was no standalone localized image, check if there is an overlay.
 			if(res && !loc_location) {
@@ -380,7 +490,7 @@ static surface load_image_file(const image::locator& loc)
 	}
 
 	if(!res && !name.empty()) {
-		ERR_IMG << "could not open image '" << name << "'";
+		ERR_IMG << "could not open image '" << name << "' at location '" << location.value_or("<location missing>") << "'";
 		if(game_config::debug && name != game_config::images::missing)
 			return get_surface(game_config::images::missing, UNSCALED);
 		if(name != game_config::images::blank)
@@ -390,34 +500,63 @@ static surface load_image_file(const image::locator& loc)
 	return res;
 }
 
+/**
+ * Loads and modifies an image, cutting out a single hex tile from it if the
+ * locator specifies a map location. Modified images that are cut into multiple
+ * tiles stay briefly in the intermediate cache, so the modifications only run
+ * once per source image rather than once per tile.
+ */
 static surface load_image_sub_file(const image::locator& loc)
 {
-	// Create a new surface in-memory on which to apply the modifications
-	surface surf = get_surface(loc.get_filename(), UNSCALED).clone();
-	if(surf == nullptr) {
-		return nullptr;
-	}
+	surface surf = nullptr;
+	intermediate_surfaces_.prune_stale();
 
-	modification_queue mods = modification::decode(loc.get_modifications());
-
-	while(!mods.empty()) {
-		try {
-			std::invoke(mods.top(), surf);
-		} catch(const image::modification::imod_exception& e) {
-			std::ostringstream ss;
-			ss << "\n";
-
-			for(const std::string& mod_name : utils::parenthetical_split(loc.get_modifications(), '~')) {
-				ss << "\t" << mod_name << "\n";
-			}
-
-			ERR_CFG << "Failed to apply a modification to an image:\n"
-					<< "Image: " << loc.get_filename() << "\n"
-					<< "Modifications: " << ss.str() << "\n"
-					<< "Error: " << e.message;
+	if(!loc.get_modifications().empty()) {
+		// For a cutout of a larger image, the uncut modified image may already be cached.
+		image::locator intermediate_cache_key;
+		if(loc.get_loc().valid()) {
+			intermediate_cache_key = image::locator(loc.get_filename(), loc.get_modifications());
+			surf = intermediate_surfaces_.find(intermediate_cache_key);
 		}
 
-		mods.pop();
+		if(surf == nullptr) {
+			surf = get_surface(loc.get_filename(), UNSCALED).clone();
+			if(surf == nullptr) {
+				return nullptr;
+			}
+
+			modification_queue mods = modification::decode(loc.get_modifications());
+
+			while(!mods.empty()) {
+				try {
+					std::invoke(mods.top(), surf);
+				} catch(const image::modification::imod_exception& e) {
+					std::ostringstream ss;
+					ss << "\n";
+
+					for(const std::string& mod_name : utils::parenthetical_split(loc.get_modifications(), '~')) {
+						ss << "\t" << mod_name << "\n";
+					}
+
+					ERR_CFG << "Failed to apply a modification to an image:\n"
+							<< "Image: " << loc.get_filename() << "\n"
+							<< "Modifications: " << ss.str() << "\n"
+							<< "Error: " << e.message;
+				}
+
+				mods.pop();
+			}
+
+			if(loc.get_loc().valid()) {
+				intermediate_surfaces_.add(intermediate_cache_key, surf);
+			}
+		}
+	} else {
+		// No modifications, so the cached base surface can be used directly.
+		surf = get_surface(loc.get_filename(), UNSCALED);
+		if(surf == nullptr) {
+			return nullptr;
+		}
 	}
 
 	if(loc.get_loc().valid()) {
@@ -467,16 +606,15 @@ static surface load_image_data_uri(const image::locator& loc)
 		ERR_IMG << "Data URI not of image MIME type: " << parsed.mime;
 	} else {
 		const std::vector<uint8_t> image_data = base64::decode(parsed.data);
-		filesystem::rwops_ptr rwops{SDL_RWFromConstMem(image_data.data(), image_data.size())};
 
 		if(image_data.empty()) {
 			ERR_IMG << "Invalid encoding in data URI";
 		} else if(parsed.mime == "image/png") {
-			surf = IMG_LoadPNG_RW(rwops.release());
+			surf = IMG_LoadTyped_IO(SDL_IOFromConstMem(image_data.data(), image_data.size()), true, "PNG");
 		} else if(parsed.mime == "image/jpeg") {
-			surf = IMG_LoadJPG_RW(rwops.release());
+			surf = IMG_LoadTyped_IO(SDL_IOFromConstMem(image_data.data(), image_data.size()), true, "JPG");
 		} else if(parsed.mime == "image/webp") {
-			surf = IMG_LoadWEBP_RW(rwops.release());
+			surf = IMG_LoadTyped_IO(SDL_IOFromConstMem(image_data.data(), image_data.size()), true, "WEBP");
 		} else {
 			ERR_IMG << "Invalid image MIME type: " << parsed.mime;
 		}
@@ -626,7 +764,7 @@ static surface get_hexed(const locator& i_locator, bool skip_cache = false)
 		auto fit = surface(mask->w, mask->h);
 
 		// Fill the crop surface with transparency
-		SDL_FillRect(fit, nullptr, SDL_MapRGBA(fit->format, 0, 0, 0, 0));
+		SDL_FillSurfaceRect(fit, nullptr, SDL_MapSurfaceRGBA(fit, 0, 0, 0, 0));
 
 		// Returns an area rectangle clamped at the max size of the base surface.
 		// If surf is smaller than base, the result is centered relative to base.
@@ -931,16 +1069,18 @@ save_result save_image(const surface& surf, const std::string& filename)
 
 	if(boost::algorithm::ends_with(filename, ".jpeg") || boost::algorithm::ends_with(filename, ".jpg") || boost::algorithm::ends_with(filename, ".jpe")) {
 		LOG_IMG << "Writing a JPG image to " << filename;
-
-		const int err = IMG_SaveJPG_RW(surf, filesystem::make_write_RWops(filename).release(), true, 75); // SDL takes ownership of the RWops
-		return err == 0 ? save_result::success : save_result::save_failed;
+		if(IMG_SaveJPG(surf, filename.c_str(), 75)) {
+			return save_result::success;
+		}
+		return save_result::save_failed;
 	}
 
 	if(boost::algorithm::ends_with(filename, ".png")) {
 		LOG_IMG << "Writing a PNG image to " << filename;
-
-		const int err = IMG_SavePNG_RW(surf, filesystem::make_write_RWops(filename).release(), true); // SDL takes ownership of the RWops
-		return err == 0 ? save_result::success : save_result::save_failed;
+		if(IMG_SavePNG(surf, filename.c_str())) {
+			return save_result::success;
+		}
+		return save_result::save_failed;
 	}
 
 	return save_result::unsupported_format;
@@ -963,6 +1103,14 @@ texture get_texture(const image::locator& i_locator, TYPE type, bool skip_cache)
 texture get_texture(const image::locator& i_locator, scale_quality quality, TYPE type, bool skip_cache)
 {
 	texture res;
+
+	// Occasionally reclaim stale intermediate surfaces even when no further sub-file
+	// loads happen. Counter-gated so this render-path call stays cheap.
+	static int prune_counter = 0;
+	if(++prune_counter >= 20000) {
+		prune_counter = 0;
+		intermediate_surfaces_.prune_stale();
+	}
 
 	if(i_locator.is_void()) {
 		return res;

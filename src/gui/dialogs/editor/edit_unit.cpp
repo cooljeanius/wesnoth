@@ -905,7 +905,7 @@ void editor_edit_unit::update_image(const std::string& id_stem) {
 
 bool editor_edit_unit::check_id(const std::string& id) {
 	for(char c : id) {
-		if (!(std::isalnum(c) || c == '_' || c == ' ')) {
+		if (!(utils::portable_isalnum(c) || c == '_' || c == ' ')) {
 			// One bad char means entire id string is invalid
 			return false;
 		}
@@ -956,16 +956,16 @@ void editor_edit_unit::signal_handler_sdl_key_down(const event::ui_event /*event
 {
 	#ifdef __APPLE__
 		// Idiomatic modifier key in macOS computers.
-		const SDL_Keycode modifier_key = KMOD_GUI;
+		const SDL_Keycode modifier_key = SDL_KMOD_GUI;
 	#else
 		// Idiomatic modifier key in Microsoft desktop environments. Common in
 		// GNU/Linux as well, to some extent.
-		const SDL_Keycode modifier_key = KMOD_CTRL;
+		const SDL_Keycode modifier_key = SDL_KMOD_CTRL;
 	#endif
 
 	// Ctrl+O shortcut for Load Unit Type
 	switch(key) {
-		case SDLK_o:
+		case SDLK_0:
 			if (modifier & modifier_key) {
 				handled = true;
 				load_unit_type();

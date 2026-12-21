@@ -11,7 +11,7 @@ jobs:
   checks: # checks that don't need a wesnoth binary
     runs-on: ubuntu-latest
     container:
-      image: wesnoth/wesnoth:2404-master
+      image: wesnoth/wesnoth:2404-sdl3
       options: --tty # docker create options
       env:
         CLICOLOR_FORCE: 1
@@ -28,6 +28,16 @@ jobs:
         run: |
           ./utils/CI/check_utf8.sh
           ./utils/CI/utf8_bom_dog.sh
+      - name: Python WML parser test
+        if: success() || failure()
+        run: data/tools/wesnoth/wmlparser3.py --test
+      - name: Run wmllint
+        if: success() || failure()
+        shell: bash
+        run: |
+          excludes=(data/lan_server.cfg data/test/scenarios/cve_tests/test_cve_2018_1999023_2.cfg data/schema data/languages data/test/test/filesystem/enum)
+          data/tools/wmllint "${excludes[@]/*/--exclude=^&$}" data/ > ./wmllint.log 2>&1
+          if [ "$(wc -l < wmllint.log)" != "0" ]; then cat wmllint.log; exit 1; fi
       - name: Whitespace and WML indentation check
         if: success() || failure()
         run: ./utils/CI/fix_whitespace.sh && git status && git diff --exit-code
@@ -60,7 +70,7 @@ jobs:
           - { cfg: release, tool: cmake, cc: clang, cxx: clang++, std: 17, lto: true,  sys_lua: true  }
     runs-on: ubuntu-latest
     container:
-      image: wesnoth/wesnoth:2404-master
+      image: wesnoth/wesnoth:2404-sdl3
       options: --tty # docker create options
       env:
         TOOL: ${{ matrix.tool }}
@@ -76,7 +86,7 @@ jobs:
     steps:
       - { uses: actions/checkout@v6, with: { submodules: "recursive" } }
 
-# 1) wesnothd and campaignd should be buildable without SDL2 being present
+# 1) wesnothd and campaignd should be buildable without SDL3 being present
 # 2) boost is installed via apt as well as built and installed into /usr/local (for _GLIBCXX_DEBUG support in boost program options)
       - name: Build wesnoth, wesnothd, campaignd and unit tests
         id: build # needed to check step outcome
@@ -97,7 +107,8 @@ jobs:
               # triggers false positive compiler warnings that clang itself won't
               run-clang-tidy -quiet -use-color -j 2 -extra-arg="-w" -warnings-as-errors='*' '^(?!.*src/modules/|.*build/)'
 
-              apt remove -y -qq libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev
+              # re-enable once libsdl3 etc is installed normally
+              #apt remove -y -qq libsdl3-dev libsdl3-image-dev libsdl3-mixer-dev
 
               build wesnothd campaignd
               ;;
@@ -107,19 +118,20 @@ jobs:
                 cmake "$@" -DCMAKE_BUILD_TYPE="$CFG" -DCXX_STD="$CXX_STD" \
                   -DEXTRA_FLAGS_CONFIG="-pipe" -DENABLE_MYSQL=true -DENABLE_STRICT_COMPILATION=true \
                   -DENABLE_NLS=false -DENABLE_LTO="$LTO" -DFORCE_COLOR_OUTPUT=true -DLTO_JOBS=2 \
-                  -DENABLE_SYSTEM_LUA="$SYS_LUA -DCLANG_TIDY=true" .
+                  -DENABLE_SYSTEM_LUA="$SYS_LUA" -DCLANG_TIDY=true -DCMAKE_PREFIX_PATH="/usr/local/lib/cmake/SDL3;/usr/local/lib/cmake/SDL3_image;/usr/local/lib/cmake/SDL3_mixer" -S . -B .
               }
-              rm -R /usr/local/lib/cmake
+              # still need the rest of /usr/local/lib/cmake for SDL3 for now
+              rm -R /usr/local/lib/cmake/boost*
+              rm -R /usr/local/lib/cmake/Boost*
               rm /usr/local/lib/libboost*
               rm -R /usr/local/include/boost
               build -DENABLE_GAME=true -DENABLE_SERVER=false -DENABLE_CAMPAIGN_SERVER=false -DENABLE_TESTS=true
-              make conftests
-              make VERBOSE=1 -j2
+              make -C . VERBOSE=1 -j2
 
-              apt remove -y -qq libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev
+              #apt remove -y -qq libsdl3-dev libsdl3-image-dev libsdl3-mixer-dev
 
               build -DENABLE_GAME=false -DENABLE_SERVER=true -DENABLE_CAMPAIGN_SERVER=true -DENABLE_TESTS=false
-              make VERBOSE=1 -j2
+              make -C . VERBOSE=1 -j2
               ;;
           esac
       - name: Check path options
@@ -132,6 +144,9 @@ jobs:
             if [ "$output" = "" ]; then printf 'option --%s-path prints nothing to stdout!\n' "$opt" >&2; exit 1; fi
             printf '%s-path: %s\n' "$opt" "$output"
           done
+      - name: Python WML parser test with preprocessing
+        if: success() || steps.build.outcome == 'success'
+        run: data/tools/wesnoth/wmlparser3.py -w ./wesnoth --test
       - name: WML validation
         # only run on release builds (takes ~10 times as long on debug); since there are multiple release builds
         # but running the following tests multiple times doesn't make much sense use cc==clang as the check
@@ -207,7 +222,7 @@ jobs:
   flatpak:
     runs-on: ubuntu-latest
     container:
-      image: wesnoth/wesnoth:flatpak-master
+      image: wesnoth/wesnoth:flatpak-sdl3
       options: --tty --cap-add=ALL --privileged # docker create options
 
     steps:
@@ -237,7 +252,7 @@ jobs:
   translations:
     runs-on: ubuntu-latest
     container:
-      image: wesnoth/wesnoth:2404-master
+      image: wesnoth/wesnoth:2404-sdl3
       env:
        LANGUAGE: en_US.UTF-8
        LANG: en_US.UTF-8
@@ -268,7 +283,7 @@ jobs:
       fail-fast: false
       matrix:
         cfg: [ Release ]
-    runs-on: macos-14
+    runs-on: macos-15
     env:
       CFG: ${{ matrix.cfg }}
 
@@ -351,10 +366,10 @@ jobs:
         run: cmake -DCMAKE_BUILD_TYPE=%CFG% -DENABLE_GAME=true -DENABLE_SERVER=true -DENABLE_CAMPAIGN_SERVER=true
           -DENABLE_TESTS=true -DENABLE_MYSQL=false -DENABLE_NLS=false
           -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake -DVCPKG_INSTALL_OPTIONS=--debug
-          -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_GENERATOR_PLATFORM=x64 -G "Visual Studio 17 2022" .
+          -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_GENERATOR_PLATFORM=x64 -G "Visual Studio 18 2026" .
 
       - name: Build wesnoth, wesnothd, campaignd and unit tests
-        run: MSBuild.exe wesnoth.sln -p:Configuration=%CFG%
+        run: MSBuild.exe wesnoth.slnx -p:Configuration=%CFG%
 
       - name: Run WML unit tests
         if: matrix.cfg == 'Release'

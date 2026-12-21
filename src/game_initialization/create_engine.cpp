@@ -59,7 +59,7 @@ scenario::scenario(const config& data)
 
 bool scenario::can_launch_game() const
 {
-	return map_.get() != nullptr;
+	return map_ != nullptr;
 }
 
 void scenario::set_metadata()
@@ -87,7 +87,7 @@ std::string scenario::map_size() const
 {
 	std::stringstream map_size;
 
-	if(map_.get() != nullptr) {
+	if(map_) {
 		map_size << map_->w();
 		map_size << font::unicode_multiplication_sign;
 		map_size << map_->h();
@@ -100,7 +100,7 @@ std::string scenario::map_size() const
 
 void scenario::set_sides()
 {
-	if(map_.get() != nullptr) {
+	if(map_) {
 		// If there are fewer sides in the configuration than there are
 		// starting positions, then generate the additional sides
 		const int map_positions = map_->num_valid_starting_positions();
@@ -552,12 +552,14 @@ void create_engine::set_current_era_index(const std::size_t index, bool force)
 	current_era_index_ = index;
 
 	dependency_manager_->try_era_by_index(index, force);
+	current_era_id_ = dependency_manager_->get_era();
 }
 
-void create_engine::set_current_era_id(const std::string& id, bool force)
+void create_engine::set_current_era_index(const std::string& id, bool force)
 {
 	std::size_t index = dependency_manager_->get_era_index(id);
 
+	current_era_id_ = id;
 	current_era_index_ = index;
 
 	dependency_manager_->try_era_by_index(index, force);
@@ -653,6 +655,11 @@ const mp_game_settings& create_engine::get_parameters()
 	DBG_MP << "getting parameter values";
 
 	int era_index = current_level().allow_era_choice() ? current_era_index_ : 0;
+	// in case of joining a server queue with an unknown era
+	// the depcheck's get_era_index() returns -1 when not found
+	if(era_index == -1) {
+		throw config::error(_("Era not found: ")+current_era_id_);
+	}
 	state_.classification().era_id = eras_[era_index]->id;
 	state_.mp_settings().mp_era_name = eras_[era_index]->name;
 

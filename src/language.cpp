@@ -36,7 +36,7 @@ extern "C" int _putenv(const char*);
 #endif
 
 #ifdef __ANDROID__
-#include <SDL2/SDL_system.h> // For SDL Android functions
+#include <SDL3/SDL_system.h> // For SDL Android functions
 #include <jni.h>
 #endif
 
@@ -51,6 +51,9 @@ namespace {
 	std::vector<language_def> known_languages;
 	utils::string_map strings_;
 	int min_translation_percent = 80;
+	// a storage for looking up active translation name
+	// corresponding to a locale id for locale ids that Wesnoth supports.
+	std::map<std::string, std::string> translation_names;
 }
 
 bool load_strings(bool complain);
@@ -115,18 +118,21 @@ language_def::language_def()
 }
 
 language_def::language_def(const config& cfg)
-#ifndef _WIN32
 	: localename(cfg["locale"])
 	, alternates(utils::split(cfg["alternates"]))
-#else
-	: localename(cfg["windows_locale"].str("C"))
-	, alternates(utils::split(cfg["windows_alternates"]))
-#endif
+	, windows_locale(cfg["windows_locale"].str("C"))
+	, windows_alternates(utils::split(cfg["windows_alternates"]))
 	, language(cfg["name"].t_str())
 	, sort_name(cfg["sort_name"].str(language))
 	, rtl(cfg["dir"] == "rtl")
 	, percent(cfg["percent"].to_int())
 {
+	// entry for main language in the locale id and name map
+	translation_names.emplace(localename, language);
+
+	for(const auto& alternate : alternates) {
+		translation_names.emplace(alternate, language);
+	}
 }
 
 bool load_language_list()
@@ -167,6 +173,12 @@ std::vector<language_def> get_languages(bool all)
 
 	LOG_G << "Found " << result.size() << " sufficiently translated languages";
 	return result;
+}
+
+std::string get_translation_name(const std::string& locale_id)
+{
+	auto itor = translation_names.find(locale_id);
+	return itor != translation_names.end() ? itor->second : "";
 }
 
 int get_min_translation_percent()
@@ -255,8 +267,8 @@ void set_language(const language_def& locale)
 
 #ifdef __ANDROID__
 	if (locale.localename.empty()) {
-		JNIEnv* env = reinterpret_cast<JNIEnv*>(SDL_AndroidGetJNIEnv());
-		jobject wesnoth_instance = reinterpret_cast<jobject>(SDL_AndroidGetActivity());
+		JNIEnv* env = reinterpret_cast<JNIEnv*>(SDL_GetAndroidJNIEnv());
+		jobject wesnoth_instance = reinterpret_cast<jobject>(SDL_GetAndroidActivity());
 		jclass wesnoth_activity(env->GetObjectClass(wesnoth_instance));
 		jmethodID locale = env->GetMethodID(wesnoth_activity, "getLocaleCode", "()Ljava/lang/String;");
 		jstring lcode = reinterpret_cast<jstring>(env->CallObjectMethod(wesnoth_instance, locale));
@@ -272,8 +284,17 @@ void set_language(const language_def& locale)
 	}
 #endif
 
+#ifdef _WIN32
+	// Windows has no knowledge of most POSIX locale IDs, so the OS-level setlocale() call
+	// (date/time formatting and collation only) uses the windows_locale override instead.
+	// Catalogue look-up below still uses the portable POSIX locale name, since gettext-style
+	// catalogue matching doesn't go through the OS locale database.
+	wesnoth_setlocale(LC_COLLATE, locale.windows_locale, &locale.windows_alternates);
+	wesnoth_setlocale(LC_TIME, locale.windows_locale, &locale.windows_alternates);
+#else
 	wesnoth_setlocale(LC_COLLATE, localename, &locale.alternates);
 	wesnoth_setlocale(LC_TIME, localename, &locale.alternates);
+#endif
 	translation::set_language(localename, &locale.alternates);
 	load_strings(false);
 }

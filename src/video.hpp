@@ -21,7 +21,7 @@
 #include "sdl/rect.hpp"
 #include "sdl/texture.hpp"
 
-#include <SDL2/SDL_render.h>
+#include <SDL3/SDL_render.h>
 
 #include <vector>
 
@@ -88,9 +88,6 @@ bool testing();
 /** Whether the game has set up a window to render into */
 bool has_window();
 
-/** Whether we are currently in fullscreen mode */
-bool is_fullscreen();
-
 /**
  * Set the fullscreen state.
  *
@@ -145,6 +142,9 @@ int current_refresh_rate();
 
 /** The native refresh rate of display, not taking any user preferences into account. */
 int native_refresh_rate();
+float content_scaling();
+float pixel_density();
+float display_scaling();
 
 /** True iff the window is not hidden. */
 bool window_is_visible();
@@ -200,10 +200,10 @@ rect draw_area();
  * Returns the size of the final render target. This is irrelevant
  * for most purposes. Use game_canvas_size() in stead.
  */
-point output_size();
+point window_output_size();
 
-/** {0, 0, output_size().x, output_size().y} */
-rect output_area();
+/** {0, 0, window_output_size().x, window_output_size().y} */
+rect window_output_area();
 
 /**
  * Returns the size of the window in display units / screen coordinates.
@@ -228,7 +228,7 @@ rect input_area();
 
 /**
  * Get the current active pixel scale multiplier.
- * This is equal to output_size() / game_canvas_size().
+ * This is equal to window_output_size() / game_canvas_size().
  * Currently it is always integer, and the same in both dimensions.
  *
  * This may differ from prefs::get().pixel_scale() in some cases,
@@ -343,14 +343,14 @@ private:
 /***************/
 
 /**
+ * Returns a list of all available renderers
+ */
+std::vector<std::string> get_available_renderers();
+
+/**
  * Provides diagnostic information about the current renderer for the @a build_info API.
  */
 std::vector<std::pair<std::string, std::string>> renderer_report();
-
-/**
- * Retrieves the current game screen DPI for the @a build_info API.
- */
-std::pair<float, float> get_dpi();
 
 
 /**************************/

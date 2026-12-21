@@ -75,7 +75,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, campaign_skip_story(false)
 	, clock(false)
 	, core_id()
-	, data_path(false)
+	, print_data_path(false)
 	, data_dir()
 	, debug(false)
 	, debug_lua(false)
@@ -114,6 +114,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, nogui(false)
 	, nobanner(false)
 	, nomusic(false)
+	, no_simd(false)
 	, nosound(false)
 	, new_widgets(false)
 	, preprocess(false)
@@ -137,13 +138,14 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	, script_unsafe_mode(false)
 	, strict_validation(false)
 	, test()
+	, list_wml_tests(false)
 	, unit_test()
 	, headless_unit_test(false)
 	, noreplaycheck(false)
 	, mptest(false)
-	, usercache_path(false)
+	, print_usercache_path(false)
 	, usercache_dir()
-	, userdata_path(false)
+	, print_userdata_path(false)
 	, userdata_dir()
 	, validcache(false)
 	, validate_core(false)
@@ -204,6 +206,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		("noaddons", "disables the loading of all add-ons.")
 		("nocache", "disables caching of game data.")
 		("nomusic", "runs the game without music.")
+		("no-simd", "disables SIMD hardware acceleration.")
 		("nosound", "runs the game without sounds and music.")
 		("password", po::value<std::string>(), "uses <password> when connecting to a server, ignoring other preferences.")
 		("plugin", po::value<std::string>(), "load a script which defines a wesnoth plugin. Lua file should return a function which will be run as a coroutine and periodically woken up with updates.")
@@ -283,6 +286,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	po::options_description testing_opts("Testing options");
 	testing_opts.add_options()
 		("test,t", po::value<std::string>()->implicit_value(std::string()), "runs the game in a small test scenario. If specified, scenario <arg> will be used instead.")
+		("list-wml-tests", "list the scenario IDs of every WML test.")
 		("unit,u", po::value<std::vector<std::string>>(), "runs a unit test scenario. The GUI is not shown and the exit code of the program reflects the victory / defeat conditions of the scenario.\n\t0 - PASS\n\t1 - FAIL\n\t3 - FAIL (INVALID REPLAY)\n\t4 - FAIL (ERRORED REPLAY)\n\t5 - FAIL (BROKE STRICT)\n\t6 - FAIL (WML EXCEPTION)\n\tMultiple tests can be run by giving this option multiple times, in this case the test run will stop immediately after any test which doesn't PASS and the return code will be the status of the test that caused the stop." IMPLY_TERMINAL)
 		("showgui", "don't run headlessly (for debugging a failing test)")
 		("log-strict", po::value<std::string>(), "sets the strict level of the logger. any messages sent to log domains of this level or more severe will cause the unit test to fail regardless of the victory result.")
@@ -350,7 +354,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	if(vm.count("data-dir"))
 		data_dir = vm["data-dir"].as<std::string>();
 	if(vm.count("data-path"))
-		data_path = true;
+		print_data_path = true;
 	if(vm.count("debug"))
 		debug = true;
 	if(vm.count("debug-lua"))
@@ -413,6 +417,8 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		nomusic = true;
 	if(vm.count("noreplaycheck"))
 		noreplaycheck = true;
+	if(vm.count("no-simd"))
+		no_simd = true;
 	if(vm.count("nosound"))
 		nosound = true;
 	if(vm.count("nogui"))
@@ -488,6 +494,7 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 		multiplayer_side = parse_to_uint_string_tuples_(vm["side"].as<std::vector<std::string>>());
 	if(vm.count("test"))
 		test = vm["test"].as<std::string>();
+	if(vm.count("list-wml-tests")) list_wml_tests = true;
 	if(vm.count("unit"))
 	{
 		unit_test = vm["unit"].as<std::vector<std::string>>();
@@ -504,11 +511,11 @@ commandline_options::commandline_options(const std::vector<std::string>& args)
 	if(vm.count("usercache-dir"))
 		usercache_dir = vm["usercache-dir"].as<std::string>();
 	if(vm.count("usercache-path"))
-		usercache_path = true;
+		print_usercache_path = true;
 	if(vm.count("userdata-dir"))
 		userdata_dir = vm["userdata-dir"].as<std::string>();
 	if(vm.count("userdata-path"))
-		userdata_path = true;
+		print_userdata_path = true;
 	if(vm.count("validcache"))
 		validcache = true;
 	// If you add a new validate-* option, remember the any_validation_option() function
