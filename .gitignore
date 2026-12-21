@@ -36,16 +36,16 @@ src/Testing/
 buildlog.txt
 
 # XCode
-projectfiles/Xcode/**/build
-projectfiles/Xcode/**/DerivedData
-projectfiles/Xcode/**/Headers
-projectfiles/Xcode/**/temp
-projectfiles/Xcode/**/Index
-projectfiles/Xcode/**/Wesnoth.dmgCanvas
-projectfiles/Xcode/**/*.mode1v3
-projectfiles/Xcode/**/*.pbxuser
+projectfiles/Xcode/local.xcconfig
+projectfiles/Xcode/Headers
+projectfiles/Xcode/lib
+projectfiles/Xcode/Headers.iphoneos
+projectfiles/Xcode/lib.iphoneos
+projectfiles/Xcode/Headers.iphonesimulator
+projectfiles/Xcode/lib.iphonesimulator
+projectfiles/Xcode/build
+projectfiles/Xcode/temp
 projectfiles/Xcode/**/xcuserdata
-projectfiles/Xcode/**/*.xcworkspace
 !projectfiles/Xcode/**/project.pbxproj
 
 # CodeBlocks
@@ -82,6 +82,14 @@ cmake-build-release
 
 # KDevelop caches (KDevelop 4.3.1, KDE Development Platform 4.8.4).
 *.kate-swp
+
+# Gradle
+packaging/android/build
+packaging/android/classes
+packaging/android/compiled
+packaging/android/gen
+packaging/android/.gradle
+packaging/android/app/build
 
 # autotools
 config.h
@@ -127,6 +135,7 @@ wesnoth.plg
 *.exe
 *.dll
 *.so
+compile_commands.json
 
 # library files
 .libs
@@ -135,7 +144,6 @@ wesnoth.plg
 !src/gui/lib/
 
 # release-only directories
-translations
 userdata
 
 # testing
@@ -145,7 +153,6 @@ userdata
 src/test
 error*.log
 boost_test_result.xml
-*build*.sh
 boost_tests.log
 
 # translations
@@ -179,6 +186,7 @@ src/**/wesnoth_addon_manager
 src/**/wmllint
 src/**/wmlscope
 src/**/wmlindent
+wmllint.log
 
 # file for loading lua from within test scenario on-the-fly
 data/lua/**/code.lua
@@ -207,6 +215,8 @@ fonts/.uuid
 .deps
 .dirstamp
 *.cfg-bak
+*.map-bak
+*.mask-bak
 *.orig
 
 # might be good to have, but not in data
@@ -225,3 +235,6 @@ widgets_tested.log
 
 # clangd cache
 .cache/clangd
+
+# fontfig cache directory
+LOCAL_APPDATA_FONTCONFIG_CACHE

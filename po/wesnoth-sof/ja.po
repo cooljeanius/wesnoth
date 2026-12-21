@@ -1,15 +1,13 @@
-#
 # Translators:
-# RatArmy, 2023
-# k konami, 2024
+# RatArmy, 2026
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2024-06-17 15:25 UTC\n"
-"PO-Revision-Date: 2023-12-03 03:44+0000\n"
-"Last-Translator: k konami, 2024\n"
+"POT-Creation-Date: 2026-06-23 03:16 UTC\n"
+"PO-Revision-Date: 2026-03-28 19:10+0000\n"
+"Last-Translator: RatArmy, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/wesnoth-jp/teams/60513/"
 "ja/)\n"
 "Language: ja\n"
@@ -29,32 +27,32 @@ msgid "SoF"
 msgstr "SoF"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:20
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:21
 msgid "Fighter"
 msgstr "戦士"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:20
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:21
 msgid "Normal"
 msgstr "ノーマル"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:21
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:22
 msgid "Challenging"
 msgstr "挑戦的"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:21
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:22
 msgid "Steelclad"
 msgstr "装甲兵"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:22
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:23
 msgid "Difficult"
 msgstr "難しい"
 
 #. [campaign]: id=Sceptre_of_Fire
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:22
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:23
 msgid "Lord"
 msgstr "君主"
 
@@ -107,7 +105,7 @@ msgid "Artwork and Graphics Design"
 msgstr "アートワークとグラフィックスデザイン"
 
 #. [editor_group]: id=sof
-#: data/campaigns/Sceptre_of_Fire/_main.cfg:138
+#: data/campaigns/Sceptre_of_Fire/_main.cfg:139
 msgid "Sceptre of Fire"
 msgstr "炎の笏"
 
@@ -126,7 +124,7 @@ msgstr "Rugnur"
 #. [side]: type=Dwarvish Lord, id=Durstorn
 #: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:27
 #: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:46
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:24
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:33
 #: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:24
 #: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:23
 #: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:38
@@ -153,10 +151,10 @@ msgstr "Haldric II 世"
 #. [side]: type=Elvish Marshal, id=Glildur
 #. [unit]: type=Elvish Marshal, id=Glildur
 #: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:94
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:37
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:46
 #: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:70
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:34
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1228
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1227
 msgid "Glildur"
 msgstr "Glildur"
 
@@ -166,8 +164,8 @@ msgstr "Glildur"
 #. [side]: type=Elvish Captain, id=Kalnar
 #. [side]
 #. [side]: type=Elvish Marshal, id=Crintil
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:114
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:44
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:115
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:53
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:54
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:102
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:140
@@ -238,13 +236,13 @@ msgstr "炎のルビーを持った Alanin を、北東の隅にあるドワー�
 
 #. [objective]: condition=lose
 #: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:239
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:145
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:88
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:154
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:90
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:136
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:652
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:645
 #: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:183
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:204
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:170
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:169
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:529
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:635
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1102
@@ -258,7 +256,7 @@ msgstr "Haldric II 世の死"
 
 #. [objective]: condition=lose
 #: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:247
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:92
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:94
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:140
 #: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:187
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:213
@@ -419,7 +417,7 @@ msgid "Five thousand pieces of silver."
 msgstr "5千片の銀を出そう。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:392
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:391
 msgid ""
 "You said you wanted a powerful magical artifact, not a child’s playtoy! "
 "So... twenty thousand, minimum. The crafting of this will take us many "
@@ -429,17 +427,17 @@ msgstr ""
 "な……最低でも2万。製作には何年もかかるかもしれねえが、きっちり払ってくれ。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:396
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:395
 msgid "Ten thousand."
 msgstr "１万出そう"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:400
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:399
 msgid "Nothing below fifteen!"
 msgstr "１万５千からはビタ一文も下げられないぞ！"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:404
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:403
 msgid ""
 "Then no deal. I’ll gather my things and go to another dwarvish clan now."
 msgstr ""
@@ -447,7 +445,7 @@ msgstr ""
 "としよう。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:409
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:408
 msgid ""
 "Fine then — ten thousand... now, what exactly do you want us to make the "
 "stone into?"
@@ -455,7 +453,7 @@ msgstr ""
 "分かった、一万だ。……で、実際のところ、どんな形の品に石を仕込めばいいんだ？"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:413
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:412
 msgid ""
 "I want you to make it into a sceptre. A gold and ruby sceptre to all "
 "appearances. We shall call it the Sceptre of Fire."
@@ -463,7 +461,7 @@ msgstr ""
 "笏を所望する。外観が金とルビーからなる笏を。「炎の笏」の名を冠する笏を。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:418
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:417
 msgid ""
 "I’ll see what I can do. But I will need five thousand silver in advance to "
 "pay for the materials."
@@ -471,7 +469,7 @@ msgstr ""
 "よし、やってやろう。しかし材料費が要るんでな、5千の銀を先払いしてもらいたい。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:422
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:421
 msgid ""
 "Very well. I have the silver here, ready to ship, and I will send someone "
 "over with the stone itself. He will stay with you as you make the sceptre, "
@@ -486,7 +484,7 @@ msgstr ""
 #. [unit]: type=Dragoon, id=Alanin
 #. [side]
 #. [side]: type=Haldric II, id=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:476
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:475
 #: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:27
 #: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:19
 #: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:30
@@ -494,12 +492,12 @@ msgid "Alanin"
 msgstr "Alanin"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:487
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:486
 msgid "That’s right. I’ll be coming over along with the silver."
 msgstr "拝命いたしました。私が銀と共にそちらに行きましょう。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:491
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:490
 msgid ""
 "Hey! You can’t do that — this road is an elvish road. We’re not letting you "
 "transport gold and jewels on it without paying a toll."
@@ -508,24 +506,24 @@ msgstr ""
 "させることはできない。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:495
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:494
 msgid "What are you talking about?! This road has always been open to all."
 msgstr "一体何を言っている？！この道は誰もが自由に通れる道だぞ。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:500
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:499
 msgid "Yes, we have allowed people to use it, but it is our road."
 msgstr ""
 "ああ、しかしそれはあくまで我々が許可していたからに過ぎない。これは我々の道"
 "だ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:504
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:503
 msgid "Not true! This is dwarvish land; if anything, it’s our road!"
 msgstr "嘘をつけ！ここはドワーフの土地だ。言うまでもなく、俺達の道だ！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:509
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:508
 msgid ""
 "Nevertheless, if you try to move your caravans here, you have to pay the "
 "toll or face our wrath!"
@@ -534,7 +532,7 @@ msgstr ""
 "怒に直面することになるぞ！"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:513
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:512
 msgid ""
 "We Wesnothians and you elves have a treaty! Do you really mean to break it "
 "in defense of a road that is not even yours?!"
@@ -543,7 +541,7 @@ msgstr ""
 "故にするつもりか？！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:517
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:516
 msgid ""
 "I was never among those who agreed to that treaty. Not all of us elves are "
 "as low as Kalenz or make deals with those who betrayed us."
@@ -552,7 +550,7 @@ msgstr ""
 "ように卑しいわけではない。我等は裏切り者と取引するつもりなど無い。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:522
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:521
 msgid ""
 "Ah, I see — you are one of the rebels. Our treaty with the elves does not "
 "apply to you, so I have no problem with slaying you if you stand in our way. "
@@ -563,7 +561,7 @@ msgstr ""
 "ないということだな。Rugnur、輸送を進めるぞ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:526
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:525
 msgid ""
 "Very well. Glildur, if the high elvish council has made an alliance with "
 "these humans, I would advise you to follow it. But not doing so is your "
@@ -573,17 +571,17 @@ msgstr ""
 "きだと俺は思うがね。まぁ、それも今更か。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:669
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:668
 msgid "Oh, the elves are going to cut us off!"
 msgstr "おお！エルフが道を封鎖しようとしている！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:673
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:672
 msgid "I told you this was our road."
 msgstr "我等の道だと言っただろう。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:693
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:692
 msgid ""
 "Here’s the stone for you dwarves! Now, if you’ll excuse me, I think I’ll be "
 "taking refuge here... I don’t much like fighting."
@@ -592,53 +590,53 @@ msgstr ""
 "か……？私は戦闘があまり好きではないのです。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:714
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:713
 msgid "All the silver is there too. Proceed with the task, Rugnur!"
 msgstr "銀も全て届けたぞ。仕事を頼むぞ、Rugnur！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:762
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:761
 msgid "Cargo unloaded."
 msgstr "荷を降ろしました。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:772
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:771
 msgid "You only need $incominggold more, then you can begin work."
 msgstr "あと $incominggold の銀を届ければそなた達も仕事が始められるだろう。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:779
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:778
 msgid ""
 "You only need $incominggold more, and the stone, then you can begin work."
 msgstr ""
 "残り $incominggold の銀とルビーを届ければ、そなた達も仕事が始められるだろう。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:794
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:793
 msgid "That’s the last caravan! We will commence work immediately."
 msgstr "これが最後の荷だな！俺達はすぐに仕事を始めるぞ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:816
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:815
 msgid "We have all of the silver, now all we need is the stone."
 msgstr "全ての銀を受けとった。あとはルビーだけだ。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:833
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:832
 msgid ""
 "Our reinforcements should be here soon. Send those caravans here, we might "
 "let you walk away."
 msgstr "増援がもうすぐ到着する。荷をこちらに寄越せば見逃してやってもいいぞ。"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:837
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:836
 msgid ""
 "That’s a bluff. What sort of reinforcements can this little band of thieves "
 "possibly count on?"
 msgstr "虚勢だな。貴様達のような矮小な盗賊風情に誰が味方をするのだ？"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:869
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:868
 msgid ""
 "Ha! Our reinforcements have arrived. There is no way you can withstand our "
 "combined strength!"
@@ -647,20 +645,20 @@ msgstr ""
 "い！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:873
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:872
 msgid ""
 "We cannot match you above ground, but in the caves, we may still defeat you."
 msgstr "平地では対抗できないが、洞窟に入ればこっちのものだ。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:877
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:876
 msgid ""
 "We will see about that — if you ever get underground, which I doubt. Ha!"
 msgstr ""
 "それはどうかな ── もっとも、そもそもお前達を地下に逃すつもりはないがな！"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:889
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:888
 msgid ""
 "Elvish reinforcements! Where did these come from? I thought the elvish "
 "resistance to the treaty was smaller than this. Hurry up and move those "
@@ -670,37 +668,37 @@ msgstr ""
 "思っていたが…… 急いで荷を届けるのだ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:909
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:907
 msgid "Die, humans! In the name of Landar!"
 msgstr "人間ども、死ね！Landar の名の下に！"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:913
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:911
 msgid "Landar? Who is this ‘Landar’ you speak of?"
 msgstr "Landar？その Landar とかいうのは誰だ？"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:930
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:928
 msgid "Die, dwarvish scum! In the name of Landar!"
 msgstr "ドワーフのクズめ、死ね！Landar の名の下に！"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:934
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:932
 msgid "Yer precious Landar can kiss my axe."
 msgstr "お前たちの大切な Landar には俺の斧にキスさせてやるよ。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:945
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:943
 msgid "This gains you nothing! We will not rest!"
 msgstr "何をしても無駄だ。逃げられると思うな！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:975
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:973
 msgid "Good, the road is secured. Let’s move those caravans!"
 msgstr "よし、道の安全を確保した。今の内に荷を運ぶぞ！"
 
 #. [message]: speaker=Haldric II
-#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:1001
+#: data/campaigns/Sceptre_of_Fire/scenarios/1_A_Bargain_is_Struck.cfg:999
 msgid ""
 "You just let a caravan, with <i>my</i> money loaded in it, get captured! If "
 "I can’t trust you to keep my property secure, the deal’s off."
@@ -715,13 +713,13 @@ msgstr "門を封鎖しろ"
 
 #. [side]
 #. [side]: type=Troll Warrior, id=Harohk
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:101
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:110
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:232
 msgid "Trolls"
 msgstr "トロル"
 
 #. [part]
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:106
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:115
 msgid ""
 "Next in our story, Rugnur retreated into the caves of Knalga. But the elves "
 "pressed on and would enter the caves shortly."
@@ -731,31 +729,31 @@ msgstr ""
 "う。"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:124
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:133
 msgid ""
 "Place someone on each of the six magic glyphs in order to close the dwarvish "
 "gates"
 msgstr "6つのルーンの刻印それぞれに誰かを置いて、ドワーフの門を塞ぐ"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:131
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:140
 msgid "Kill all elves in the caves after the gates are closed"
 msgstr "門が閉じられた後に洞窟内にいる全てのエルフを倒す"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:138
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:147
 msgid "Kill all elves in the caves"
 msgstr "洞窟内にいる全てのエルフを倒す"
 
 #. [objective]: condition=lose
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:149
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:96
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:158
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:98
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:144
 msgid "Death of Baglur"
 msgstr "Baglur の死"
 
 #. [note]
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:153
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:162
 msgid ""
 "Moving a dwarf to a rune chest north of the keep opens a dialog for "
 "obtaining temporary upgrades which last until the end of the scenario."
@@ -764,7 +762,7 @@ msgstr ""
 "く一時的な強化を取得するためのダイアログが開きます。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:288
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:297
 msgid ""
 "These elves are right behind me! We have to go warn the council of this "
 "attack...!"
@@ -773,17 +771,17 @@ msgstr ""
 "ば……！"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:292
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:301
 msgid "Here — I’ll go warn the council. You stay here and fight."
 msgstr "それでは私が評議会へ伝えましょう。あなたはここに残り、戦ってください。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:296
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:305
 msgid "Yes, that sounds good. I’ll stay here and try to defend the gates..."
 msgstr "おお、それは助かる。俺はここに残って門を守ろう……"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:309
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:318
 msgid ""
 "I see you have sent a messenger to the city. Good idea, but will it really "
 "help? We have more troops and more provisions, and we are going to enter "
@@ -793,32 +791,32 @@ msgstr ""
 "戦力と物資は貴様等を凌駕している！洞窟に入って貴様等を皆殺しにしてやろう！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:314
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:323
 msgid "(<i>Gulp</i>)"
 msgstr "（くっ…）"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:318
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:327
 msgid "Ha! I thought as much. Well then, surrender!"
 msgstr "ハハ！私の方が一枚上手だったな。さぁ、投降しろ！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:322
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:331
 msgid "Um... on what terms?"
 msgstr "むむ…… 降伏の条件は？"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:326
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:335
 msgid "Unconditional."
 msgstr "無条件降伏以外は認めない。"
 
 #. [unit]: type=Dwarvish Stalwart, id=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:342
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:351
 msgid "Baglur"
 msgstr "Baglur"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:358
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:367
 msgid ""
 "Wait! Rugnur, dinna’ they tell you <i>anything</i> when you took command "
 "here?!"
@@ -827,14 +825,14 @@ msgstr ""
 "せておいて良いとでも思っているのですか？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:362
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:371
 msgid "Not really. This was supposedly a time of peace. Who are you?"
 msgstr ""
 "思ってはいない。が、客観的には講和も考えざるを得ない状況だろう。ところで、あ"
 "んたは誰だ？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:366
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:375
 msgid ""
 "Argh! I’m a retired warrior... it looks like I’ll ha’ to come out and help "
 "you, else we’ll be overrun by the damn elves... argh, again. Well, listen "
@@ -849,7 +847,7 @@ msgstr ""
 "ん。さあエルフ共、この場より立ち去るが良い！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:370
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:379
 msgid ""
 "Cease your meddling, old dwarf! Rugnur is in charge here, and it is he who "
 "will bargain with us."
@@ -858,12 +856,12 @@ msgstr ""
 "いるのも彼なんだぞ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:374
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:383
 msgid "Baglur, how do you close the gates?"
 msgstr "Baglur、どうすれば門を閉じられる？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:378
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:387
 msgid ""
 "Och, well that’s the difficulty. It’s a magic gate. Indestructible. But that "
 "means it can only be closed by magic. Ye need to position a warrior on each "
@@ -877,14 +875,14 @@ msgstr ""
 "を通ることは出来ません。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:382
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:391
 msgid "Don’t we have troops positioned near these glyphs, to unlock them?"
 msgstr ""
 "それならそのルーンの近くに配置されている部隊があるんじゃないか？何が問題なん"
 "だ？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:386
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:395
 msgid ""
 "Och, well, no. Lately, trolls have been more in charge of those caves where "
 "the glyphs are than we dwarves have."
@@ -893,12 +891,12 @@ msgstr ""
 "りにもトロルが進出してしまっているのです。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:390
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:399
 msgid "Well, where are they located?"
 msgstr "で、ルーンはどこにあるんだ？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:394
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:403
 msgid ""
 "Two are down a side passage in the northwest, another two are in a similar "
 "location in the southeast, and two are right next to the front gate."
@@ -907,7 +905,7 @@ msgstr ""
 "は正面門のすぐ近くにあります。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:398
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:407
 msgid ""
 "Have you made up your mind yet about surrendering? If you will not give up, "
 "prepare for battle!"
@@ -915,7 +913,7 @@ msgstr ""
 "まだ降伏の決心がつかないか？まだ諦めないのならば、戦闘の準備をするんだな！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:403
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:411
 msgid ""
 "You may be more powerful than us, but I doubt even you can blast through "
 "dwarf-made stonecraft. We refuse — now let’s close these gates!"
@@ -924,7 +922,7 @@ msgstr ""
 "た石を砕くことはできない。 降伏はしない ── さぁ、門を閉じるぞ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:519
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:527
 msgid ""
 "But what about this entrance? The elves can come through it just as easily "
 "as the main gate, and it cannot be closed!"
@@ -934,7 +932,7 @@ msgstr ""
 
 #. [message]: speaker=Baglur
 #. "it" is a side entrance of a dwarven fortress
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:524
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:532
 msgid ""
 "I think it can be sealed up somehow... yes, look, activating that glyph "
 "seems to have closed up the gap."
@@ -943,12 +941,12 @@ msgstr ""
 "せれば隙間を塞いでくれるようですよ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:567
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:575
 msgid "We have everyone positioned on the glyphs! What do we do now?"
 msgstr "全てのルーンに兵を配置した！次はどうすればいい？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:579
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:587
 msgid ""
 "Just watch. The gates wi’ close very soon. Then the elves outside — and, "
 "unfortunately, our dwarves who are still out there — wi’ become irrelevant."
@@ -959,7 +957,7 @@ msgstr ""
 
 #. [message]: speaker=Baglur
 #. all the dwarves are inside, although there might still be some elves inside too
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:586
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:594
 msgid ""
 "Just watch. The gates wi’ close very soon. Then the elves outside wi’ become "
 "irrelevant."
@@ -968,7 +966,7 @@ msgstr ""
 "できます。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:621
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:629
 msgid ""
 "Agh! Well, you have defeated me for now, but eventually you will have to "
 "exit these caves to give Haldric back his jewel. And when you do, we will be "
@@ -978,7 +976,7 @@ msgstr ""
 "らもいつかはこの洞窟から出ざるを得ん。我々はその時を待つとしよう。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:625
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:633
 msgid ""
 "If that is what ye choose to do, fine, but be prepared to wait for many "
 "years."
@@ -987,29 +985,29 @@ msgstr ""
 "になるでしょうかね。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:660
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:668
 msgid ""
 "There are still some elves left in here. We have to eliminate them too, "
 "unless they surrender."
 msgstr "エルフがまだ中に残っている。投降しないのなら皆殺しにするしかないな。"
 
 #. [message]
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:664
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:672
 msgid "You would have us be cowards! We do not surrender."
 msgstr "我々を臆病者と蔑むつもりか！？降伏は有り得ない！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:673
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:681
 msgid "Well, now I should go down to the city and report. I’m late already..."
 msgstr "さて、俺は町へ行って報告しなくちゃな。だいぶ遅れてしまったが……"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:686
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:694
 msgid "My glyph is on."
 msgstr "刻印が作動したぞ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:770
+#: data/campaigns/Sceptre_of_Fire/scenarios/2_Closing_the_Gates.cfg:778
 msgid ""
 "That’s all of the elves. Now I should go down to the city and report. I’m "
 "late already..."
@@ -1060,7 +1058,7 @@ msgstr ""
 "的な振動が響いてきたのです。"
 
 #. [part]
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:70
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:71
 msgid ""
 "As the group got near the source of the glow, they heard metallic banging "
 "and guttural shouting, and their noses were assaulted by a fetid smell..."
@@ -1069,17 +1067,17 @@ msgstr ""
 "が聞こえて来ました。そして、強烈な悪臭が鼻に……"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:84
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:86
 msgid "Reach the top of the map with Rugnur, Baglur, and Alanin"
 msgstr "Rugnur, Baglur, Alanin をマップの上まで移動させる"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:145
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:153
 msgid "Those are orcs, aren’t they?"
 msgstr "あれがオークってやつなのか？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:149
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:157
 msgid ""
 "Aye, in all their destructive glory. Looks like they’re trying to strip the "
 "metal from the rails."
@@ -1088,12 +1086,12 @@ msgstr ""
 "ているようですね。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:153
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:161
 msgid "That’s terrible, someone should stop them!"
 msgstr "それはひどい！誰かが止めなくては！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:157
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:165
 msgid ""
 "Do orcs always stink so bad? I’ve heard that they are stupid and messy, but "
 "this is almost unbearable!"
@@ -1102,17 +1100,17 @@ msgstr ""
 "耐えられねぇぞ！"
 
 #. [message]: speaker=Bragdash
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:161
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:169
 msgid "We see you, we hear you, sneaky little moles! Pidmer, go skewer them!"
 msgstr "見えているし聞こえている、卑劣なチビモグラ共！Pidmar、やっちまえ！"
 
 #. [message]: speaker=Pidmer
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:165
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:173
 msgid "Um... aren’t we needed for the salvage?"
 msgstr "ええー……俺たちが金属を回収した方が良いんじゃ？"
 
 #. [message]: speaker=Bragdash
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:169
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:177
 msgid ""
 "No! You’ve been straining and struggling, but those metal tracks defeat you! "
 "It takes a strong orc to break that steel, you go deal with those little "
@@ -1123,18 +1121,18 @@ msgstr ""
 "ろ。そいつらのきれいな兜はお前たちのものにしていいぞ、きっと似合うぞ！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:173
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:181
 msgid "Uh, well, we’re not getting through without a fight..."
 msgstr "ああ、クソ、どうやら戦うしかないらしいな……"
 
 #. [message]: speaker=Rugnur
 #. second part of "Uh, well, we’re not getting through without a fight..."
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:179
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:187
 msgid "... let’s set up a base here."
 msgstr "……ここに拠点を作ろう。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:211
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:219
 msgid ""
 "This old cart still rolls smoothly on the track... it’s forged by us "
 "dwarves, I shouldn’t be surprised!"
@@ -1143,7 +1141,7 @@ msgstr ""
 "ものなら当然のことだな！"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:216
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:224
 msgid ""
 "A dwarf can ride the carts along the tracks. Use the context menu (usually "
 "right-click menu) to board or exit the cart. If a cart rider is involved in "
@@ -1155,7 +1153,7 @@ msgstr ""
 "ます。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:228
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:270
 msgid ""
 "(*gasp*) I think I’ve found the source of the terrible smell, it wasn’t the "
 "orcs..."
@@ -1163,12 +1161,12 @@ msgstr ""
 "ゴホッ、ゴホッ！この最低最悪な悪臭の原因はこれか。オークじゃなかったのか……"
 
 #. [message]: speaker=Bragdash
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:232
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:275
 msgid "Of course it wasn’t us, you worm!"
 msgstr "俺たちのわけがないだろう、この虫ケラ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:236
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:279
 msgid ""
 "This underground river is choked off with a rotting mess, it’s overgrown "
 "with fungus. I can try to see what’s underneath... whoops!"
@@ -1176,40 +1174,45 @@ msgstr ""
 "この地下水流は腐ったゴミで完全に詰まり、そこにキノコが繁茂している。この下に"
 "は一体何が…… って、うわっ！"
 
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:308
+msgid "Get back!"
+msgstr ""
+
 #. [message]: speaker=Pidmer
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:269
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:317
 msgid "Help! We can’t swim!"
 msgstr "助けてくれ、俺たちは泳げないんだ！"
 
 #. [message]: speaker=Bragdash
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:282
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:354
 msgid "You’ve flooded your own tunnel, you stupid little gophers!"
 msgstr "自分達のトンネルを水浸しにするとは、このロクデナシめ！"
 
 #. [message]: speaker=Baglur
 #. "Yes, we have flooded our own tunnel ..."
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:287
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:359
 msgid "Och, we ’ave... but our rails are as strong and stout as we are!"
 msgstr ""
 "おお、これは…… 私たちの作った線路は私たちと同じく、強く頑丈であるようですね！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:291
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:363
 msgid "We can continue along the rails!"
 msgstr "線路を通って先に進むぞ！"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:295
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:367
 msgid "That’s good, because that water looks so cold!"
 msgstr "それは良い、この水、冷たそうだからな！"
 
 #. [message]: speaker=Bragdash
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:326
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:400
 msgid "Argh, I never should’a come to this stinkin’ cathole!"
 msgstr "ガァッ！畜生！こんな臭い穴蔵に来るんじゃなかった！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:356
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:434
 msgid ""
 "The air smells much better up ahead, let’s leave this place behind us. Too "
 "bad the rails are damaged here, the carts could have been handy."
@@ -1218,7 +1221,7 @@ msgstr ""
 "線路がこんなにダメージを受けていなければトロッコが使えたんだがなあ。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:360
+#: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:438
 msgid ""
 "Aye, but the carts are common enough, the real beauty is the rail track! "
 "Let’s follow the straight steel path as far north as it will take us."
@@ -1236,7 +1239,7 @@ msgstr "ドワーフの町にて"
 #: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:31
 #: data/campaigns/Sceptre_of_Fire/scenarios/3t_The_Council_Regathers.cfg:31
 #: data/campaigns/Sceptre_of_Fire/scenarios/4t_The_Jeweler.cfg:31
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:229
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:228
 msgid "Durstorn"
 msgstr "Durstorn"
 
@@ -1276,7 +1279,7 @@ msgstr "Glinar"
 #: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:88
 #: data/campaigns/Sceptre_of_Fire/scenarios/3t_The_Council_Regathers.cfg:82
 #: data/campaigns/Sceptre_of_Fire/scenarios/4t_The_Jeweler.cfg:102
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:242
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:241
 msgid "Noiraran"
 msgstr "Noiraran"
 
@@ -1284,7 +1287,7 @@ msgstr "Noiraran"
 #: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:99
 #: data/campaigns/Sceptre_of_Fire/scenarios/3t_The_Council_Regathers.cfg:93
 #: data/campaigns/Sceptre_of_Fire/scenarios/4t_The_Jeweler.cfg:113
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:253
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:252
 msgid "Kuhnar"
 msgstr "Kuhnar"
 
@@ -1388,13 +1391,13 @@ msgstr ""
 "るのにかなりの時間がかかってしまったのです。"
 
 #. [message]: speaker=Glinar
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:194
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:193
 msgid "What’d he want? And why’d you have to close the gate?"
 msgstr ""
 "彼は何をしに来たのだ？そしてお前達はどうして門を閉めることになったのだ？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:198
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:197
 msgid ""
 "He wanted to make a deal with us. He gave us a magical stone, called the "
 "‘Ruby of Fire’, and told us to make a sceptre out of it, to keep in the bad "
@@ -1406,17 +1409,17 @@ msgstr ""
 "閉めたのは、エルフ達が攻撃してきたからだ。"
 
 #. [message]: speaker=Kuhnar
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:202
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:201
 msgid "Why were the elves attacking?"
 msgstr "なぜエルフが攻撃を？"
 
 #. [message]: speaker=Noiraran
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:206
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:205
 msgid "More important than that, what’d the king offer for this sceptre, eh?"
 msgstr "そんなことより、笏を作る見返りとして王は何を提示したんだ？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:210
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:209
 msgid ""
 "He paid us five thousand silver in advance, and he’ll give us five thousand "
 "more when we deliver the finished sceptre if we are done before he dies."
@@ -1425,7 +1428,7 @@ msgstr ""
 "ると約束した。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:214
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:213
 msgid ""
 "What?! You already accepted? Foolish boy, you should have come for one of "
 "the elders! We could have gotten much more than ten thousand silver out of "
@@ -1437,14 +1440,14 @@ msgstr ""
 "その間は他の仕事に手が回らん。つまりロクに儲けが出ないのだぞ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:218
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:217
 msgid "Sorry, lord, but he said he would move on to another clan if I left."
 msgstr ""
 "長よ、すまない。しかし、あいつはその場で答えねば別の氏族のところに行くと言っ"
 "ていたのだ。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:222
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:221
 msgid ""
 "Can’t you tell a bluff when you hear one?! He knows we’re the best "
 "craftsmen, and he wouldn’t have gone to another clan if we stalled for a "
@@ -1457,7 +1460,7 @@ msgstr ""
 "らんがな……"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:226
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:225
 msgid ""
 "Well, since this boy bargained so badly, why not make him fulfill the "
 "contract himself? If he fails, it’s on his head."
@@ -1467,7 +1470,7 @@ msgstr ""
 "ですから。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:230
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:229
 msgid ""
 "Good idea, Baglur! He’ll need some help, though, and it will take a master "
 "smith to make the sceptre. Why don’t we send him to find Thursagan?"
@@ -1476,12 +1479,12 @@ msgstr ""
 "人が必要であろう。そこでだ、Thursagan を探しに行かせてみてはどうだろう？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:234
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:233
 msgid "You mean the insane dwarf who lives in the far north?!"
 msgstr "北の果てに住む、あの狂ったドワーフにこの仕事を任せると？！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:238
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:237
 msgid ""
 "Yes. He is the only one I know of who could craft the sceptre the way "
 "Haldric wants it, bad magic and all. And he has nothing to do; he will be "
@@ -1492,7 +1495,7 @@ msgstr ""
 "い使っても何の問題ないだろう。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:242
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:241
 msgid ""
 "Very well, my lord. We will go into the north to find Thursagan. Do you have "
 "any idea where he is?"
@@ -1501,7 +1504,7 @@ msgstr ""
 "心当たりは？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:246
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:245
 msgid ""
 "Go to the furthest north entrance to the caves, and then go north. He’s "
 "somewhere in those hills."
@@ -1510,12 +1513,12 @@ msgstr ""
 "ににいる。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:250
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:249
 msgid "Thank you, Lord. I’ll find him and do us proud!"
 msgstr "長よ、ありがとうございます。彼を見付け、誇りを取り戻してみせましょう！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:254
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:253
 msgid ""
 "Too late for that, young fool. But go on, I can see there’s hope for you yet."
 msgstr ""
@@ -1523,17 +1526,17 @@ msgstr ""
 "たわけではないのだからな。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:267
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:266
 msgid "What did I miss, eh?"
 msgstr "一体どっちに行けば、おや？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:271
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:270
 msgid "Where have you been? Lord-"
 msgstr "今までどこにいたんだ？長よ──"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:275
+#: data/campaigns/Sceptre_of_Fire/scenarios/2t_In_the_Dwarven_City.cfg:274
 msgid ""
 "A friend of Rugnur, huh? ... Follow him north. He needs all the help he can "
 "get!"
@@ -1578,12 +1581,12 @@ msgstr ""
 "とにしました。「炎の賢者」、Thursagan を。"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:100
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:102
 msgid "Find Thursagan and convince him to come back to the dwarvish city"
 msgstr "Thursagan を見つけ出し、ドワーフの町へ戻るように説得する"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:112
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:113
 msgid ""
 "Find Thursagan and convince him to come back to the dwarvish city, then "
 "bring him back to the caves"
@@ -1598,7 +1601,7 @@ msgstr "Thursagan を道標の所へ移動させる"
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:148
 #: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:191
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:222
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:174
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:173
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:533
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:639
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1106
@@ -1607,10 +1610,10 @@ msgstr "Krawg の死"
 
 #. [objective]: condition=lose
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:157
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:656
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:649
 #: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:195
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:232
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:178
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:231
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:177
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:537
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:643
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1110
@@ -1618,7 +1621,7 @@ msgid "Death of Thursagan"
 msgstr "Thursagan の死"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:219
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:245
 msgid ""
 "Now where are we going, anyway? I’ve had to ride down cold, dark, unknown "
 "caves... it’s been quite harrowing, this trip had better be worth all that!"
@@ -1628,7 +1631,7 @@ msgstr ""
 "しいところですね！"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:223
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:249
 msgid ""
 "We need to find the sage Thursagan and convince him to return to the citadel "
 "with us. He’s somewhere up here."
@@ -1637,12 +1640,12 @@ msgstr ""
 "あたりに住んでいるという話なのですが。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:227
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:253
 msgid "Well, how are we supposed to find him?"
 msgstr "うーむ、どうすれば彼を見つけられるだろうかな？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:231
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:257
 msgid ""
 "His will probably be the only house up here. No one else is insane enough to "
 "live this far north! Even the elves won’t challenge us here."
@@ -1652,21 +1655,22 @@ msgstr ""
 "ることもないでしょう。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:235
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:261
 msgid ""
-"Except for trolls and ogres, right? I’ve heard they live in the far "
-"Northlands. They’re probably lurking around here somewhere."
+"Elves may not challenge us, but I’ve heard of many other dangers lurking in "
+"the far Northlands. Wolves and trolls, but even the snow and ice itself "
+"comes alive! We should be careful!"
 msgstr ""
-"とは言え、トロルやオーガは居るんでしょう？連中は極北の地に住んでいると聞いた"
-"ことがありますよ。その辺をうろうろしていたりするんですかね。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:239
-msgid "Right. We’ll probably have to fight our way through to his house."
-msgstr "そうですね。賢者の家にたどり着くまでに戦うことになるでしょうね。"
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:265
+msgid ""
+"Right, we’ll probably have to fight our way through to his house. But we "
+"need to find it first."
+msgstr ""
 
 #. [unit]: type=Gryphon, id=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:347
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:285
 msgid "Krawg"
 msgstr "Krawg"
 
@@ -1674,22 +1678,22 @@ msgstr "Krawg"
 #. Krawg's speech is purposely very distorted -- he has the
 #. vocal tract of a bird and is speaking through a beak.
 #. "Will you speak with us?"
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:361
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:299
 msgid "Kwill yooo spakkk wit uus?!"
 msgstr "ボクらとハナすの？"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:366
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:303
 msgid "Aah! What is that?!"
 msgstr "うわぁ！あれは何だ？！"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:370
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:307
 msgid "Is that... is that a gryphon?"
 msgstr "あれは…… あれはグリフォンでしょうか？"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:374
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:311
 msgid ""
 "Screech!\n"
 "<i>(Makes eye contact, bobs and cocks head.)</i>"
@@ -1698,12 +1702,12 @@ msgstr ""
 "<i>（目を合わせて、頭を上下に動かしている）</i>"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:379
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:316
 msgid "It’s talking to us! What do you want, gryphon?"
 msgstr "俺たちに話しかけている！何が望みなんだ、グリフォン？"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:383
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:320
 msgid ""
 "Krawg!\n"
 "<i>(Looks out over the icy taiga, turns gaze back toward the dwarves.)</i>"
@@ -1712,17 +1716,17 @@ msgstr ""
 "<i>（凍てついた森を見渡し、再びドワーフ達に向き直る）</i>"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:388
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:325
 msgid "Urrrsagan?"
 msgstr "Urrrsagan？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:392
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:329
 msgid "Well, um, yes, Thursagan. Why, can you help us find him?"
 msgstr "あー、うむ、そうだ、Thursagan だ。なぜ彼の捜索を手伝ってくれるんだ？"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:396
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:333
 msgid ""
 "Yes...\n"
 "<i>(Quickly shifts gaze to nearby woods, adopts a hostile stance, then "
@@ -1733,7 +1737,7 @@ msgstr ""
 "達の方に視線を戻した）</i>"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:401
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:338
 msgid ""
 "Aye, trolls and wolves are closing in... sure, Krawg, we’ll help you fight "
 "them."
@@ -1741,50 +1745,92 @@ msgstr ""
 "ああ、トロルや狼が迫って来ているのですね…… 良いでしょう、Krawg。私たちが手"
 "伝ってあげましょう。"
 
-#. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:442
-msgid ""
-"Screech!\n"
-"<i>(Nods at the middle distance.)</i>"
-msgstr ""
-"キーーーーーーッ！\n"
-"<i>（少し離れた場所の方を向いて頭を上下に振った）</i>"
-
-#. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:449
-msgid "I see a house in the distance!"
-msgstr "遠くに家が見えるぞ！"
-
 #. [message]: speaker=narrator
 #. [unit]: type=Dwarvish Runemaster, id=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:476
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:513
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:571
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:577
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:357
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:481
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:491
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:501
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:527
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:537
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:547
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:557
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:575
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:593
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:602
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:605
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:611
 msgid "Thursagan"
 msgstr "Thursagan"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:478
-msgid "Go away, you birds! Or I shall burn you out of the air!"
-msgstr "鳥に用は無い！さっさと消えろ！焼き鳥か消炭になりたいのか！"
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:359
+msgid "Ah! Go away!"
+msgstr ""
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:369
+msgid ""
+"Was that Thursagan? Finding him wasn’t as difficult as I thought it would be."
+msgstr ""
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:482
-msgid ""
-"He doesn’t want to talk to gryphons, apparently. I think we’ll have to get "
-"someone there he will talk to..."
+#. A bit of the accent, to make him more distinct from Rugnur
+#. "Aye, but it doesn't mean much unless he stops running away from us."
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:375
+msgid "Och, but it donna mean much unless he stops running away from us."
 msgstr ""
-"グリフォンと話をするつもりはないようですね。誰かを話に行かせる必要があるで"
-"しょう……"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:547
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:392
+msgid ""
+"This is just an empty shack, where could that old Runecrafter be hiding... "
+"Wait, this scrap of wood is actually a trap door!"
+msgstr ""
+
+#. [message]: speaker=Baglur
+#. "Come on out, Thursagan!  We need your help with some serious business!"
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:397
+msgid "C’mon out, Thursagan! We need’ya help with some serious business!"
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:401
+msgid ""
+"It’s no good, he’s not hiding under it, there’s just this collapsed tunnel."
+msgstr ""
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:405
+msgid "We have to find him! Fan out!"
+msgstr ""
+
+#. [message]: speaker=Alanin
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:409
+msgid "I don’t like this, we should stick together."
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:442
+msgid ""
+"An empty shack... I thought I’d found the Runecrafter, but there’s no sign "
+"of anyone having been here recently."
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:473
+msgid ""
+"Another empty shack... But there is this suspicious slab of wood. Let’s see "
+"what’s underneath, shall we?"
+msgstr ""
+
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:483
 msgid "What do you people want?! Leave me alone!"
 msgstr "一体何の用だ？！さっさと消えろ！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:551
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:487
 msgid ""
 "Old sage, we come with a message from Lord Durstorn. He asks you to come "
 "back to the city."
@@ -1792,8 +1838,8 @@ msgstr ""
 "古き賢者よ、長である Durstorn からの伝言を預かってきた。どうか町に戻ってくれ"
 "ないだろうか？"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:555
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:493
 msgid ""
 "Ha! That fool thinks he can order me around. Why does he want me to go back, "
 "anyway?"
@@ -1802,14 +1848,14 @@ msgstr ""
 "うとしているのだ？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:559
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:497
 msgid ""
 "We have entered into a bargain with the King of Wesnoth to craft a sceptre "
 "for him."
 msgstr "Wesnoth の王と取引をして、彼のために笏を作ることになったのですよ。"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:563
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:503
 msgid ""
 "Oh, and now I suppose Durstorn wants me to craft it, eh? Well I’m not going "
 "to."
@@ -1817,8 +1863,36 @@ msgstr ""
 "ハッ！それで Durstorn はワシにそれを作らせようってことか？ハハハ、やなこっ"
 "た。"
 
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:507
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:563
+msgid "He just ducked back down underground..."
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:512
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:568
+msgid "... and collapsed the tunnel. He got away!"
+msgstr ""
+
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:567
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:516
+msgid "He can’t get far, can he?"
+msgstr ""
+
+#. [message]: speaker=Baglur
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:520
+msgid "Aye, the search continues."
+msgstr ""
+
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:529
+msgid ""
+"You are playing a dangerous game! I gave you my answer, now leave me be!"
+msgstr ""
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:533
 msgid ""
 "You don’t want to make a sceptre to contain the power of the Ruby of Fire? "
 "It would be quite a challenge, I could see why you wouldn’t want to touch it!"
@@ -1826,14 +1900,14 @@ msgstr ""
 "かの「炎のルビー」の力を制御する笏を作りたくないと？ああ、そうか。あんたには"
 "荷が重いってことか。それならたしかにやりたくないだろうな。"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:571
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:539
 msgid ""
 "Whoa, now! The Ruby of Fire, what is that, some worthless Wesnothian gem?"
 msgstr "ほう！炎のルビーとは何だ？何の価値も無い Wesnoth の宝石か何かか？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:575
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:543
 msgid ""
 "It is a Wesnothian gem, but it is also supposedly the most powerful magical "
 "artifact ever seen. Even an untrained hand can use it to cast fiery bolts as "
@@ -1843,18 +1917,18 @@ msgstr ""
 "れる希代のアーティファクトです。その力を使えば、全く訓練を積んでいない素人で"
 "も熟練の魔術師のように強力な炎弾を放つことができるほどです。"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:579
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:549
 msgid "Oh, really? And what does the King of Wesnoth want us to do with it?"
 msgstr "何、本当か？！それならば Wesnoth の王はワシらに一体何をさせたいのだ？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:583
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:553
 msgid "Contain and intensify its power."
 msgstr "その力を包み、さらに強めて欲しいと。"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:587
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:559
 msgid ""
 "I see. The king would cast fire like a mage. Well, good for him. Send him my "
 "regards!"
@@ -1862,8 +1936,15 @@ msgstr ""
 "なるほど。王は魔術師のように炎を放ちたいと。いいだろう、やってやろうじゃない"
 "か！"
 
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:577
+msgid ""
+"You people just don’t seem to understand! I’m out here because I want no "
+"part of the nonsense of kings and those who crave power!"
+msgstr ""
+
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:591
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:581
 msgid ""
 "No wait, I wasn’t clear! We need to contain this power, build some sort of "
 "magical cage!"
@@ -1871,8 +1952,15 @@ msgstr ""
 "ちょっと待ってくれ！俺の表現は正確じゃなかった！加えて、魔法の檻を作り、その"
 "力を封じ込んでもらわなきゃならんのだ！"
 
+#. [message]: speaker=Alanin
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:585
+msgid ""
+"The Ruby causes madness, it is said. A magical cage that could protect the "
+"King would help us all."
+msgstr ""
+
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:595
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:589
 msgid ""
 "Aye, a cage, and we can’t do it on our own, Thursagan. We need your skill "
 "and expertise!"
@@ -1880,8 +1968,8 @@ msgstr ""
 "そう、檻。私たちだけではそれが作れないのです。Thursagan、今こそあなたの知識と"
 "技術が必要なのです！"
 
-#. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:599
+#. [message]: speaker=narrator
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:595
 msgid ""
 "Hrmph, so you need to deliver this power to the king, but also seek to "
 "contain that foolish man... I see your dilemma, and I do love a challenge, "
@@ -1892,7 +1980,7 @@ msgstr ""
 "やってやろうじゃないか！……まあ、何年かかるかは知らんがな。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:603
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:641
 msgid ""
 "Good. Now, there are still wild animals here... we have to get back into the "
 "caves."
@@ -1900,8 +1988,18 @@ msgstr ""
 "それは良かった。さて、このあたりには野獣がいます…… まずは洞窟まで戻りましょ"
 "う。"
 
+#. [message]: type=Snow Golem
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:679
+msgid "Ghaaah!"
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:683
+msgid "Yikes!"
+msgstr ""
+
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:642
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:716
 msgid ""
 "If we want to make this work, we will need every rune-blasted edge we can "
 "get. If I have some time to set up shop at a keep, I can prepare a little "
@@ -1913,7 +2011,7 @@ msgstr ""
 "技は安くはないぞ。陳腐な仕事をするつもりもないがな……"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:656
+#: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:730
 msgid ""
 "Well, we can finally get back in our caves — away from these trolls and "
 "ogres! Come on, let’s head back south, to the city."
@@ -2182,50 +2280,47 @@ msgstr "炎の笏の鉱山"
 msgid "Resident Trolls"
 msgstr "住み着いたトロル"
 
-#. [side]: type=Troll Warrior, type=Troll
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:264
-msgid "Intruding Trolls"
-msgstr "侵入したトロル"
+#. [side]: type=Gray Bogeyman
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:260
+msgid "Intruders"
+msgstr ""
 
 #. [side]: type=Direwolf Rider, type=Goblin Pillager
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:294
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:290
 msgid "Goblin Explorers"
 msgstr "ゴブリン探検団"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:648
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:641
 msgid "Bring 1 load of gold and 2 loads of coal to the starting castle"
 msgstr "開始地点の城に１荷の金と２荷の石炭を運ぶ"
 
 #. [note]
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:660
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:653
 msgid "Dwarvish Miners can pick up and carry gold and coal."
 msgstr "ドワーフの炭鉱夫は金や石炭を拾うことができます。"
 
 #. [label]
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:676
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:680
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:669
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:673
 msgid "Coal"
 msgstr "石炭"
 
 #. [label]
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:684
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:677
 msgid "Gold"
 msgstr "ゴールド"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:704
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:697
 msgid ""
-"Well, these are the eastern mines. Trolls and ogres live here, be prepared "
-"to fight them; also, be prepared to spend quite some time here — mining can "
-"take a while."
+"Well, these are the eastern mines, rich in quality minerals, but also home "
+"to trolls and other denizens of the darkness. Mining can take a while, this "
+"won’t be easy."
 msgstr ""
-"さぁ、ここいらが東の鉱山だ。トロルやオーガ達が住んでいる、戦闘準備を怠るな。"
-"それと、ある程度の期間ここで過ごすための準備も必要だろう ── 採掘は時間がかか"
-"るものだからな。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:708
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:701
 msgid ""
 "For me to make the artifact Haldric wants, I need a special type of gold. I "
 "know not exactly where it can be found, but Baglur said these mines were the "
@@ -2235,30 +2330,42 @@ msgstr ""
 "知らんのだが、Baglur よ、ここがその産出地で間違い無いのだな？"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:712
-msgid "Also, the only coal that wi’ melt this gold is here."
-msgstr "ええ、そしてその金を溶かせる特殊な石炭もここで掘れます。"
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:705
+msgid ""
+"Aye, these mines yield the needed gold, but also the only coal that wi’ melt "
+"that gold."
+msgstr ""
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:716
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:709
 msgid ""
-"So we’re down here to, what, mine this gold and coal? That should be easy "
-"enough."
+"So we’re down here to get both the gold and coal. Simple enough, even if we "
+"have to fight for it."
 msgstr ""
-"ということは、ええっと、ここでその金と石炭を掘るだけでいいのだな？それならば"
-"楽な仕事だな。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:720
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:713
 msgid ""
 "Yes, although we will have to hire the miners — they don’t work for free. "
-"But beware, there are trolls and such down here..."
+"And you need to protect them while they do their work."
 msgstr ""
-"ああ。しかし、鉱夫を雇うのを忘れるなよ ── 連中はタダでは働かんからな。そして"
-"気をつけろ、トロルや何かがいるようだぞ……"
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:717
+msgid ""
+"Hrmm, that’s a good point... Well, these are old mines, not frontier "
+"caverns, we should be able to use the rails and carts, if we’re smart about "
+"it."
+msgstr ""
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:741
+msgid ""
+"We’re not facing a united enemy, maybe we can use that to our advantage."
+msgstr ""
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:740
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:762
 msgid ""
 "Don’t forget to recruit the miners. Our warriors can clear the tunnels of "
 "trolls and worse, but once we find the gold and coal we need the miners to "
@@ -2268,41 +2375,41 @@ msgstr ""
 "炭を掘り出して運ぶことはできん。鉱夫にやらせなきゃならんぞ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:801
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:823
 msgid "Here is some of the coal that we need! Send a miner here to take it!"
 msgstr "ここに探している石炭があるぞ！鉱夫をこっちに寄越すんだ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:826
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:865
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:990
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:848
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:887
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1012
 msgid "I have all the coal I can carry..."
 msgstr "持てるだけ石炭を持ったぞ……"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:899
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:921
 msgid "Here is the mine of precious gold! Send a miner here to take it!"
 msgstr "ここに貴重な金の鉱脈があるぞ！鉱夫をここに呼んでくれ。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:924
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1065
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:946
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1087
 msgid "I have all the gold I can carry..."
 msgstr "持てるだけ金を持ったぞ……"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1107
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1129
 msgid "My load of coal is delivered!"
 msgstr "石炭を運び終えたぞ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1135
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1157
 msgid "That’s the last load of coal we need."
 msgstr "これだけあれば石炭は十分だろう。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1145
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1206
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1167
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1228
 msgid ""
 "This is all we need from these mines. Now we should go back further west, "
 "where there are no trolls and ogres, and mine there."
@@ -2311,7 +2418,7 @@ msgstr ""
 "で仕事の続きだ！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1172
+#: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:1194
 msgid "Here’s the gold."
 msgstr "金だぞ！"
 
@@ -2593,24 +2700,24 @@ msgid "Death of Durstorn"
 msgstr "Durstorn の死"
 
 #. [message]: speaker=Kuhnar
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:279
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:280
 msgid "Here we are! The hills of the Shorbear clan!"
 msgstr "着いたぞ！ここが Shorbear クランの丘陵だ！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:283
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:284
 msgid ""
 "We’re here to bargain with the Shorbears for their tools, who should take "
 "lead?"
 msgstr "ここには Shorbear との取引に来たわけだが、誰が交渉するんだ？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:287
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:288
 msgid "I could-"
 msgstr "ワシが──"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:291
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:292
 msgid ""
 "<i>I’ll</i> be doing the talking! I remember what happened last time you "
 "negotiated a deal, Rugnur! We lost five thousand pieces of silver!"
@@ -2619,12 +2726,12 @@ msgstr ""
 "ぞ！あの時、５千もの銀を損したのだ！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:295
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:296
 msgid "Och, it’s some o’ them cave-dwarves. What business do you have here?"
 msgstr "おお、洞窟のドワーフさんじゃないか。何かご用ですか？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:299
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:300
 msgid ""
 "I’m Lord Durstorn, ruler of the Chaincolt Range. I have been told you are "
 "great jewel-workers, and so we come to rent some of your tools for a short "
@@ -2635,7 +2742,7 @@ msgstr ""
 "すと約束する。"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:303
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:304
 msgid ""
 "You’re a <i>lord</i>?! Must be a pretty small clan for you to come yourself "
 "to bargain with us!"
@@ -2644,17 +2751,17 @@ msgstr ""
 "分で来るくらいなのですから！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:307
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:308
 msgid "You insult me! Do you want my business, or not?"
 msgstr "侮辱するか！それで取引をするつもりはあるのか？"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:311
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:312
 msgid "Well, fine, I’ll hear your offer."
 msgstr "ええ、申し出を聞きましょう。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:315
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:316
 msgid ""
 "We’d like to rent your best tools for a short period of time. We’ll only be "
 "cutting one jewel with it. My starting offer is two hundred silver."
@@ -2663,7 +2770,7 @@ msgstr ""
 "る。銀 200 片でどうだ？"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:319
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:320
 msgid ""
 "It must be worth a lot for you to come this way and offer that much! How "
 "much are you going to sell it for, eh?"
@@ -2672,27 +2779,27 @@ msgstr ""
 "らで売れるものなんでしょうねぇ？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:323
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:324
 msgid "That’s none of your concern!"
 msgstr "それは貴様には関係無い！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:327
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:328
 msgid "I’ll take twenty-five hundred, minimum."
 msgstr "最低でも 2500。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:331
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:332
 msgid "Durstorn, that would be a quarter of all our profits!"
 msgstr "長よ、それは俺達の収入全体の 1/4 ですぞ！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:335
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:336
 msgid "I know that. Uh, Glonoin, how about five hundred?"
 msgstr "分かっている。おい Glonoin、500でどうだ？"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:339
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:340
 msgid ""
 "Twenty-three hundred is my lowest offer. I can tell I don’t need the money "
 "as much as you need the jewel cut!"
@@ -2701,27 +2808,27 @@ msgstr ""
 "私たちは。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:343
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:344
 msgid "You must be mad! I’ll offer one thousand, but no higher!"
 msgstr "貴様は正気か！1000 まで出す、しかしこれ以上は出さん！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:347
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:348
 msgid "Two thousand, and I’ll go no lower!"
 msgstr "2000。これ以上は下げられんね！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:351
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:352
 msgid "What are we going to do? We can’t go much higher!"
 msgstr "どうするんです？そんなには出せませんよ！"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:355
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:356
 msgid "Offer him fifteen hundred, but don’t go up, even if he refuses."
 msgstr "1500 まで出しましょう。しかし、何と言われようとそれ以上はダメです。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:359
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:360
 msgid ""
 "Bah! Getting this cut isn’t worth that much — what with Rugnur’s mistake "
 "earlier, and all the other expenses. If we pay more than a thousand, we’ll "
@@ -2731,27 +2838,27 @@ msgstr ""
 "用まで考えると、1000 以上払ったらほとんど利益が無い！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:363
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:364
 msgid "So what are you going to do?"
 msgstr "で、どうするつもりだ？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:367
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:368
 msgid "Fight him, and take the tools by force."
 msgstr "戦う。そして道具を奪う。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:371
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:372
 msgid "Are you mad?!"
 msgstr "気は確かか？！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:382
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:383
 msgid "Of course not!"
 msgstr "確かなわけがない！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:386
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:387
 msgid ""
 "Glonoin, yah scoundrel! One thousand was my final offer, and if you won’t "
 "accept that, we will take the tools from you by force!"
@@ -2759,33 +2866,33 @@ msgstr ""
 "Glonoin、この悪党め！1000。これが最後の提案だ。断るのならば力で奪うまで！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:391
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:392
 msgid "Hah! I’d like to see you try!"
 msgstr "ハン！やれるものならやってみろ！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:395
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:396
 msgid "You’re making a mistake, Durstorn."
 msgstr "失敗したな、Durstorn。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:410
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:411
 msgid "Shut up, all of you! Attack them!"
 msgstr "黙れ！ 攻撃だ！"
 
 #. [message]: speaker=Rugnur
 #. he’s a gryphon, "flying" is used in the literal rather than figurative meaning
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:423
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:424
 msgid "Look at him fly... if only we could move that fast."
 msgstr "彼が空を飛んでいる… 俺たちもあんな風に素早く動ければな。"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:427
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:428
 msgid "Krah!"
 msgstr "クラー！"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:431
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:432
 msgid ""
 "Suddenly, the air was filled with the cries of another gryphon responding to "
 "Krawg’s call. The dwarves heard the flaps of wings and looked up to the sky "
@@ -2797,7 +2904,7 @@ msgstr ""
 
 #. [message]: speaker=narrator
 #. The mount is a gryphon.
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:452
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:453
 msgid ""
 "A brave dwarf ran out, grabbed it by the sturdy neck-feathers, and hauled "
 "himself up over its back. The big animal was friendly, took it all in "
@@ -2809,12 +2916,12 @@ msgstr ""
 "が手で打つ動作からその意図を理解しているようでした。"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:457
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:458
 msgid "You may now recruit Gryphon Riders."
 msgstr "グリフォンライダーを雇用できるようになりました。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:490
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:491
 msgid ""
 "Aha! I’ve been looking all over for you dwarves, but now I’ve found you! "
 "Prepare to die!"
@@ -2822,12 +2929,12 @@ msgstr ""
 "おお！今までずっと貴様等ドワーフを探していたが、ついに見つけたぞ！さあ死ね！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:494
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:495
 msgid "Who in the earth’s guts are you?"
 msgstr "あんたは一体誰だ？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:498
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:499
 msgid ""
 "I thought we left the elves behind at the gates way back when... it seems we "
 "have two enemies now!"
@@ -2836,7 +2943,7 @@ msgstr ""
 "手にしなきゃならんようだ！"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:502
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:503
 msgid ""
 "So, elves, are you against these dwarves too? They’re attacking my clan for "
 "absolutely no reason!"
@@ -2845,12 +2952,12 @@ msgstr ""
 "らは何の理由もなくウチのクランをを攻撃しているんだ！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:506
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:507
 msgid "No reason? So you don’t have the ruby?"
 msgstr "何の理由もなく？ということはお前たちはルビーを持っていないのか？"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:510
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:511
 msgid ""
 "What ruby? They wanted to rent my tools to cut something, probably your "
 "ruby, but they didn’t offer me nearly enough!"
@@ -2859,7 +2966,7 @@ msgstr ""
 "のルビーのためだったのか。それで、こいつらは十分な額を出すつもりがないんだ！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:514
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:515
 msgid ""
 "How about this — we defeat these crazed cave-dwellers, then you keep the "
 "spoils and their territory, and we keep the ruby?"
@@ -2868,7 +2975,7 @@ msgstr ""
 "らは残りの戦利品と領域をもらうというのはどうだ？"
 
 #. [message]: speaker=Glonoin
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:518
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:519
 msgid ""
 "Deal! Not like this is the first time we’ve faced this sort of insanity. We "
 "have no idea what this ruby is, and don’t care!"
@@ -2877,12 +2984,12 @@ msgstr ""
 "が、どうでも良い！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:522
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:523
 msgid "Ah, they don’t scare me! We can take both of them!"
 msgstr "恐れるに足りん！両方まとめて蹴散らせ！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:526
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:527
 msgid ""
 "Don’t be a fool! We can’t take the elves, and it was a mistake to attack "
 "these dwarves, but if we have to fight, we should retreat once we get what "
@@ -2893,19 +3000,19 @@ msgstr ""
 "れてから撤退すべきだ！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:555
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:556
 msgid "Ha! Now we can easily take their tools back to our own caves."
 msgstr "ハハ！これで、やつらの道具を我々の洞窟に簡単に持ち帰れるぞ。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:559
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:560
 msgid ""
 "And how do you plan on doing that? There are elves swarming these hills, "
 "trying to kill us."
 msgstr "で、どうやって戻るんだ？ワシらを殺そうとエルフ達が丘に群がっとるぞ。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:563
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:564
 msgid ""
 "I’m aware! Close the gates and keep them out! It should be easy to come up "
 "with a plan to outwit them later. Meanwhile, since the Shorbear’s rune "
@@ -2917,7 +3024,7 @@ msgstr ""
 "ルーン職人は今すぐ笏を作った方がいい。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:595
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:596
 msgid ""
 "Well, back to the battle — all of us are already inside, but there are still "
 "some enemy forces in here with us!"
@@ -2926,7 +3033,7 @@ msgstr ""
 "ている！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:599
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:600
 msgid ""
 "Indeed. Kill them! And make sure no more enter. Then we can close the gates."
 msgstr ""
@@ -2934,7 +3041,7 @@ msgstr ""
 "きる。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:610
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:611
 msgid ""
 "We have driven all of the elves and Shorbear dwarves out of these caves. "
 "They are not ours, though, and we can’t stay here forever."
@@ -2943,12 +3050,12 @@ msgstr ""
 "ないし、ずっとここに留まれるわけでもないが、な。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:614
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:615
 msgid "True. I suspect these elves will try to besiege us."
 msgstr "そうだな。エルフは我々を包囲するであろうな。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:627
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:628
 msgid ""
 "Well, back to the battle — we need to get everyone into the Shorbear caves "
 "before we can close the gates."
@@ -2957,27 +3064,27 @@ msgstr ""
 "門を閉じる前にな！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:631
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:632
 msgid "Indeed. Everyone to the caves, and kill those still inside!"
 msgstr "そうだな。全員洞窟へ急げ！そして中にいる敵をすべて殺せ！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:709
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:786
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:841
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:710
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:787
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:842
 msgid ""
 "We have driven all of the elves and Shorbear dwarves out of these caves! "
 "Now, seal the gates!"
 msgstr "全てのエルフと Shorbear のドワーフどもを追い出したか！さぁ、門を塞げ！"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:872
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:873
 msgid "Well played, little dwarves, but this isn’t over..."
 msgstr "なかなかやるな、チビドワーフ共。だが、これで終わりではないぞ…"
 
 #. [message]: speaker=Durstorn
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:899
+#: data/campaigns/Sceptre_of_Fire/scenarios/5_Hills_of_the_Shorbear_Clan.cfg:900
 #: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:61
 msgid "Gaanngh..."
 msgstr "ガハッ……"
@@ -3042,7 +3149,7 @@ msgid "Move Alanin to the southern border east of the river"
 msgstr "Alanin を川の東岸の最南端まで移動させる"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:287
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:285
 msgid ""
 "Well, Thursagan has reached a conclusion. He can’t finish the sceptre with "
 "the materials he has here, but he has the final plans for it, and all the "
@@ -3053,7 +3160,7 @@ msgstr ""
 "はすべて手元にある。そろそろここを出るべきではないか？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:291
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:289
 msgid ""
 "All this time and he couldn’t make it? Fine, we should try to leave... but "
 "it’s not like we could leave if we wanted to. We’re surrounded!"
@@ -3062,12 +3169,12 @@ msgstr ""
 "ことは無理だろう。我々は包囲されているのだぞ！"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:300
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:298
 msgid "If ye’ll permit me to say so, sir, ye’re wrong. We could—"
 msgstr "失礼ながら長よ、あなたは間違ってますよ。私達は──"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:304
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:302
 msgid ""
 "Shut up, Baglur! You don’t know what you’re talking about. I’ve analyzed the "
 "situation, and we’re doomed. Our best hope is to surrender. Perhaps if we "
@@ -3078,12 +3185,12 @@ msgstr ""
 "る。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:310
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:308
 msgid "If you’ll permit me to say so, sir, you’re wrong. We could —"
 msgstr "長よ、申し訳ないがあなたは間違っている。俺達は──"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:314
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:312
 msgid ""
 "Shut up, Rugnur! You don’t know what you’re talking about. I’ve analyzed the "
 "situation, and we’re doomed. Our best hope is to surrender. Perhaps if we "
@@ -3094,12 +3201,12 @@ msgstr ""
 "る。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:320
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:318
 msgid "What happened to your honor, Durstorn?!"
 msgstr "Durstorn、あなたは誇りを失ってしまったと言うのか？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:324
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:322
 msgid ""
 "You little fool, honor is less important than life! Open the gates, I’m "
 "going out to negotiate our safe passage out of here!"
@@ -3108,7 +3215,7 @@ msgstr ""
 "う、エルフと交渉する！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:344
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:342
 msgid ""
 "You have no right to offer the Sceptre to the elves, Durstorn, it’s not "
 "yours to give!"
@@ -3116,14 +3223,14 @@ msgstr ""
 "おい Durstorn、貴様に笏をどうこうする権利は無い！これは貴様の物では無いのだ！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:348
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:346
 msgid ""
 "I can’t believe what I’m hearing, do all of you want to die? Enough talk!"
 msgstr ""
 "お前たちは一体何を言っている？そんなに死にたいのか？話はもうここまでだ！"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:353
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:351
 msgid ""
 "You insolent fools can thank me later, I might not banish you once we are "
 "back home."
@@ -3132,17 +3239,17 @@ msgstr ""
 "すると良いぞ。そうすれば町へ戻った後に追放するのを止めてやってもいいぞ。"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:358
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:356
 msgid "Elf leader, I have an offer for you. You want the Ruby, yes?"
 msgstr "エルフのリーダーよ、提案がある。そちらはルビーが欲しいのだろう？"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:362
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:361
 msgid "My, you’re a bold little dwarf! You’ve brought me the Ruby?"
 msgstr "なんと、お前は勇敢なドワーフなのだな！ルビーを私の元へ持ってきたのか？"
 
 #. [message]: speaker=Durstorn
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:366
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:365
 msgid ""
 "I can get you the ruby, and much more treasure, if you allow my group safe "
 "passage."
@@ -3151,7 +3258,7 @@ msgstr ""
 "ば。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:370
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:369
 msgid ""
 "I see... well, we will not be fooled by your haggling and false promises. "
 "You were very foolish to come out here alone."
@@ -3160,12 +3267,12 @@ msgstr ""
 "もりもない。一人でのこのこ出てくるとは軽率だったな。"
 
 #. [animate]
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:401
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:400
 msgid "<i>Thud!</i>"
 msgstr "<i>ドスッ！</i>"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:424
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:423
 msgid ""
 "Well, I suppose he should have expected that, but I don’t like this. In any "
 "case, now we should try to get out of here."
@@ -3174,12 +3281,12 @@ msgstr ""
 "かった。いずれにせよ、俺たちはここから脱出するしかなさそうだ。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:428
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:427
 msgid "Yes. See the area to the northeast of us?"
 msgstr "そうだな。ワシらの北東の方向はどう見える？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:445
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:444
 msgid ""
 "That’s where the fewest elvish guards are, we just might make it back "
 "underground before they block us completely."
@@ -3187,7 +3294,7 @@ msgstr ""
 "こちらが一番守りが薄い。連中が完全に道を塞ぐ前に地下へと行けるかもしれん。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:449
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:448
 msgid ""
 "This plan, it isn’t worse than staying here to be killed, but it isn’t "
 "likely to succeed either. Even if it does, what will it accomplish? We will "
@@ -3197,7 +3304,7 @@ msgstr ""
 "功したとしても、そこで追い詰められるだけなのでは？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:453
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:452
 msgid ""
 "I don’t know if we will be cornered. That cave looks like it goes deep, and "
 "we can lose the elves in the caves, they move so slow there. Once we get "
@@ -3209,24 +3316,15 @@ msgstr ""
 "Knalga へと戻れる。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:457
-#, fuzzy
-#| msgid ""
-#| "The country between here and Knalga will be swarming with elves. We had "
-#| "better head back to the abandoned mines north of the Arkan-thoria, where "
-#| "we gathered our gold and coal. At least there Alanin will have some hope "
-#| "of finding us."
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:456
 msgid ""
 "The country between here and Knalga will be swarming with elves. We had "
 "better head back to the abandoned mines north of the Arkan-thoria, where we "
 "gathered our gold and coal."
 msgstr ""
-"そうなると、ここと Knalga の間の土地はエルフどもでいっぱいになるだろう。俺達"
-"は金と石炭を集めた Arkan-thoria の北の廃坑へ向かうべきだ。そうすれば、Alanin "
-"に俺達を見つけてもらうことができるかもしれない。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:461
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:460
 msgid ""
 "That’s fine for you, you can run fast in caves, but I can’t! What am I "
 "supposed to do?"
@@ -3235,7 +3333,7 @@ msgstr ""
 "れば良いのです？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:465
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:464
 msgid ""
 "Well, you are a member of the Wesnothian army. Why don’t you rejoin it? See "
 "if you can run past those elves to our southeast..."
@@ -3244,12 +3342,12 @@ msgstr ""
 "を突破できれば逃げきれるかもしれない……"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:482
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:481
 msgid "... and then ride south until you reach one of your outposts."
 msgstr "……そして、どっかの前線基地へたどり着くまで走るんだ。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:486
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:485
 msgid ""
 "I’m not going to do that, it’s suicide! And in any case, I’ve been with you "
 "for ten years, almost as long as I was in the Wesnothian army; I’d prefer to "
@@ -3260,7 +3358,7 @@ msgstr ""
 "ら私もあなた達と共に戦いたいのです。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:490
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:489
 msgid ""
 "You going south has more of a chance of success for you than staying here or "
 "going back to the mines! And getting news to Haldric of what has happened is "
@@ -3271,7 +3369,7 @@ msgstr ""
 "ることは無いだろう。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:495
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:494
 msgid ""
 "Here, if you are still having doubts, let me inscribe this rune for you to "
 "help you slip past their defenses."
@@ -3279,27 +3377,27 @@ msgstr ""
 "まだ納得できないのなら、防衛線をすり抜けるのに役に立つルーンを刻んでやろう。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:528
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:527
 msgid "Thanks!"
 msgstr "感謝する！"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:532
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:531
 msgid "Alanin has gained new abilities!"
 msgstr "Alanin は新たな能力を獲得しました！"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:537
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:536
 msgid "I suppose..."
 msgstr "私は──"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:542
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:541
 msgid "Come out, dwarves, let’s get this over with!"
 msgstr "出てこい、ドワーフ。そろそろ終わりにしよう！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:576
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:575
 msgid ""
 "Alanin, ride south as fast as you can. Tell Haldric we are heading "
 "northeast, towards the old eastern mines. And if he wants his precious "
@@ -3310,7 +3408,7 @@ msgstr ""
 "な！"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:591
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:590
 msgid ""
 "I have made it past these elves, but they will chase me, and elvish horses "
 "are faster than mine."
@@ -3319,12 +3417,12 @@ msgstr ""
 "る。そしてエルフの騎兵の機動力は私よりも上だ。"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:626
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:625
 msgid "Rugnur, I am going south. What should I tell Haldric?"
 msgstr "Rugnur、私は南へ向かいます。Haldric 陛下には何と伝えましょう？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:630
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:629
 msgid ""
 "Tell him to send forces north to aid us and fight the elves, but that we are "
 "probably going to die. We will run northeast towards the old eastern mines. "
@@ -3335,7 +3433,7 @@ msgstr ""
 "い、と伝えてくれ！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:653
+#: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:652
 msgid ""
 "I don’t know what is in these caves, but whatever it is can’t be worse than "
 "staying here to die."
@@ -3413,8 +3511,13 @@ msgstr "Salira"
 msgid "Losnin"
 msgstr "Losnin"
 
+#. [unit]: type=Elvish Outrider, id=Ealin
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:178
+msgid "Ealin"
+msgstr ""
+
 #. [message]: speaker=Asaeri
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:181
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:192
 msgid ""
 "You cannot outride us, horseman of Wesnoth! Whatever message you are "
 "carrying, it will not be delivered!"
@@ -3423,29 +3526,29 @@ msgstr ""
 "ようと、それは決して届かないのだ！"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:185
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:196
 msgid "We shall see about that!"
 msgstr "そうとは限らないな！"
 
 #. [unit]: type=Elvish Outrider, id=Raesil
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:194
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:205
 msgid "Raesil"
 msgstr "Raesil"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:220
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:231
 msgid "Great, now there is no need to worry about those elves anymore!"
 msgstr "良し、これでもうあのエルフ共のことを気にかける必要は無いな！"
 
 #. [message]: role=newcomer
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:229
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:240
 msgid ""
 "Did you really think that you could escape us? Don’t underestimate us, "
 "inferior humans!"
 msgstr "逃げられると思っているのか？見くびるな、下等な人間風情が！"
 
 #. [message]: id=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:241
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:252
 msgid ""
 "Even though my chances have grown worse, I have to fulfill my duty. I do not "
 "owe them any less!"
@@ -3454,22 +3557,22 @@ msgstr ""
 "るわけには！"
 
 #. [message]: id=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:266
-msgid "Oh no, more of them? And there I thought I could catch my breath…"
-msgstr "くっ、まだ来るのか？やっと一息つけると思ったのだが……"
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:277
+msgid "Oh no, more of them? And there I thought I could catch my breath..."
+msgstr ""
 
 #. [message]: role=fighter
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:271
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:282
 msgid "Don’t worry sir, we’ll make it through this!"
 msgstr "ご心配無く。我々にお任せを！"
 
 #. [message]: id=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:296
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:307
 msgid "Is there no end to their numbers?"
 msgstr "連中、どれだけ数を揃えてるのだ？"
 
 #. [message]: speaker=Alanin
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:361
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:375
 msgid ""
 "The villagers here are loyal to Wesnoth. They should be willing to help me "
 "escape these elves!"
@@ -3477,34 +3580,34 @@ msgstr ""
 "村人達は Wesnoth への忠義に篤い。エルフ達から逃げるのを手伝ってくれるはず！"
 
 #. [unit]: type=Spearman, id=Rolin    # wmllint: ignore
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:366
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:380
 msgid "Rolin"
 msgstr "Rolin"
 
 #. [message]: speaker=Rolin   # wmllint: ignore
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:376
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:390
 msgid "We will certainly help any warrior of Wesnoth in need!"
 msgstr "Wesnoth の兵士が助けを求めているのなら、喜んでお助けしましょう！"
 
 #. [message]: race=elf
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:432
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:446
 msgid ""
 "You slow humans took too long, our detachment has already caught up with you!"
 msgstr "やはり人間はウスノロだ。別働隊が既にお前を捕捉している！"
 
 #. [unit]: type=Lieutenant, id=Hadlin   # wmllint: ignore
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:554
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:568
 msgid "Hadlin"
 msgstr "Hadlin"
 
 #. [message]: speaker=Hadlin  # wmllint: ignore
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:564
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:578
 msgid "Who goes there?"
 msgstr "そこを行くのは誰です？"
 
 #. [message]: speaker=Alanin
 #. dragoon = his unit type
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:575
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:589
 msgid ""
 "I’m a dragoon with Haldric II’s personal bodyguard. I was sent on a mission "
 "in the Northlands, and now elvish horsemen are chasing me. I barely evaded "
@@ -3516,7 +3619,7 @@ msgstr ""
 
 #. [message]: speaker=Alanin
 #. cavalier = his unit type
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:582
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:596
 msgid ""
 "I’m a cavalier with Haldric II’s personal bodyguard. I was sent on a mission "
 "in the Northlands, and now elvish horsemen are chasing me. I barely evaded "
@@ -3527,7 +3630,7 @@ msgstr ""
 "た。"
 
 #. [message]: speaker=Hadlin  # wmllint: ignore
-#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:588
+#: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:602
 msgid ""
 "I see. Well, come on in. They could never capture this fort, even if they "
 "did want to start a war, which I doubt."
@@ -3545,7 +3648,7 @@ msgstr "ドラゴン"
 msgid "Crintil"
 msgstr "Crintil"
 
-#. [side]: type=Fire Dragon, id=Khrakrahs
+#. [side]: type=SOF Fire Dragon, id=Khrakrahs
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:72
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:94
 msgid "Khrakrahs"
@@ -3568,27 +3671,27 @@ msgid "Get all heroes to the end of the tunnel"
 msgstr "トンネルの終わりまで全てのヒーロー達を移動させる"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:144
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:143
 msgid "Move Thursagan to the forge"
 msgstr "Thursagan を鍛冶場に移動させる"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:151
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:150
 msgid "Defend Thursagan until the Sceptre of Fire is complete"
 msgstr "炎の笏が完成するまで Thursagan を守る"
 
 #. [objective]: condition=win
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:158
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:157
 msgid "Survive until turns run out"
 msgstr "ターンが尽きるまで生き延びる"
 
 #. [objective]: condition=lose
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:187
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:186
 msgid "An enemy moves onto the forge"
 msgstr "敵が鍛冶場に移動する"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:319
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:318
 msgid ""
 "Well, Thursagan, we’ve reached the eastern mine, but the elves are hot on "
 "our trail. What do we do now?"
@@ -3597,7 +3700,7 @@ msgstr ""
 "る。どうしたら良い？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:323
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:322
 msgid ""
 "Well, we have two choices. We may either stand and fight, and assuredly die, "
 "or run as quickly as possible down this path into the depths of the cave, "
@@ -3611,12 +3714,12 @@ msgstr ""
 "かもしれん。"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:327
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:326
 msgid "Krah! Surrender ruby?"
 msgstr "クアーー！ルビー、降伏？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:331
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:330
 msgid ""
 "If we give them the ruby, then what? They’ll probably kill us anyway. And, "
 "that ruby has the power to do great things, evil things. We can’t let it "
@@ -3627,7 +3730,7 @@ msgstr ""
 "な者の手に渡すわけにはいかん。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:335
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:334
 msgid ""
 "Then we shall run. I suggest calling to arms every last dwarf we possibly "
 "can here. This might be the last chance we’ll get to do so."
@@ -3636,7 +3739,7 @@ msgstr ""
 "の先そんな悠長なことをやってる暇があるかどうかもわからんからな。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:344
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:343
 msgid ""
 "So we’re running away, eh? I dinna’ like that, but it seems it’s our only "
 "option."
@@ -3645,40 +3748,37 @@ msgstr ""
 "そうです。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:348
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:347
 msgid "If it makes you feel any better, we’ll probably die this way, too."
 msgstr ""
 "俺達の中に走るのが好きなやつはほとんどいないさ。これが気休めになるかどうかは"
 "わからんが。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:386
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:385
 msgid "Look, there’s a dragon in these caves!"
 msgstr "見ろ、この洞窟にはドラゴンが居る！"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:391
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:390
 msgid "You dare trespass into <i>my</i> lair?"
 msgstr "我がねぐらを荒そうと言うのか？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:395
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:394
 msgid "And which of the great dragons are you?"
 msgstr "で、お前は強大なドラゴンの中のどいつだ？"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:400
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:398
 msgid ""
 "I am Khrakrahs, greatest dragon of all time! Haldric killed Shek’kahan my "
-"rival, but he was weaker than me, and you will not find me so easy to "
+"brother, but he was weaker than me, and you will not find me so easy to "
 "defeat. Now get out of my volcano!"
 msgstr ""
-"我は Khrakrahs、史上最高のドラゴンだ！Haldric は我が好敵手、Shek'kahan を殺し"
-"たが、あいつには我ほどの力は無い。つまり我がお前たちに簡単に倒されるようなこ"
-"とはない。さぁ、我が火山から出て行け！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:404
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:402
 msgid ""
 "I’d rather face one powerful dragon than hundreds of mighty elves. Continue!"
 msgstr ""
@@ -3686,45 +3786,62 @@ msgstr ""
 "ぞ！"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:422
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:420
 msgid "Stop that! Leave my pets alone!"
 msgstr "やめろ！我がペットに手を出すな！"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:444
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:442
 msgid "Kraw!"
 msgstr "クアーー！"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:448
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:446
 msgid "That’s great, we could really use some resources about now."
 msgstr "これは良い。これが今すぐ使えればなお良かったんだが。"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:452
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:450
 msgid "Thieves! I won’t forget this..."
 msgstr "盗賊め！絶対に許さんぞ……"
 
 #. [message]
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:456
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:454
 msgid "Haha, you’re making friends all over, you cowards!"
 msgstr "ハハハ、お前たちには色んなトモダチがいるのだな、この卑怯者め！"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:460
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:458
 msgid ""
 "I don’t care about your petty squabbles, I curse all of you! I curse all who "
 "invade my lair!"
 msgstr ""
 "貴様等矮小の口論なぞどうでも良い、貴様等全員に呪いを！全ての侵入者に呪いを！"
 
+#. [message]: speaker=Krawg
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:478
+msgid "Aww... Melted, stuck!"
+msgstr ""
+
+#. [message]: speaker=$unit.id
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:484
+msgid "I can’t pick this up, the gold is stuck!"
+msgstr ""
+
+#. [message]: speaker=Rugnur
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:490
+msgid ""
+"Hrm, I see what you mean. The dragon’s hoard melted into the rock, we can’t "
+"just grab those gold coins. Too bad."
+msgstr ""
+
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:482
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:511
 msgid "What’s this? A dwarf fighting against us with the elves?!"
 msgstr "どういうことだ？ドワーフがエルフと組んでワシらと戦うのか？！"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:487
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:515
 msgid ""
 "It must be one of those Surghan mercenaries. I’ll bet those elves have hired "
 "more of them. That’s bad news for us, for they’ll go as fast in caves as we "
@@ -3735,12 +3852,12 @@ msgstr ""
 
 #. [message]: speaker=Krawg
 #. "(excited bird cry) Look! Forge here!"
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:511
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:545
 msgid "Raaaawww! Loook! Forge heeeere!"
 msgstr "クワーー！！！見てーー！鍛冶場ーー ココーーー！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:516
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:550
 msgid ""
 "It looks like a forge, heated by the lava. It also looks enchanted... and "
 "hot enough to make the Sceptre."
@@ -3749,7 +3866,7 @@ msgstr ""
 "を打つのに十分なくらいにたまっている。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:522
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:556
 msgid ""
 "Look, I’ve found something here. It looks like a forge, heated by the lava. "
 "It also looks enchanted... and hot enough to make the sceptre."
@@ -3758,12 +3875,12 @@ msgstr ""
 "力も感じる。さらに、笏を作れそうなくらいに熱くなっている。"
 
 #. [message]: speaker=Khrakrahs
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:528
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:562
 msgid "That’s my rock slab, leave it be!"
 msgstr "それは我が岩板、触れるな！"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:545
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:579
 msgid ""
 "This forge will work perfectly. Give me a day or two here, and I can reforge "
 "the Sceptre of Fire to fulfill its purpose."
@@ -3772,19 +3889,19 @@ msgstr ""
 "ぞ。"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:573
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:607
 msgid "You fool, you let the enemy get at me when I was unarmed!"
 msgstr "馬鹿者、武装してないワシのところに敵を通すな！"
 
 #. [message]: speaker=narrator
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:579
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:613
 #: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:84
 msgid "Ayahahh..."
 msgstr "グガァァ……"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:611
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:645
 msgid ""
 "I have completed my work. Now it is truly the Sceptre of Fire, a powerful "
 "magical artifact."
@@ -3793,7 +3910,7 @@ msgstr ""
 "だ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:615
+#: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:649
 msgid ""
 "Good! Now, let’s get out of this cave, before the elves, dwarves or wyrms "
 "kill us all!"
@@ -3812,8 +3929,8 @@ msgstr "地下"
 
 #. [unit]: id=Gathor, type=Orcish Warrior
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:116
-msgid "Bar'Gathor"
-msgstr "Bar'Gathor"
+msgid "Bar’Gathor"
+msgstr ""
 
 #. [side]: type=Troll Warrior, id=Harohk
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:201
@@ -4150,7 +4267,7 @@ msgstr ""
 "とれそうだ。それで、ここは何だろうか？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1163
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1162
 msgid ""
 "Remember what Khrakrahs said, about this being a volcano? Well, it seems "
 "we’re under the crater, sitting on the magma chamber... I think we should "
@@ -4161,7 +4278,7 @@ msgstr ""
 "てはどうだろうか？"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1167
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1166
 msgid ""
 "Huh, makes sense. It will kill all the elves, and we might be able to find a "
 "safe place so the lava doesn’t kill us."
@@ -4170,12 +4287,12 @@ msgstr ""
 "ろをうまく見つけられれば俺達も助かるかもしれない。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1171
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1170
 msgid "Yes, an interesting plan. How do you propose we do this?"
 msgstr "確かに、面白い計画です。それで、どのようにやるのです？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1175
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1174
 msgid ""
 "Look up! If this were a normal volcano, you’d see stars and sky. Instead, "
 "there’s a high ceiling, shaped like a cone. This means that something must "
@@ -4189,7 +4306,7 @@ msgstr ""
 "しれん。調べてみたいが、先ずはこの空間の中心部から始めるか。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1179
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1178
 msgid ""
 "I see, yes. Quite a gamble, yet what choice do we have? Let’s explore and "
 "hope we find something like what you describe."
@@ -4198,7 +4315,7 @@ msgstr ""
 "てるものが見つかることを祈って探検といこうぜ。"
 
 #. [message]: speaker=Krawg
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1183
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1182
 msgid ""
 "Krah!\n"
 "<i>(Looks about the cave, adopts a hostile stance, then glances back at the "
@@ -4208,7 +4325,7 @@ msgstr ""
 "<i>(洞窟を見渡し、睨むような姿勢をとって、ドワーフをちらりと見返す)</i>"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1188
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1187
 msgid ""
 "Indeed, Krawg, we are not alone down here. Orcs and trolls are prowling "
 "around."
@@ -4217,7 +4334,7 @@ msgstr ""
 "るようだ。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1206
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1205
 msgid ""
 "Friends, brothers, this is a desperate situation, I need your help. Can we "
 "negotiate pay after we’re back to safety?"
@@ -4226,22 +4343,22 @@ msgstr ""
 "で支払いを待ってもらえないか？"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1211
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1210
 msgid "Recall costs are reduced for the duration of the scenario."
 msgstr "このシナリオの間は召還コストが減額されます。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1248
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1247
 msgid "End of the road, little dwarves! That ruby is as good as ours..."
 msgstr "行き止まりだ、チビドワーフ！そのルビーは我々にこそ相応しい……"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1287
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1286
 msgid "Thursagan! The elves are right on our tail! What should we do?"
 msgstr "Thursagan！エルフがすぐそこまで来てしまった！どうすれば良い？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1291
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1290
 msgid ""
 "We should try to set off the volcano as soon as possible. Draw the elves "
 "further into the caves, so they can’t escape when it does erupt."
@@ -4250,13 +4367,13 @@ msgstr ""
 "め。絶対に噴火に巻き込まれてもらわにゃならん。"
 
 #. [message]: speaker=Glildur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1312
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1311
 msgid "Damnation! I almost had it... but now I join Landar..."
 msgstr ""
 "地獄に落ちろ！もう少し、もう少しだったのに…… しかしこれで私も Landar の元に…"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1326
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1325
 msgid ""
 "This must be the center of the volcano! The lava is blocked just as you "
 "surmised, Thursagan! It’s plugged up with this... enchanted courtyard?"
@@ -4265,7 +4382,7 @@ msgstr ""
 "中庭みたいなもので塞がれているのか？"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1330
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1329
 msgid ""
 "Aye, it is enchanted; I can tell by those runes. We need to break the "
 "enchantment somehow."
@@ -4274,7 +4391,7 @@ msgstr ""
 "ば。"
 
 #. [message]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1344
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1343
 msgid ""
 "It’s very hot here, above the lava. This bridge also seems rather delicate — "
 "I’d better not loiter here."
@@ -4283,7 +4400,7 @@ msgstr ""
 "まるべきではないな。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1364
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1363
 msgid ""
 "These trolls are not like others I’ve seen, and they seem to be guarding "
 "this chamber."
@@ -4292,7 +4409,7 @@ msgstr ""
 "見える。"
 
 #. [message]
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1376
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1375
 msgid ""
 "Yes, we tend and preserve this volcano, protecting it from those like you."
 msgstr ""
@@ -4300,13 +4417,13 @@ msgstr ""
 "ている。"
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1380
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1379
 msgid "Us? We’re nice, not like the elves chasing us."
 msgstr ""
 "俺達から？後ろから追ってきているエルフとは違って、俺達は良いやつらだぞ。"
 
 #. [message]: speaker=Baglur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1384
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1383
 msgid ""
 "Aye, but it’s no use, Rugnur. There’s no peace between dwarves and trolls, "
 "never has been."
@@ -4315,21 +4432,24 @@ msgstr ""
 "えないのです、これまでも、そしてこれからも。"
 
 #. [message]: speaker=Gathor
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1428
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1427
 msgid ""
 "Ah ha! I knew it, there are intruders! And yet our damned bridge is broken, "
-"it was built by idiots. Come, come, bring planks, we’ve got to get across!"
+"it was built by idiots."
 msgstr ""
-"ほほお！あれは侵入者だ！しかし俺達のクソ橋は壊れたまま。どんなバカが作ったん"
-"だ。おい、おい、丈夫な板を持ってこい、俺達も向こうに渡るぞ！"
+
+#. [message]: speaker=Gathor
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1432
+msgid "Come, come, bring planks, we’ve got to get across!"
+msgstr ""
 
 #. [message]: speaker=Rugnur
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1432
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1440
 msgid "Huh. Well, let’s not stay here too long."
 msgstr "ほう。うーむ、ここにあまり長く留まるべきではないようだ。"
 
 #. [message]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1436
+#: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1444
 msgid ""
 "Right, if we can get both the orcs and the elves behind us, maybe they’ll "
 "fight each other."
@@ -4601,7 +4721,7 @@ msgid "Thank you, my lord."
 msgstr "過分なるお心遣いに感謝いたします、陛下。"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:246
+#: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:245
 msgid ""
 "The Sceptre would not be found until many generations after Haldric II, in "
 "the time of Asheviere the Dark Queen. During that time, it remained in the "
@@ -4613,7 +4733,7 @@ msgstr ""
 "解できないオーク達の手を転々とするばかりでした。"
 
 #. [message]: speaker=narrator
-#: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:251
+#: data/campaigns/Sceptre_of_Fire/scenarios/Epilogue.cfg:250
 msgid ""
 "But before it was found, legends grew up around it, and around its makers — "
 "Thursagan, most brilliant of the Dwarven Sages, and Rugnur, the greatest of "
@@ -4664,6 +4784,41 @@ msgid ""
 "This unit always strikes first with this attack if they are defending, but "
 "cannot attack with it at all."
 msgstr "防御時に先制攻撃が可能ですが、攻撃時には使えません。"
+
+#. [unit_type]: id=Gray Bogeyman, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:4
+msgid "Gray Bogeyman"
+msgstr ""
+
+#. [unit_type]: id=Gray Bogeyman, race=monster
+#. [unit_type]: id=Cave Goblin, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:28
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:24
+msgid ""
+"For reasons long forgotten, some cursed lineage of elves or orcs retreated "
+"into the dark caverns of the deep mines, losing their civilization and "
+"dignity in the process, to subsist as little more than beasts. They have "
+"lost the ability to craft tools or weapons, but their adaptation to the "
+"gloomy caves gives them large, clawed hands with which to dig or hunt."
+msgstr ""
+
+#. [attack]: type=pierce
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:43
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:38
+msgid "bite"
+msgstr ""
+
+#. [attack]: type=blade
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:55
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:50
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:53
+msgid "claws"
+msgstr ""
+
+#. [unit_type]: id=Cave Goblin, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:4
+msgid "Cave Goblin"
+msgstr ""
 
 #. [unit_type]: id=Cave Wyrm, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Wyrm.cfg:5
@@ -4716,6 +4871,11 @@ msgstr ""
 "は変わった魔術師やドラゴンがその発生に関わっています。若い個体は小さいです"
 "が、食欲旺盛で攻撃的です。"
 
+#. [unit_type]: id=SOF Fire Dragon
+#: data/campaigns/Sceptre_of_Fire/units/Fire_Dragon.cfg:8
+msgid "Legendary Fire Dragon"
+msgstr ""
+
 #. [unit_type]: id=Haldric II, race=human
 #: data/campaigns/Sceptre_of_Fire/units/Haldric_II.cfg:4
 msgid "King"
@@ -4767,6 +4927,52 @@ msgstr ""
 "で、多くの場合は変わった魔術師やドラゴンがその発生に関わっています。若い個体"
 "は小さいですが、食欲旺盛で攻撃的です。"
 
+#. [unit_type]: id=Snow Golem, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:8
+msgid "Snow Golem"
+msgstr ""
+
+#. [unit_type]: id=Snow Golem, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:38
+msgid ""
+"Snow Golems are loosely humanoid forms that wander the frozen north, without "
+"any apparent role in nature, being neither predator nor prey. Many say they "
+"are forgotten constructs of forgotten battles, due to their relation to the "
+"weaker Snow Imps. Others say the far north is a hostile land, and these "
+"monsters are simply a manifestation of that danger."
+msgstr ""
+
+#. [unit_type]: id=Snow Golem, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:40
+msgid ""
+"As they are constructs of snow and ice, they can repair and regenerate when "
+"in a favorable environment. However, the icy regrowth seems prone to errors, "
+"so while they were likely formed in the image of ideal warriors, they have "
+"become misshapen and their movement thus compromised. This malformation is "
+"most obvious in their hand and arms, which take the most damage."
+msgstr ""
+
+#. [attack]: type=cold
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:62
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:97
+msgid "snowball"
+msgstr ""
+
+#. [unit_type]: id=Snow Imp, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:5
+msgid "Snow Imp"
+msgstr ""
+
+#. [unit_type]: id=Snow Imp, race=monster
+#: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:34
+msgid ""
+"Simple beings conjured up from ice and snow, Snow Imps fend for themselves "
+"by spitting globs of frozen sludge with surprising force. Even though they "
+"are slow, fragile, and vulnerable to fire, their resistance to a common "
+"citizen’s improvised blunt weaponry makes them a hazard to inexperienced "
+"wanderers of the frozen northern lands."
+msgstr ""
+
 #. [set_menu_item]: id=sof_minecart_boarding_{VAR}
 #: data/campaigns/Sceptre_of_Fire/utils/cart-utils.cfg:221
 msgid "Board Cart"
@@ -4797,7 +5003,7 @@ msgid "My tools are ready. Step closer, if you want to witness my rune-work."
 msgstr "道具の準備は万全だ。ワシのルーン仕事が見たいのならばもっと近くに来い。"
 
 #. [rune_choice]: speaker=Thursagan
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:286
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:289
 msgid ""
 "I can hammer out a quick little runic charm, it should help you somewhat. "
 "This isn’t the place to do really good work though, so the effects will "
@@ -4808,60 +5014,70 @@ msgstr ""
 "どうだ、金や水晶を払う価値があると思うか？"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:290
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:293
 msgid "Exit"
 msgstr "やめる"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:291
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:294
 msgid "Nothing for now."
 msgstr "今は何もしない。"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:298
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:301
 msgid "Reject"
 msgstr "断る"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:299
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:302
 msgid "No thanks, don’t ask again."
 msgstr "必要無い。二度と聞かないでくれ。"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:316
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:319
 msgid "Adds 2 MP"
 msgstr "移動力を 2 増やす"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:316
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:401
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:319
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:413
 msgid "Swiftness"
 msgstr "迅速"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:324
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:439
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:327
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:451
 msgid "Accuracy"
 msgstr "正確"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:324
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:327
 msgid "Increases ranged weapon accuracy by 20%"
 msgstr "遠隔攻撃の命中率を 20 % 上げる"
 
+#. [chance_to_hit]: id=accuracy_20
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:335
+msgid "accuracy: +20%"
+msgstr ""
+
+#. [chance_to_hit]: id=accuracy_20
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:336
+msgid "The accuracy of this weapon is increased by 20%"
+msgstr ""
+
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:333
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:478
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:345
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:499
 msgid "Force"
 msgstr "力"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:333
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:345
 msgid "Increases melee weapon damage by 4"
 msgstr "近接攻撃ダメージを 4 増やす"
 
 #. [rune_choice]: speaker=unit
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:379
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:391
 msgid ""
 "This is part of our stash of field runes, we can use them to get a small "
 "temporary boost. We don’t have very many though, and need to contribute "
@@ -4872,37 +5088,52 @@ msgstr ""
 "いいのか？"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:383
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:395
 msgid "No"
 msgstr "いいえ"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:384
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:396
 msgid "Not now."
 msgstr "今はやめる。"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:401
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:413
 msgid "Adds 1 MP"
 msgstr "移動力を 1 増やす"
 
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:439
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:451
 msgid "Increases ranged weapon accuracy by 10%"
 msgstr "遠隔攻撃の命中率を 10 % 上げる"
 
+#. [chance_to_hit]: id=accuracy_10
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:459
+msgid "accuracy: +10%"
+msgstr ""
+
+#. [chance_to_hit]: id=accuracy_10
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:460
+msgid "The accuracy of this weapon is increased of 10%"
+msgstr ""
+
 #. [option]
-#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:478
+#: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:499
 msgid "Increases melee weapon damage by 2"
 msgstr "近接攻撃ダメージを 2 増やす"
 
-#. [terrain_type]: id=sof_ancient_stone_floor
+#. [terrain_type]: id=sof_barren_shack
 #: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:4
+msgid "Barren Shack"
+msgstr ""
+
+#. [terrain_type]: id=sof_ancient_stone_floor
+#: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:19
 msgid "Stone Floor"
 msgstr "石の床"
 
 #. [terrain_type]: id=sof_ancient_stone_floor
-#: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:7
+#: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:22
 msgid "Ancient Stone Floor"
 msgstr "太古の石の床"
 
@@ -4927,7 +5158,7 @@ msgid "Kraa..."
 msgstr "クァァ……"
 
 #. [note]
-#: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:108
+#: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:109
 msgid ""
 "Thursagan’s Rune Mastery: while Thursagan is on a keep, selecting an "
 "adjacent dwarf opens a dialog for obtaining temporary upgrades which last "
@@ -4937,5 +5168,19 @@ msgstr ""
 "ることで、シナリオ終了まで続く一時的な強化を行うためのダイアログを開くことが"
 "できます。"
 
-#~ msgid "Ealin"
-#~ msgstr "Ealin"
+#. [regenerate]: id=sof_snow_regenerates
+#: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:119
+msgid "cryoregenerates"
+msgstr ""
+
+#. [regenerate]: id=sof_snow_regenerates
+#: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:120
+msgid "female^cryoregenerates"
+msgstr ""
+
+#. [regenerate]: id=sof_snow_regenerates
+#: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:121
+msgid ""
+"The unit will heal itself 8 HP per turn if on a frozen base terrain. If it "
+"is poisoned, it will remove the poison instead of healing."
+msgstr ""

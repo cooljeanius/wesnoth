@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2009 - 2024
+	Copyright (C) 2009 - 2025
 	by Daniel Franke
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -15,7 +15,7 @@
 
 #pragma once
 
-#include <SDL2/SDL_mutex.h>
+#include <SDL3/SDL_mutex.h>
 
 #include <cassert>
 
@@ -67,5 +67,5 @@ protected:
 private:
 	static play_controller *controller_;
 	static void (play_controller::*callback_)();
-	static SDL_sem* sem_;
+	static SDL_Semaphore* sem_;
 };

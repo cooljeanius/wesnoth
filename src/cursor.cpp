@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -23,8 +23,11 @@
 #include "picture.hpp"
 #include "preferences/preferences.hpp"
 #include "sdl/utils.hpp"
+#include "video.hpp"
 
 #include <boost/logic/tribool.hpp>
+
+#include <SDL3/SDL_mouse.h>
 
 #include <array>
 #include <memory>
@@ -33,52 +36,38 @@ namespace cursor
 {
 namespace
 {
-using cursor_ptr_t = std::unique_ptr<SDL_Cursor, std::function<void(SDL_Cursor*)>>;
-
 struct cursor_data
 {
-	cursor_ptr_t cursor;
-
-	boost::tribool is_color;
-
 	std::string image_bw;
 	std::string image_color;
 
-	int hot_x;
-	int hot_y;
+	int hot_x{0};
+	int hot_y{0};
+
+	boost::tribool is_color{boost::indeterminate};
+	int scale{0};
+
+	using cursor_ptr = std::unique_ptr<SDL_Cursor, void(*)(SDL_Cursor*)>;
+	cursor_ptr cursor{nullptr, SDL_DestroyCursor};
 };
 
-//
 // Array with each available cursor type.
-// macOS needs 16x16 b&w cursors. TODO: is that still the case?
-//
-std::array<cursor_data, cursor::NUM_CURSORS> available_cursors {{
-#ifdef __APPLE__
-	{ nullptr, boost::indeterminate, "normal.png",          "normal.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "wait-alt.png",        "wait.png",        0, 0  },
-	{ nullptr, boost::indeterminate, "ibeam.png",           "ibeam.png",       14, 14 },
-	{ nullptr, boost::indeterminate, "move.png",            "move.png",        0, 0  },
-	{ nullptr, boost::indeterminate, "attack.png",          "attack.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "select.png",          "select.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "move_drag_alt.png",   "move_drag.png",   2, 20 },
-	{ nullptr, boost::indeterminate, "attack_drag_alt.png", "attack_drag.png", 3, 22 },
-	{ nullptr, boost::indeterminate, "no_cursor.png",       "",                0, 0  }
-#else
-	{ nullptr, boost::indeterminate, "normal.png",      "normal.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "wait.png",        "wait.png",        0, 0  },
-	{ nullptr, boost::indeterminate, "ibeam.png",       "ibeam.png",       14, 14 },
-	{ nullptr, boost::indeterminate, "move.png",        "move.png",        0, 0  },
-	{ nullptr, boost::indeterminate, "attack.png",      "attack.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "select.png",      "select.png",      0, 0  },
-	{ nullptr, boost::indeterminate, "move_drag.png",   "move_drag.png",   2, 20 },
-	{ nullptr, boost::indeterminate, "attack_drag.png", "attack_drag.png", 3, 22 },
-	{ nullptr, boost::indeterminate, "no_cursor.png",   "",                0, 0  }
+auto available_cursors = std::array
+{
+	cursor_data{ "normal.png",          "normal.png",      0,  0  },
+	cursor_data{ "wait.png",            "wait.png",        0,  0  },
+	cursor_data{ "ibeam.png",           "ibeam.png",       14, 14 },
+	cursor_data{ "move.png",            "move.png",        0,  0  },
+	cursor_data{ "attack.png",          "attack.png",      2,  2  },
+	cursor_data{ "select.png",          "select.png",      10, 2  },
+	cursor_data{ "move_drag.png",       "move_drag.png",   2,  20 },
+	cursor_data{ "attack_drag.png",     "attack_drag.png", 3,  22 },
+	cursor_data{ "no_cursor.png",       "",                0,  0  }
+};
 
-#endif
-}};
+static_assert(available_cursors.size() == cursor::NUM_CURSORS);
 
 cursor::CURSOR_TYPE current_cursor = cursor::NORMAL;
-
 bool have_focus = true;
 
 bool use_color_cursors()
@@ -86,23 +75,17 @@ bool use_color_cursors()
 	return game_config::editor == false && prefs::get().use_color_cursors();
 }
 
-SDL_Cursor* create_cursor(surface surf)
+SDL_Cursor* create_cursor(const surface& surf)
 {
-	surf.make_neutral();
 	if(surf == nullptr) {
 		return nullptr;
 	}
 
 	// The width must be a multiple of 8 (SDL requirement)
-
-#ifdef __APPLE__
-	std::size_t cursor_width = 16;
-#else
 	std::size_t cursor_width = surf->w;
 	if((cursor_width % 8) != 0) {
 		cursor_width += 8 - (cursor_width % 8);
 	}
-#endif
 
 	std::vector<uint8_t> data((cursor_width * surf->h) / 8, 0);
 	std::vector<uint8_t> mask(data.size(), 0);
@@ -110,13 +93,13 @@ SDL_Cursor* create_cursor(surface surf)
 	// See https://wiki.libsdl.org/SDL_CreateCursor for documentation
 	// on the format that data has to be in to pass to SDL_CreateCursor
 	const_surface_lock lock(surf);
-	const uint32_t* const pixels = lock.pixels();
+	const utils::span pixels = lock.pixel_span();
 
 	for(int y = 0; y != surf->h; ++y) {
 		for(int x = 0; x != surf->w; ++x) {
 			if(static_cast<std::size_t>(x) < cursor_width) {
 				uint8_t r, g, b, a;
-				SDL_GetRGBA(pixels[y * surf->w + x], surf->format, &r, &g, &b, &a);
+				SDL_GetRGBA(pixels[y * surf->w + x], SDL_GetPixelFormatDetails(surf->format), SDL_GetSurfacePalette(surf), &r, &g, &b, &a);
 
 				const std::size_t index = y * cursor_width + x;
 				const std::size_t shift = 7 - (index % 8);
@@ -136,25 +119,29 @@ SDL_Cursor* create_cursor(surface surf)
 SDL_Cursor* get_cursor(cursor::CURSOR_TYPE type)
 {
 	const bool use_color = use_color_cursors();
+	const int scale = prefs::get().scale_cursors() ? video::get_pixel_scale() : 1;
 	cursor_data& data = available_cursors[type];
 
-	if(data.cursor == nullptr || boost::indeterminate(data.is_color) || data.is_color != use_color) {
+	if(data.cursor == nullptr || boost::indeterminate(data.is_color) || data.is_color != use_color || data.scale != scale) {
 		static const std::string color_prefix = "cursors/";
 		static const std::string bw_prefix = "cursors-bw/";
 
 		if(use_color) {
-			const surface& surf(image::get_surface(color_prefix + data.image_color));
-
-			// Construct a temporary ptr to provide a new deleter.
-			data.cursor = cursor_ptr_t(SDL_CreateColorCursor(surf, data.hot_x, data.hot_y), SDL_FreeCursor);
+			surface surf = image::get_surface(color_prefix + data.image_color);
+			if(surf != nullptr && scale > 1) {
+				surf = scale_surface_sharp(surf, surf->w * scale, surf->h * scale);
+			}
+			data.cursor.reset(SDL_CreateColorCursor(surf, data.hot_x * scale, data.hot_y * scale));
 		} else {
-			const surface& surf(image::get_surface(bw_prefix + data.image_bw));
-
-			// Construct a temporary ptr to provide a new deleter.
-			data.cursor = cursor_ptr_t(create_cursor(surf), SDL_FreeCursor);
+			surface surf = image::get_surface(bw_prefix + data.image_bw);
+			if(surf != nullptr && scale > 1) {
+				surf = scale_surface_sharp(surf, surf->w * scale, surf->h * scale);
+			}
+			data.cursor.reset(create_cursor(surf));
 		}
 
 		data.is_color = use_color;
+		data.scale = scale;
 	}
 
 	return data.cursor.get();
@@ -164,13 +151,11 @@ SDL_Cursor* get_cursor(cursor::CURSOR_TYPE type)
 
 manager::manager()
 {
-	SDL_ShowCursor(SDL_ENABLE);
 	set();
 }
 
 manager::~manager()
 {
-	SDL_ShowCursor(SDL_ENABLE);
 }
 
 void set(CURSOR_TYPE type)
@@ -184,13 +169,7 @@ void set(CURSOR_TYPE type)
 		current_cursor = NORMAL;
 	}
 
-	SDL_Cursor* cursor_image = get_cursor(current_cursor);
-
-	// Causes problem on Mac:
-	// if (cursor_image != nullptr && cursor_image != SDL_GetCursor())
-	SDL_SetCursor(cursor_image);
-
-	SDL_ShowCursor(SDL_ENABLE);
+	SDL_SetCursor(get_cursor(current_cursor));
 }
 
 void set_dragging(bool drag)

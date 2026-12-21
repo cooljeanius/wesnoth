@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2009 - 2024
+	Copyright (C) 2009 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -20,7 +20,7 @@
 #include "gui/widgets/widget.hpp"
 #include "utils/ranges.hpp"
 
-#include <SDL2/SDL_events.h>
+#include <SDL3/SDL_events.h>
 
 #include <cassert>
 
@@ -237,7 +237,7 @@ bool fire_event(const ui_event event,
 	bool halt = false;
 
 	/***** ***** ***** Pre ***** ***** *****/
-	for(const auto& [chain_target, chain_event] : utils::reversed_view(event_chain)) {
+	for(const auto& [chain_target, chain_event] : event_chain | utils::views::reverse) {
 		const auto& signal = dispatcher_implementation::event_signal<C>(*chain_target, chain_event);
 
 		for(const auto& pre_func : signal.pre_child) {

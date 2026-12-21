@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2021 - 2024
+	Copyright (C) 2021 - 2025
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
 	This program is free software; you can redistribute it and/or modify
@@ -15,11 +15,16 @@
 #include "tls_root_store.hpp"
 
 #include "log.hpp"
+#include "platform.hpp"
 
 #ifdef _WIN32
 #include <wincrypt.h>
 #elif defined(__APPLE__)
 #include <Security/Security.h>
+#endif
+
+#if WESNOTH_PLATFORM(MOBILE)
+#include "filesystem.hpp"
 #endif
 
 static lg::log_domain log_network("network");
@@ -53,7 +58,7 @@ void load_tls_root_certs(boost::asio::ssl::context &ctx)
 	CertCloseStore(hStore, 0);
 
 	SSL_CTX_set_cert_store(ctx.native_handle(), store);
-#elif defined(__APPLE__)
+#elif WESNOTH_PLATFORM(MACOS)
 	X509_STORE *store = X509_STORE_new();
 	CFArrayRef certs = NULL;
 	// copy all system certs
@@ -99,6 +104,8 @@ void load_tls_root_certs(boost::asio::ssl::context &ctx)
 
 	CFRelease(certs);
 	SSL_CTX_set_cert_store(ctx.native_handle(), store);
+#elif WESNOTH_PLATFORM(MOBILE)
+	ctx.load_verify_file(game_config::path + "/certificates/cacert.pem");
 #else
 	ctx.set_default_verify_paths();
 #endif
