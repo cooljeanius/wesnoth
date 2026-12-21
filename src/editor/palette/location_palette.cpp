@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -26,11 +26,12 @@
 #include "gettext.hpp"
 #include "gui/dialogs/edit_text.hpp"
 #include "gui/dialogs/transient_message.hpp"
+#include "serialization/string_utils.hpp"
 
 #include <boost/regex.hpp>
 
 static bool is_positive_integer(const std::string& str) {
-	return str != "0" && std::find_if(str.begin(), str.end(), [](char c) { return !std::isdigit(c); }) == str.end();
+	return str != "0" && std::find_if(str.begin(), str.end(), [](char c) { return !utils::portable_isdigit(c); }) == str.end();
 }
 
 class location_palette_item : public gui::widget
@@ -63,7 +64,7 @@ public:
 		if (state_.selected) {
 			draw::rect(location(), 255, 255, 255, 255);
 		}
-		font::pango_draw_text(true, location(), 16, font::NORMAL_COLOR, desc_.empty() ? id_ : desc_, location().x + 2, location().y, 0);
+		font::pango_draw_text(true, location(), 16, font::NORMAL_COLOR, desc_.empty() ? id_ : desc_, location().x + 2, location().y);
 	}
 
 	//TODO move to widget
@@ -97,10 +98,10 @@ public:
 		state_t start_state = state_;
 
 		switch (e.type) {
-		case SDL_MOUSEBUTTONUP:
+		case SDL_EVENT_MOUSE_BUTTON_UP:
 			mouse_up(e.button);
 			break;
-		case SDL_MOUSEMOTION:
+		case SDL_EVENT_MOUSE_MOTION:
 			state_.mouseover = hit(e.motion.x, e.motion.y);
 			break;
 		default:
@@ -136,7 +137,7 @@ private:
 class location_palette_button : public gui::button
 {
 public:
-	location_palette_button(const SDL_Rect& location, const std::string& text, const std::function<void (void)>& callback)
+	location_palette_button(const rect& location, const std::string& text, const std::function<void (void)>& callback)
 		: gui::button(text)
 		, callback_(callback)
 	{
@@ -157,8 +158,7 @@ protected:
 
 };
 namespace editor {
-location_palette::location_palette(editor_display &gui, const game_config_view& /*cfg*/,
-                                   editor_toolkit &toolkit)
+location_palette::location_palette(editor_display &gui, editor_toolkit &toolkit)
 		: common_palette()
 		, item_size_(20)
 		//TODO avoid magic number
@@ -239,20 +239,20 @@ bool location_palette::scroll_down()
 	return scrolled;
 }
 
-void location_palette::adjust_size(const SDL_Rect& target)
+void location_palette::adjust_size(const rect& target)
 {
 	const int button_height = 22;
 	const int button_y = 30;
 	int bottom = target.y + target.h;
 	if (!button_goto_) {
-		button_goto_.reset(new location_palette_button(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Go To"), [this]() {
+		button_goto_.reset(new location_palette_button(rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Go To"), [this]() {
 			//static_cast<mouse_action_starting_position&>(toolkit_.get_mouse_action()). ??
 			map_location pos = disp_.get_map().special_location(selected_item_);
 			if (pos.valid()) {
 				disp_.scroll_to_tile(pos, display::WARP);
 			}
 		}));
-		button_add_.reset(new location_palette_button(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Add"), [this]() {
+		button_add_.reset(new location_palette_button(rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Add"), [this]() {
 			std::string newid;
 			if (gui2::dialogs::edit_text::execute(_("New Location Identifier"), "", newid)) {
 				static const boost::regex valid_id("[a-zA-Z0-9_]+");
@@ -269,12 +269,12 @@ void location_palette::adjust_size(const SDL_Rect& target)
 				}
 			}
 		}));
-		button_delete_.reset(new location_palette_button(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Delete"), nullptr));
+		button_delete_.reset(new location_palette_button(rect{ target.x , bottom -= button_y, target.w - 10, button_height }, _("Delete"), nullptr));
 	}
 	else {
-		button_goto_->set_location(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height });
-		button_add_->set_location(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height });
-		button_delete_->set_location(SDL_Rect{ target.x , bottom -= button_y, target.w - 10, button_height });
+		button_goto_->set_location(rect{ target.x , bottom -= button_y, target.w - 10, button_height });
+		button_add_->set_location(rect{ target.x , bottom -= button_y, target.w - 10, button_height });
+		button_delete_->set_location(rect{ target.x , bottom -= button_y, target.w - 10, button_height });
 	}
 
 	const int space_for_items = bottom - target.y;
@@ -295,7 +295,7 @@ void location_palette::adjust_size(const SDL_Rect& target)
 
 	// Update button locations and sizes. Needs to be done even if the number of buttons hasn't changed,
 	// because adjust_size() also handles moving left and right when the window's width is changed.
-	SDL_Rect dstrect;
+	rect dstrect;
 	dstrect.w = target.w - 10;
 	dstrect.h = item_size_ + 2;
 	for(std::size_t i = 0; i < buttons_.size(); ++i) {

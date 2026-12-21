@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -18,12 +18,15 @@
 #include "hotkey/hotkey_item.hpp"
 
 #include "config.hpp"
+#include "events.hpp"
 #include "game_config_view.hpp"
 #include "hotkey/hotkey_command.hpp"
 #include "key.hpp"
 #include "log.hpp"
+#include "preferences/preferences_list.hpp"
 #include "sdl/input.hpp" // for sdl::get_mods
 #include "serialization/unicode.hpp"
+#include "utils/general.hpp"
 
 #include <boost/algorithm/string.hpp>
 
@@ -45,16 +48,16 @@ game_config_view default_hotkey_cfg_;
 const int TOUCH_MOUSE_INDEX = 255;
 }; // namespace
 
-const std::string hotkey_base::get_name() const
+std::string hotkey_base::get_name() const
 {
 	std::string ret = "";
 
-	if(mod_ & KMOD_CTRL) {
+	if(mod_ & SDL_KMOD_CTRL) {
 		ret += "ctrl";
 	}
 
 	ret += (!ret.empty() && !boost::algorithm::ends_with(ret, "+") ? "+" : "");
-	if(mod_ & KMOD_ALT) {
+	if(mod_ & SDL_KMOD_ALT) {
 #ifdef __APPLE__
 		ret += "opt";
 #else
@@ -63,12 +66,12 @@ const std::string hotkey_base::get_name() const
 	}
 
 	ret += (!ret.empty() && !boost::algorithm::ends_with(ret, "+") ? "+" : "");
-	if(mod_ & KMOD_SHIFT) {
+	if(mod_ & SDL_KMOD_SHIFT) {
 		ret += "shift";
 	}
 
 	ret += (!ret.empty() && !boost::algorithm::ends_with(ret, "+") ? "+" : "");
-	if(mod_ & KMOD_GUI) {
+	if(mod_ & SDL_KMOD_GUI) {
 #ifdef __APPLE__
 		ret += "cmd";
 #else
@@ -80,7 +83,7 @@ const std::string hotkey_base::get_name() const
 	return ret += get_name_helper();
 }
 
-bool hotkey_base::bindings_equal(hotkey_ptr other)
+bool hotkey_base::bindings_equal(const hotkey_ptr& other)
 {
 	if(other == nullptr) {
 		return false;
@@ -111,10 +114,10 @@ void hotkey_base::save(config& item) const
 	item["command"] = get_command();
 	item["disabled"] = is_disabled();
 
-	item["shift"] = !!(mod_ & KMOD_SHIFT);
-	item["ctrl"] = !!(mod_ & KMOD_CTRL);
-	item["cmd"] = !!(mod_ & KMOD_GUI);
-	item["alt"] = !!(mod_ & KMOD_ALT);
+	item["shift"] = !!(mod_ & SDL_KMOD_SHIFT);
+	item["ctrl"] = !!(mod_ & SDL_KMOD_CTRL);
+	item["cmd"] = !!(mod_ & SDL_KMOD_GUI);
+	item["alt"] = !!(mod_ & SDL_KMOD_ALT);
 
 	save_helper(item);
 }
@@ -126,35 +129,36 @@ hotkey_ptr create_hotkey(const std::string& id, const SDL_Event& event)
 	unsigned mods = sdl::get_mods();
 
 	switch(event.type) {
-	case SDL_KEYUP: {
-		if(mods & KMOD_CTRL || mods & KMOD_ALT || mods & KMOD_GUI || CKey::is_uncomposable(event.key)
+	case SDL_EVENT_KEY_UP: {
+		if(mods & SDL_KMOD_CTRL || mods & SDL_KMOD_ALT || mods & SDL_KMOD_GUI || CKey::is_uncomposable(event.key)
 			|| command.toggle) {
 			auto keyboard = std::make_shared<hotkey_keyboard>();
-			base = std::dynamic_pointer_cast<hotkey_base>(keyboard);
+			base = keyboard;
 			SDL_Keycode code;
-			code = event.key.keysym.sym;
+			code = event.key.key;
 			keyboard->set_keycode(code);
-			keyboard->set_text(SDL_GetKeyName(event.key.keysym.sym));
+			keyboard->set_text(SDL_GetKeyName(event.key.key));
 		}
 	} break;
 
-	case SDL_TEXTINPUT: {
+	case SDL_EVENT_TEXT_INPUT: {
 		if(command.toggle) {
 			return nullptr;
 		}
 		auto keyboard = std::make_shared<hotkey_keyboard>();
-		base = std::dynamic_pointer_cast<hotkey_base>(keyboard);
+		base = keyboard;
 		std::string text = std::string(event.text.text);
 		keyboard->set_text(text);
 		if(text == ":" || text == "`") {
-			mods = mods & ~KMOD_SHIFT;
+			mods = mods & ~SDL_KMOD_SHIFT;
 		}
 	} break;
 
-	case SDL_MOUSEBUTTONUP: {
+	case SDL_EVENT_MOUSE_BUTTON_UP: {
 		auto mouse = std::make_shared<hotkey_mouse>();
-		base = std::dynamic_pointer_cast<hotkey_base>(mouse);
+		base = mouse;
 		mouse->set_button(event.button.button);
+		mouse->set_clicks(event.button.clicks);
 		break;
 	}
 
@@ -177,18 +181,23 @@ hotkey_ptr load_from_config(const config& cfg)
 	const config::attribute_value& mouse_cfg = cfg["mouse"];
 	if(!mouse_cfg.empty()) {
 		auto mouse = std::make_shared<hotkey_mouse>();
-		base = std::dynamic_pointer_cast<hotkey_base>(mouse);
+		base = mouse;
+
 		if(mouse_cfg.to_int() == TOUCH_MOUSE_INDEX) {
 			mouse->set_button(TOUCH_MOUSE_INDEX);
 		} else {
 			mouse->set_button(cfg["button"].to_int());
+		}
+
+		if(!cfg["click"].empty()) {
+			mouse->set_clicks(cfg["click"].to_int(1));
 		}
 	}
 
 	const std::string& key_cfg = cfg["key"];
 	if(!key_cfg.empty()) {
 		auto keyboard = std::make_shared<hotkey_keyboard>();
-		base = std::dynamic_pointer_cast<hotkey_base>(keyboard);
+		base = keyboard;
 
 		SDL_Keycode keycode = SDL_GetKeyFromName(key_cfg.c_str());
 		if(keycode == SDLK_UNKNOWN) {
@@ -205,13 +214,13 @@ hotkey_ptr load_from_config(const config& cfg)
 	unsigned int mods = 0;
 
 	if(cfg["shift"].to_bool())
-		mods |= KMOD_SHIFT;
+		mods |= SDL_KMOD_SHIFT;
 	if(cfg["ctrl"].to_bool())
-		mods |= KMOD_CTRL;
+		mods |= SDL_KMOD_CTRL;
 	if(cfg["cmd"].to_bool())
-		mods |= KMOD_GUI;
+		mods |= SDL_KMOD_GUI;
 	if(cfg["alt"].to_bool())
-		mods |= KMOD_ALT;
+		mods |= SDL_KMOD_ALT;
 
 	base->set_mods(mods);
 	base->set_command(cfg["command"].str());
@@ -223,8 +232,13 @@ hotkey_ptr load_from_config(const config& cfg)
 
 bool hotkey_mouse::matches_helper(const SDL_Event& event) const
 {
-	if(event.type != SDL_MOUSEBUTTONUP && event.type != SDL_MOUSEBUTTONDOWN && event.type != SDL_FINGERDOWN
-		&& event.type != SDL_FINGERUP) {
+	switch(event.type) {
+	case SDL_EVENT_MOUSE_BUTTON_UP:
+	case SDL_EVENT_MOUSE_BUTTON_DOWN:
+	case SDL_EVENT_FINGER_DOWN:
+	case SDL_EVENT_FINGER_UP:
+		break; // Continue with validation
+	default:
 		return false;
 	}
 
@@ -233,8 +247,8 @@ bool hotkey_mouse::matches_helper(const SDL_Event& event) const
 		return false;
 	}
 
-	if(event.button.which == SDL_TOUCH_MOUSEID) {
-		return button_ == TOUCH_MOUSE_INDEX;
+	if(events::is_touch(event.button)) {
+		return button_ == TOUCH_MOUSE_INDEX && clicks_ == event.button.clicks;
 	}
 
 	return event.button.button == button_;
@@ -242,7 +256,35 @@ bool hotkey_mouse::matches_helper(const SDL_Event& event) const
 
 const std::string hotkey_mouse::get_name_helper() const
 {
-	return "mouse " + std::to_string(button_);
+	std::stringstream hotkey_name;
+	switch(button_) {
+	case SDL_BUTTON_LEFT:
+		hotkey_name << "left mouse";
+		break;
+	case SDL_BUTTON_RIGHT:
+		hotkey_name << "right mouse";
+		break;
+	case SDL_BUTTON_MIDDLE:
+		hotkey_name << "middle mouse";
+		break;
+	case SDL_BUTTON_X1:
+		hotkey_name << "mouse back";
+		break;
+	case SDL_BUTTON_X2:
+		hotkey_name << "mouse forward";
+		break;
+	case TOUCH_MOUSE_INDEX:
+		hotkey_name << "touch";
+		break;
+	default:
+		hotkey_name << "mouse " + std::to_string(button_);
+	}
+
+	if(clicks_ > 1) {
+		hotkey_name << " (clicks: " << clicks_ << ")";
+	}
+
+	return hotkey_name.str();
 }
 
 void hotkey_mouse::save_helper(config& item) const
@@ -269,17 +311,17 @@ bool hotkey_keyboard::matches_helper(const SDL_Event& event) const
 	unsigned mods = sdl::get_mods();
 	const hotkey_command& command = get_hotkey_command(get_command());
 
-	if((event.type == SDL_KEYDOWN || event.type == SDL_KEYUP)
-		&& (mods & KMOD_CTRL || mods & KMOD_ALT || mods & KMOD_GUI || command.toggle || CKey::is_uncomposable(event.key))
+	if((event.type == SDL_EVENT_KEY_DOWN || event.type == SDL_EVENT_KEY_UP)
+		&& (mods & SDL_KMOD_CTRL || mods & SDL_KMOD_ALT || mods & SDL_KMOD_GUI || command.toggle || CKey::is_uncomposable(event.key))
 	) {
-		return event.key.keysym.sym == keycode_ && mods == mod_;
+		return event.key.key == keycode_ && mods == mod_;
 	}
 
-	if(event.type == SDL_TEXTINPUT && !command.toggle) {
+	if(event.type == SDL_EVENT_TEXT_INPUT && !command.toggle) {
 		std::string text = std::string(event.text.text);
 		boost::algorithm::to_lower(text);
 		if(text == ":" || text == "`") {
-			mods = mods & ~KMOD_SHIFT;
+			mods = mods & ~SDL_KMOD_SHIFT;
 		}
 		return text_ == text && utf8::size(std::string(event.text.text)) == 1 && mods == mod_;
 	}
@@ -324,24 +366,13 @@ bool hotkey_keyboard::bindings_equal_helper(hotkey_ptr other) const
 	return text_ == other_k->text_;
 }
 
-void del_hotkey(hotkey_ptr item)
-{
-	if(!hotkeys_.empty()) {
-		hotkeys_.erase(std::remove(hotkeys_.begin(), hotkeys_.end(), item));
-	}
-}
-
 void add_hotkey(hotkey_ptr item)
 {
 	if(item) {
-		auto iter = std::find_if(hotkeys_.begin(), hotkeys_.end(),
-			[&item](const hotkey::hotkey_ptr& hk) { return hk->bindings_equal(item); });
-
-		if(iter != hotkeys_.end()) {
-			iter->swap(item);
-		} else {
-			hotkeys_.push_back(std::move(item));
-		}
+		// More than one existing hot-key can match, since bindings_equal only checks for overlapping scopes.
+		// For example, a game+editor command bound to 's' matches both a game-only and an editor-only 's'.
+		utils::erase_if(hotkeys_, [&item](const hotkey::hotkey_ptr& hk) { return hk->bindings_equal(item); });
+		hotkeys_.push_back(std::move(item));
 	}
 }
 
@@ -376,7 +407,7 @@ const hotkey_ptr get_hotkey(const SDL_Event& event)
 void load_default_hotkeys(const game_config_view& cfg)
 {
 	hotkey_list new_hotkeys;
-	for(const config& hk : cfg.child_range("hotkey")) {
+	for(const config& hk : cfg.child_range(prefs_list::hotkey)) {
 		if(hotkey_ptr item = load_from_config(hk); !item->null()) {
 			new_hotkeys.push_back(std::move(item));
 		}
@@ -388,7 +419,7 @@ void load_default_hotkeys(const game_config_view& cfg)
 
 void load_custom_hotkeys(const game_config_view& cfg)
 {
-	for(const config& hk : cfg.child_range("hotkey")) {
+	for(const config& hk : cfg.child_range(prefs_list::hotkey)) {
 		if(hotkey_ptr item = load_from_config(hk); !item->null()) {
 			item->unset_default();
 			add_hotkey(item);
@@ -400,7 +431,7 @@ void reset_default_hotkeys()
 {
 	hotkeys_.clear();
 
-	if(!default_hotkey_cfg_.child_range("hotkey").empty()) {
+	if(!default_hotkey_cfg_.child_range(prefs_list::hotkey).empty()) {
 		load_default_hotkeys(default_hotkey_cfg_);
 	} else {
 		ERR_G << "no default hotkeys set yet; all hotkeys are now unassigned!";
@@ -414,11 +445,11 @@ const hotkey_list& get_hotkeys()
 
 void save_hotkeys(config& cfg)
 {
-	cfg.clear_children("hotkey");
+	cfg.clear_children(prefs_list::hotkey);
 
 	for(hotkey_ptr& item : hotkeys_) {
 		if((!item->is_default() && item->active()) || (item->is_default() && item->is_disabled())) {
-			item->save(cfg.add_child("hotkey"));
+			item->save(cfg.add_child(prefs_list::hotkey));
 		}
 	}
 }
@@ -449,16 +480,16 @@ std::string get_names(const std::string& id)
 
 bool is_hotkeyable_event(const SDL_Event& event)
 {
-	if(event.type == SDL_JOYBUTTONUP || event.type == SDL_JOYHATMOTION || event.type == SDL_MOUSEBUTTONUP) {
+	if(event.type == SDL_EVENT_JOYSTICK_BUTTON_UP || event.type == SDL_EVENT_JOYSTICK_HAT_MOTION || event.type == SDL_EVENT_MOUSE_BUTTON_UP) {
 		return true;
 	}
 
 	unsigned mods = sdl::get_mods();
 
-	if(mods & KMOD_CTRL || mods & KMOD_ALT || mods & KMOD_GUI) {
-		return event.type == SDL_KEYUP;
+	if(mods & SDL_KMOD_CTRL || mods & SDL_KMOD_ALT || mods & SDL_KMOD_GUI) {
+		return event.type == SDL_EVENT_KEY_UP;
 	} else {
-		return event.type == SDL_TEXTINPUT || event.type == SDL_KEYUP;
+		return event.type == SDL_EVENT_TEXT_INPUT || event.type == SDL_EVENT_KEY_UP;
 	}
 }
 

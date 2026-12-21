@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -18,151 +18,161 @@
 #include "log.hpp"
 #include "preferences/preferences.hpp"
 #include "random.hpp"
+#include "sdl/sdl3_properties_raii.hpp"
 #include "serialization/string_utils.hpp"
 #include "sound_music_track.hpp"
+#include "utils/general.hpp"
+#include "utils/rate_counter.hpp"
 
-#include <SDL2/SDL.h> // Travis doesn't like this, although it works on my machine -> '#include <SDL2/SDL_sound.h>
-#include <SDL2/SDL_mixer.h>
+#include <SDL3_mixer/SDL_mixer.h>
 
+#include <algorithm>
 #include <list>
-#include <string>
+#include <mutex>
+#include <numeric>
+#include <unordered_map>
+#include <utility>
 
 static lg::log_domain log_audio("audio");
 #define DBG_AUDIO LOG_STREAM(debug, log_audio)
 #define LOG_AUDIO LOG_STREAM(info, log_audio)
 #define ERR_AUDIO LOG_STREAM(err, log_audio)
 
-#if (MIX_MAJOR_VERSION < 1) || (MIX_MAJOR_VERSION == 1) && ((MIX_MINOR_VERSION < 2) || (MIX_MINOR_VERSION == 2) && (MIX_PATCHLEVEL <= 11))
-#error "Please upgrade to SDL mixer version >= 1.2.12, we don't support older versions anymore."
-#endif
+namespace utils
+{
+template<typename Container, typename Value>
+auto find_in(Container& map, const Value& value) -> utils::optional_reference<typename Container::mapped_type>
+{
+	auto iter = map.find(value);
+	if(iter == map.end()) {
+		return utils::nullopt;
+	}
+
+	return iter->second;
+}
+
+} // namespace utils
 
 namespace sound
 {
-// Channel-chunk mapping lets us know, if we can safely free a given chunk
-static std::vector<Mix_Chunk*> channel_chunks;
-
-// Channel-id mapping for use with sound sources (to check if given source
-// is playing on a channel for fading/panning)
-static std::vector<int> channel_ids;
-}
-
 namespace
 {
-bool mix_ok = false;
-int music_start_time = 0;
-unsigned music_refresh = 0;
-unsigned music_refresh_rate = 20;
-bool want_new_music = false;
-int fadingout_time = 5000;
-bool no_fading = false;
-bool unload_music = false;
-
-// number of allocated channels,
-const std::size_t n_of_channels = 32;
-
-// we need 2 channels, because we it for timer as well
-const std::size_t bell_channel = 0;
-const std::size_t timer_channel = 1;
-
-// number of channels reserved for sound sources
-const std::size_t source_channels = 8;
-const std::size_t source_channel_start = timer_channel + 1;
-const std::size_t source_channel_last = source_channel_start + source_channels - 1;
-const std::size_t UI_sound_channels = 2;
-const std::size_t UI_sound_channel_start = source_channel_last + 1;
-const std::size_t UI_sound_channel_last = UI_sound_channel_start + UI_sound_channels - 1;
-const std::size_t n_reserved_channels = UI_sound_channel_last + 1; // sources, bell, timer and UI
-
-// Max number of sound chunks that we want to cache
-// Keep this above number of available channels to avoid busy-looping
-unsigned max_cached_chunks = 256;
-
-std::map<Mix_Chunk*, int> chunk_usage;
-} // end anon namespace
-
-static void increment_chunk_usage(Mix_Chunk* mcp)
-{
-	++(chunk_usage[mcp]);
-}
-
-static void decrement_chunk_usage(Mix_Chunk* mcp)
-{
-	if(mcp == nullptr) {
-		return;
-	}
-
-	std::map<Mix_Chunk*, int>::iterator this_usage = chunk_usage.find(mcp);
-	assert(this_usage != chunk_usage.end());
-	if(--(this_usage->second) == 0) {
-		Mix_FreeChunk(mcp);
-		chunk_usage.erase(this_usage);
-	}
-}
-
-namespace
-{
-class sound_cache_chunk
+/** Lightweight lifetime wrapper for MIX_Track. */
+class channel
 {
 public:
-	sound_cache_chunk(const std::string& f)
-		: group(sound::NULL_CHANNEL)
-		, file(f)
-		, data_(nullptr)
+	/** Creates a new type-tagged track on @a mixer. */
+	void allocate_channel(MIX_Mixer* mixer, const char* type_tag)
 	{
-	}
-	sound_cache_chunk(const sound_cache_chunk& scc)
-		: group(scc.group)
-		, file(scc.file)
-		, data_(scc.data_)
-	{
-		increment_chunk_usage(data_);
+		track_.reset(MIX_CreateTrack(mixer));
+		MIX_TagTrack(*this, type_tag);
 	}
 
-	~sound_cache_chunk()
+	/** Implicit conversion for use with the SDL_Mixer API. */
+	operator MIX_Track*() const
 	{
-		decrement_chunk_usage(data_);
-	}
-
-	sound::channel_group group;
-	std::string file;
-
-	void set_data(Mix_Chunk* d)
-	{
-		increment_chunk_usage(d);
-		decrement_chunk_usage(data_);
-		data_ = d;
-	}
-
-	Mix_Chunk* get_data() const
-	{
-		return data_;
-	}
-
-	bool operator==(const sound_cache_chunk& scc) const
-	{
-		return file == scc.file;
-	}
-
-	bool operator!=(const sound_cache_chunk& scc) const
-	{
-		return !operator==(scc);
-	}
-
-	sound_cache_chunk& operator=(const sound_cache_chunk& scc)
-	{
-		file = scc.file;
-		group = scc.group;
-		set_data(scc.get_data());
-		return *this;
+		return track_.get();
 	}
 
 private:
-	Mix_Chunk* data_;
+	std::unique_ptr<MIX_Track, decltype(&MIX_DestroyTrack)> track_{nullptr, &MIX_DestroyTrack};
 };
 
-std::list<sound_cache_chunk> sound_cache;
-typedef std::list<sound_cache_chunk>::iterator sound_cache_iterator;
-std::map<std::string, std::shared_ptr<Mix_Music>> music_cache;
+std::mutex soundsource_map_mutex;
+std::map<unsigned int, MIX_Track*> soundsource_map;
+
+std::array<channel, 32> channel_pool{};
+
+// One of these can play at a time
+const auto music_channels        = utils::span{channel_pool}.subspan<0, 1>();
+const auto bell_channels         = utils::span{channel_pool}.subspan<1, 1>();
+const auto timer_channels        = utils::span{channel_pool}.subspan<2, 1>();
+
+// Several of these can play at a time
+const auto positional_channels   = utils::span{channel_pool}.subspan<3, 8>();
+const auto UI_channels           = utils::span{channel_pool}.subspan<11, 2>();
+const auto SFX_channels          = utils::span{channel_pool}.subspan<13, 19>();
+
+class audio_cache
+{
+public:
+	explicit audio_cache(std::size_t size)
+		: max_size(size)
+	{
+	}
+
+	MIX_Audio* get_or_insert(MIX_Mixer* mixer, const std::string& filename)
+	{
+		if(auto cached_audio = utils::find_in(cache, filename)) {
+			DBG_AUDIO << "cache hit for " << filename;
+			cached_audio->last_access = cache_item::clock::now();
+			return cached_audio->value.get();
+		}
+
+		DBG_AUDIO << "cache miss for " << filename;
+		MIX_Audio* audio = MIX_LoadAudio(mixer, filename.data(), false);
+
+		if(cache.size() == max_size) {
+			auto to_erase = least_recently_used();
+			DBG_AUDIO << "Dropping music file from cache: " << to_erase->first;
+			cache.erase(to_erase);
+		}
+
+		cache.try_emplace(filename, audio);
+		return audio;
+	}
+
+	void clear()
+	{
+		cache.clear();
+	}
+
+private:
+	struct cache_item
+	{
+		explicit cache_item(MIX_Audio* ptr)
+			: value(ptr, &MIX_DestroyAudio)
+		{
+		}
+
+		/** @note: SDL keeps its own refcount of MIX_Audio objects. */
+		std::unique_ptr<MIX_Audio, decltype(&MIX_DestroyAudio)> value;
+
+		using clock = std::chrono::steady_clock;
+		clock::time_point last_access = clock::now();
+	};
+
+	const std::size_t max_size{0};
+	std::unordered_map<std::string, cache_item> cache;
+
+	auto least_recently_used() const -> decltype(cache)::const_iterator
+	{
+#ifdef __cpp_lib_ranges
+		return std::ranges::min_element(cache, {},
+			[](const auto& value) { return value.second.last_access; });
+#else
+		return std::min_element(cache.begin(), cache.end(),
+			[](const auto& lhs, const auto& rhs) { return lhs.second.last_access < rhs.second.last_access; });
+#endif
+	}
+};
+
+constexpr std::size_t music_cache_limit = 30;
+constexpr std::size_t sound_cache_limit = 500;
+
+audio_cache music_cache{music_cache_limit};
+audio_cache sound_cache{sound_cache_limit};
+
+MIX_Mixer* mixer = nullptr;
+std::size_t mixer_init_counter = 0;
+
+using namespace std::chrono_literals;
+
+utils::optional<std::chrono::steady_clock::time_point> music_start_time;
+utils::rate_counter music_refresh_rate{20};
+bool want_new_music = false;
+auto fade_out_time = 5000ms;
+bool no_fading = false;
 
 std::vector<std::string> played_before;
 
@@ -174,60 +184,60 @@ std::vector<std::string> played_before;
 // Use the music_track default constructor to avoid trying to
 // invoke a log object while resolving paths.
 //
-std::vector<std::shared_ptr<sound::music_track>> current_track_list;
+std::vector<std::shared_ptr<sound::music_track>> playlist;
 std::shared_ptr<sound::music_track> current_track;
-unsigned int current_track_index = 0;
 std::shared_ptr<sound::music_track> previous_track;
 
 std::vector<std::shared_ptr<sound::music_track>>::const_iterator find_track(const sound::music_track& track)
 {
-	return std::find_if(current_track_list.begin(), current_track_list.end(),
-		[&track](const std::shared_ptr<const sound::music_track>& ptr) { return *ptr == track; }
-	);
+	return utils::ranges::find(playlist, track,
+		[](const std::shared_ptr<const sound::music_track>& ptr) { return *ptr; });
 }
 
 } // end anon namespace
 
-namespace sound
+utils::optional<std::size_t> get_current_track_index()
 {
-void flush_cache()
-{
-	sound_cache.clear();
-	music_cache.clear();
+	if(!current_track) {
+		return utils::nullopt;
+	}
+
+	// The current track could be incidental music and not in the playlist
+	auto iter = utils::ranges::find(playlist, current_track);
+	if(iter == playlist.end()) {
+		return utils::nullopt;
+	}
+
+	return std::distance(playlist.begin(), iter);
 }
 
-utils::optional<unsigned int> get_current_track_index()
-{
-	if(current_track_index >= current_track_list.size()){
-		return {};
-	}
-	return current_track_index;
-}
 std::shared_ptr<music_track> get_current_track()
 {
 	return current_track;
 }
+
+static void set_current_track(std::shared_ptr<music_track> track)
+{
+	previous_track = std::exchange(current_track, std::move(track));
+}
+
 std::shared_ptr<music_track> get_previous_music_track()
 {
 	return previous_track;
 }
-void set_previous_track(std::shared_ptr<music_track> track)
-{
-	previous_track = track;
-}
 
 unsigned int get_num_tracks()
 {
-	return current_track_list.size();
+	return playlist.size();
 }
 
 std::shared_ptr<music_track> get_track(unsigned int i)
 {
-	if(i < current_track_list.size()) {
-		return current_track_list[i];
+	if(i < playlist.size()) {
+		return playlist[i];
 	}
 
-	if(i == current_track_list.size()) {
+	if(i == playlist.size()) {
 		return current_track;
 	}
 
@@ -236,34 +246,28 @@ std::shared_ptr<music_track> get_track(unsigned int i)
 
 void set_track(unsigned int i, const std::shared_ptr<music_track>& to)
 {
-	if(i < current_track_list.size() && find_track(*to) != current_track_list.end()) {
-		current_track_list[i] = std::make_shared<music_track>(*to);
+	if(i < playlist.size() && find_track(*to) != playlist.end()) {
+		playlist[i] = std::make_shared<music_track>(*to);
 	}
 }
 
 void remove_track(unsigned int i)
 {
-	if(i >= current_track_list.size()) {
+	if(i >= playlist.size()) {
 		return;
 	}
 
-	if(i == current_track_index) {
-		// Let the track finish playing
-		if(current_track){
-			current_track->set_play_once(true);
-		}
-		// Set current index to the new size of the list
-		current_track_index = current_track_list.size() - 1;
-	} else if(i < current_track_index) {
-		current_track_index--;
+	// Let the track finish playing
+	if(current_track && current_track == playlist[i]) {
+		current_track->set_play_once(true);
 	}
 
-	current_track_list.erase(current_track_list.begin() + i);
+	playlist.erase(playlist.begin() + i);
 }
 
-} // end namespace sound
-
-static bool track_ok(const std::string& id)
+namespace
+{
+bool track_ok(const std::string& id)
 {
 	LOG_AUDIO << "Considering " << id;
 
@@ -277,7 +281,7 @@ static bool track_ok(const std::string& id)
 		return false;
 	}
 
-	if(current_track_list.size() <= 3) {
+	if(playlist.size() <= 3) {
 		return true;
 	}
 
@@ -305,7 +309,7 @@ static bool track_ok(const std::string& id)
 	}
 
 	// If we've played this twice, must have played every other track.
-	if(num_played == 2 && played.size() != current_track_list.size() - 1) {
+	if(num_played == 2 && played.size() != playlist.size() - 1) {
 		LOG_AUDIO << "Played twice with only " << played.size() << " tracks between";
 		return false;
 	}
@@ -325,32 +329,55 @@ static bool track_ok(const std::string& id)
 	return true;
 }
 
-static std::shared_ptr<sound::music_track> choose_track()
+/**
+ * Returns a random playlist index for a track that satisfies
+ * @ref track_ok, or nullopt if no suitable track is found.
+ */
+utils::optional<std::size_t> random_next_track_index()
 {
-	assert(!current_track_list.empty());
+	auto indices = std::vector<std::size_t>(playlist.size());
+	std::iota(indices.begin(), indices.end(), 0);
+	std::shuffle(indices.begin(), indices.end(), randomness::rng::default_instance());
 
-	if(current_track_index >= current_track_list.size()) {
-		current_track_index = 0;
-	}
-
-	if(current_track_list[current_track_index]->shuffle()) {
-		unsigned int track = 0;
-
-		if(current_track_list.size() > 1) {
-			do {
-				track = randomness::rng::default_instance().get_random_int(0, current_track_list.size()-1);
-			} while(!track_ok(current_track_list[track]->file_path()));
+	for(const auto i : indices) {
+		if(track_ok(playlist[i]->file_path())) {
+			return i;
 		}
-
-		current_track_index = track;
 	}
 
-	DBG_AUDIO << "Next track will be " << current_track_list[current_track_index]->file_path();
-	played_before.push_back(current_track_list[current_track_index]->file_path());
-	return current_track_list[current_track_index];
+	return utils::nullopt;
 }
 
-static std::string pick_one(const std::string& files)
+std::shared_ptr<sound::music_track> choose_track()
+{
+	assert(!playlist.empty());
+
+	auto current_index = get_current_track_index();
+	std::size_t next_index{0};
+
+	//
+	// Shuffle if:
+	// - There is no current track OR
+	// - The current track is not in the playlist OR
+	// - The current playlist track specifies to do so
+	//
+	if(!current_index || current_track->shuffle()) {
+		if(playlist.size() > 1) {
+			next_index = random_next_track_index().value_or(0);
+		}
+	} else {
+		next_index = (current_index.value() + 1) % playlist.size();
+	}
+
+	std::shared_ptr next_track = playlist[next_index];
+	DBG_AUDIO << "Next track will be " << next_track->file_path();
+	if(current_track) {
+		played_before.push_back(current_track->file_path());
+	}
+	return next_track;
+}
+
+std::string pick_one(const std::string& files)
 {
 	std::vector<std::string> ids = utils::square_parenthetical_split(files, ',', "[", "]");
 
@@ -381,31 +408,7 @@ static std::string pick_one(const std::string& files)
 	return ids[choice];
 }
 
-namespace
-{
-struct audio_lock
-{
-	audio_lock()
-	{
-		SDL_LockAudio();
-	}
-
-	~audio_lock()
-	{
-		SDL_UnlockAudio();
-	}
-};
-
-} // end of anonymous namespace
-
-namespace sound
-{
-// Removes channel-chunk and channel-id mapping
-static void channel_finished_hook(int channel)
-{
-	channel_chunks[channel] = nullptr;
-	channel_ids[channel] = -1;
-}
+} // namespace
 
 std::string current_driver()
 {
@@ -428,63 +431,79 @@ std::vector<std::string> enumerate_drivers()
 
 driver_status driver_status::query()
 {
-	driver_status res{mix_ok, 0, 0, 0, 0};
-
-	if(mix_ok) {
-		Mix_QuerySpec(&res.frequency, &res.format, &res.channels);
-		res.chunk_size = prefs::get().sound_buffer_size();
+	if(mixer) {
+		SDL_AudioSpec spec;
+		if(MIX_GetMixerFormat(mixer, &spec)) {
+			return {
+				true,
+				spec.freq,
+				spec.format,
+				spec.channels
+			};
+		}
 	}
 
-	return res;
+	return {};
 }
 
 bool init_sound()
 {
 	LOG_AUDIO << "Initializing audio...";
 	if(SDL_WasInit(SDL_INIT_AUDIO) == 0) {
-		if(SDL_InitSubSystem(SDL_INIT_AUDIO) == -1) {
+		if(!SDL_InitSubSystem(SDL_INIT_AUDIO)) {
+			ERR_AUDIO << "Could not initialize audio: " << SDL_GetError();
 			return false;
 		}
 	}
 
-	if(!mix_ok) {
-		if(Mix_OpenAudio(prefs::get().sample_rate(), MIX_DEFAULT_FORMAT, 2, prefs::get().sound_buffer_size()) == -1) {
-			mix_ok = false;
-			ERR_AUDIO << "Could not initialize audio: " << Mix_GetError();
+	if(MIX_Init()) {
+		mixer_init_counter++;
+	} else {
+		ERR_AUDIO << "Could not initialize mixer: " << SDL_GetError();
+		return false;
+	}
+
+	if(!mixer) {
+		SDL_AudioSpec spec;
+		spec.freq = 44100;
+		spec.format = SDL_AUDIO_S16;
+		spec.channels = 2;
+		mixer = MIX_CreateMixerDevice(SDL_AUDIO_DEVICE_DEFAULT_PLAYBACK, &spec);
+		if(!mixer) {
+			ERR_AUDIO << "Could not initialize audio: " << SDL_GetError();
 			return false;
 		}
 
-		mix_ok = true;
-		Mix_AllocateChannels(n_of_channels);
-		Mix_ReserveChannels(n_reserved_channels);
+		for(channel& c : music_channels) {
+			c.allocate_channel(mixer, sound_tracks::music);
+		}
 
-		channel_chunks.clear();
-		channel_chunks.resize(n_of_channels, nullptr);
-		channel_ids.resize(n_of_channels, -1);
+		for(channel& c : bell_channels) {
+			c.allocate_channel(mixer, sound_tracks::sound_bell);
+		}
 
-		Mix_GroupChannel(bell_channel, SOUND_BELL);
-		Mix_GroupChannel(timer_channel, SOUND_TIMER);
-		Mix_GroupChannels(source_channel_start, source_channel_last, SOUND_SOURCES);
-		Mix_GroupChannels(UI_sound_channel_start, UI_sound_channel_last, SOUND_UI);
-		Mix_GroupChannels(n_reserved_channels, n_of_channels - 1, SOUND_FX);
+		for(channel& c : timer_channels) {
+			c.allocate_channel(mixer, sound_tracks::sound_timer);
+		}
+
+		for(channel& c : positional_channels) {
+			c.allocate_channel(mixer, sound_tracks::sound_source);
+		}
+
+		for(channel& c : UI_channels) {
+			c.allocate_channel(mixer, sound_tracks::sound_ui);
+		}
+
+		for(channel& c : SFX_channels) {
+			c.allocate_channel(mixer, sound_tracks::sound_fx);
+		}
 
 		set_sound_volume(prefs::get().sound_volume());
 		set_UI_volume(prefs::get().ui_volume());
 		set_music_volume(prefs::get().music_volume());
 		set_bell_volume(prefs::get().bell_volume());
 
-		Mix_ChannelFinished(channel_finished_hook);
-
 		LOG_AUDIO << "Audio initialized.";
-
-		DBG_AUDIO << "Channel layout: " << n_of_channels << " channels (" << n_reserved_channels << " reserved)\n"
-		          << "    " << bell_channel << " - bell\n"
-		          << "    " << timer_channel << " - timer\n"
-		          << "    " << source_channel_start << ".." << source_channel_last << " - sound sources\n"
-		          << "    " << UI_sound_channel_start << ".." << UI_sound_channel_last << " - UI\n"
-		          << "    " << UI_sound_channel_last + 1 << ".." << n_of_channels - 1 << " - sound effects";
-
-		play_music();
 	}
 
 	return true;
@@ -492,26 +511,21 @@ bool init_sound()
 
 void close_sound()
 {
-	int frequency, channels;
-	uint16_t format;
+	if(mixer) {
+		MIX_StopAllTracks(mixer, 0);
+		channel_pool = {};
 
-	if(mix_ok) {
-		stop_bell();
-		stop_UI_sound();
-		stop_sound();
-		sound_cache.clear();
-		stop_music();
-		mix_ok = false;
+		MIX_DestroyMixer(mixer);
+		mixer = nullptr;
+	}
 
-		int numtimesopened = Mix_QuerySpec(&frequency, &format, &channels);
-		if(numtimesopened == 0) {
-			ERR_AUDIO << "Error closing audio device: " << Mix_GetError();
-		}
+	flush_cache();
 
-		while(numtimesopened) {
-			Mix_CloseAudio();
-			--numtimesopened;
-		}
+	// as per documentation, calling MIX_Init multiple times won't result in a failure
+	// MIX_Quit then needs to be called the same number of times to make it de-initialize
+	// so, make sure that always happens
+	while(mixer_init_counter-- > 0) {
+		MIX_Quit();
 	}
 
 	if(SDL_WasInit(SDL_INIT_AUDIO) != 0) {
@@ -521,95 +535,81 @@ void close_sound()
 	LOG_AUDIO << "Audio device released.";
 }
 
-void reset_sound()
-{
-	bool music = prefs::get().music_on();
-	bool sound = prefs::get().sound();
-	bool UI_sound = prefs::get().ui_sound_on();
-	bool bell = prefs::get().turn_bell();
-
-	if(music || sound || bell || UI_sound) {
-		sound::close_sound();
-		if(!sound::init_sound()) {
-			ERR_AUDIO << "Error initializing audio device: " << Mix_GetError();
-		}
-
-		if(!music) {
-			sound::stop_music();
-		}
-
-		if(!sound) {
-			sound::stop_sound();
-		}
-
-		if(!UI_sound) {
-			sound::stop_UI_sound();
-		}
-
-		if(!bell) {
-			sound::stop_bell();
-		}
-	}
-}
-
 void stop_music()
 {
-	if(mix_ok) {
-		Mix_FadeOutMusic(500);
-		Mix_HookMusicFinished([]() { unload_music = true; });
+	if(mixer) {
+		MIX_StopTag(mixer, sound_tracks::music, 500);
 	}
 }
 
 void stop_sound()
 {
-	if(mix_ok) {
-		Mix_HaltGroup(SOUND_SOURCES);
-		Mix_HaltGroup(SOUND_FX);
-
-		sound_cache.remove_if([](const sound_cache_chunk& c) {
-			return c.group == SOUND_SOURCES || c.group == SOUND_FX;
-		});
+	if(mixer) {
+		MIX_StopTag(mixer, sound_tracks::sound_source, 0);
+		MIX_StopTag(mixer, sound_tracks::sound_fx, 0);
 	}
 }
 
 /*
- * For the purpose of channel manipulation, we treat turn timer the same as bell
+ * For the purpose of track manipulation, we treat turn timer the same as bell
  */
 void stop_bell()
 {
-	if(mix_ok) {
-		Mix_HaltGroup(SOUND_BELL);
-		Mix_HaltGroup(SOUND_TIMER);
-
-		sound_cache.remove_if([](const sound_cache_chunk& c) {
-			return c.group == SOUND_BELL || c.group == SOUND_TIMER;
-		});
+	if(mixer) {
+		MIX_StopTag(mixer, sound_tracks::sound_bell, 0);
+		MIX_StopTag(mixer, sound_tracks::sound_timer, 0);
 	}
 }
 
 void stop_UI_sound()
 {
-	if(mix_ok) {
-		Mix_HaltGroup(SOUND_UI);
+	if(mixer) {
+		MIX_StopTag(mixer, sound_tracks::sound_ui, 0);
+	}
+}
 
-		sound_cache.remove_if([](const sound_cache_chunk& c) {
-			return c.group == SOUND_UI;
-		});
+void restart_music()
+{
+	if(mixer) {
+		MIX_ResumeTag(mixer, sound_tracks::music);
+	}
+}
+
+void restart_sound()
+{
+	if(mixer) {
+		MIX_ResumeTag(mixer, sound_tracks::sound_source);
+		MIX_ResumeTag(mixer, sound_tracks::sound_fx);
+	}
+}
+
+void restart_bell()
+{
+	if(mixer) {
+		MIX_ResumeTag(mixer, sound_tracks::sound_bell);
+		MIX_ResumeTag(mixer, sound_tracks::sound_timer);
+	}
+}
+
+void restart_UI_sound()
+{
+	if(mixer) {
+		MIX_ResumeTag(mixer, sound_tracks::sound_ui);
 	}
 }
 
 void play_music_once(const std::string& file)
 {
-	set_previous_track(current_track);
-	current_track = std::make_shared<music_track>(file);
-	current_track->set_play_once(true);
-	current_track_index = current_track_list.size();
-	play_music();
+	if(auto track = sound::music_track::create(file)) {
+		set_current_track(std::move(track));
+		current_track->set_play_once(true);
+		play_music();
+	}
 }
 
 void empty_playlist()
 {
-	current_track_list.clear();
+	playlist.clear();
 }
 
 void play_music()
@@ -618,30 +618,30 @@ void play_music()
 		return;
 	}
 
-	music_start_time = 1; // immediate (same as effect as SDL_GetTicks())
+	music_start_time = std::chrono::steady_clock::now(); // immediate
 	want_new_music = true;
 	no_fading = false;
-	fadingout_time = previous_track != nullptr ? previous_track->ms_after() : 0;
+	fade_out_time = previous_track != nullptr ? previous_track->ms_after() : 0ms;
 }
 
 void play_track(unsigned int i)
 {
-	set_previous_track(current_track);
-	if(i >= current_track_list.size()) {
-		current_track = choose_track();
+	if(i >= playlist.size()) {
+		set_current_track(choose_track());
 	} else {
-		current_track_index = i;
-		current_track = current_track_list[i];
+		set_current_track(playlist[i]);
 	}
 	play_music();
 }
 
-static void play_new_music()
+namespace
 {
-	music_start_time = 0; // reset status: no start time
+void play_new_music()
+{
+	music_start_time.reset(); // reset status: no start time
 	want_new_music = true;
 
-	if(!prefs::get().music_on() || !mix_ok || !current_track || !current_track->valid()) {
+	if(!prefs::get().music_on() || !mixer || !current_track) {
 		return;
 	}
 
@@ -650,26 +650,10 @@ static void play_new_music()
 		filename = localized.value();
 	}
 
-	auto itor = music_cache.find(filename);
-	if(itor == music_cache.end()) {
-		LOG_AUDIO << "attempting to insert track '" << filename << "' into cache";
-
-		filesystem::rwops_ptr rwops = filesystem::make_read_RWops(filename);
-		// SDL takes ownership of rwops
-		const std::shared_ptr<Mix_Music> music(Mix_LoadMUSType_RW(rwops.release(), MUS_NONE, true), &Mix_FreeMusic);
-
-		if(music == nullptr) {
-			ERR_AUDIO << "Could not load music file '" << filename << "': " << Mix_GetError();
-			return;
-		}
-
-		itor = music_cache.emplace(filename, music).first;
-	}
-
 	LOG_AUDIO << "Playing track '" << filename << "'";
-	int fading_time = current_track->ms_before();
+	auto fading_time = current_track->ms_before();
 	if(no_fading) {
-		fading_time = 0;
+		fading_time = 0ms;
 	}
 
 	// Halt any existing music.
@@ -677,141 +661,115 @@ static void play_new_music()
 	// Do not remove this without ensuring that it does not block.
 	// If you don't want it to halt the music, ensure that fades are completed
 	// before attempting to play new music.
-	Mix_HaltMusic();
+	MIX_StopTrack(music_channels[0], 0);
+
+	MIX_Audio* music = music_cache.get_or_insert(mixer, filename);
+	MIX_SetTrackAudio(music_channels[0], music);
 
 	// Fade in the new music
-	const int res = Mix_FadeInMusic(itor->second.get(), 1, fading_time);
-	if(res < 0) {
-		ERR_AUDIO << "Could not play music: " << Mix_GetError() << " " << filename << " ";
+	sdl3_properties props;
+	SDL_SetNumberProperty(props, MIX_PROP_PLAY_FADE_IN_MILLISECONDS_NUMBER, fading_time.count());
+
+	if(!MIX_PlayTrack(music_channels[0], props)) {
+		ERR_AUDIO << "Could not play music: " << SDL_GetError() << " " << filename << " ";
 	}
 
 	want_new_music = false;
 }
 
-void play_music_repeatedly(const std::string& id)
+MIX_Track* get_positional_channel(unsigned soundsource_id)
 {
-	// Can happen if scenario doesn't specify.
-	if(id.empty()) {
-		return;
-	}
-
-	current_track_list.clear();
-	current_track_list.emplace_back(new music_track(id));
-
-	std::shared_ptr<music_track> last_track = current_track;
-	current_track = current_track_list.back();
-	current_track_index = 0;
-
-	// If we're already playing it, don't interrupt.
-	if(!last_track || !current_track || *last_track != *current_track) {
-		play_music();
-	}
-
-	last_track.reset();
+	std::scoped_lock lock{soundsource_map_mutex};
+	const auto it = soundsource_map.find(soundsource_id);
+	return it == soundsource_map.end() ? nullptr : it->second;
 }
+
+} // namespace
 
 void play_music_config(const config& music_node, bool allow_interrupt_current_track, int i)
 {
 	//
 	// FIXME: there is a memory leak somewhere in this function, seemingly related to the shared_ptrs
-	// stored in current_track_list.
+	// stored in playlist.
 	//
 	// vultraz 5/8/2017
 	//
 
-	music_track track(music_node);
-
-	if(!track.valid() && !track.id().empty()) {
-		ERR_AUDIO << "cannot open track '" << track.id() << "'; disabled in this playlist.";
+	auto track = sound::music_track::create(music_node);
+	if(!track) {
+		ERR_AUDIO << "cannot open track; disabled in this playlist.";
+		return;
 	}
 
 	// If they say play once, we don't alter playlist.
-	if(track.play_once()) {
-		set_previous_track(current_track);
-		current_track = std::make_shared<music_track>(track);
-		current_track_index = current_track_list.size();
+	if(track->play_once()) {
+		set_current_track(std::move(track));
 		play_music();
 		return;
 	}
 
 	// Clear play list unless they specify append.
-	if(!track.append()) {
-		current_track_list.clear();
+	if(!track->append()) {
+		playlist.clear();
 	}
 
-	if(!track.valid()) {
-		return;
-	}
-
-	auto iter = find_track(track);
 	// Avoid 2 tracks with the same name, since that can cause an infinite loop
 	// in choose_track(), 2 tracks with the same name will always return the
 	// current track and track_ok() doesn't allow that.
-	if(iter == current_track_list.end()) {
-		if(i < 0 || static_cast<std::size_t>(i) >= current_track_list.size()) {
-			current_track_list.emplace_back(new music_track(track));
-			iter = current_track_list.end() - 1;
-		} else {
-			iter = current_track_list.emplace(current_track_list.begin() + 1, new music_track(track));
-			if(current_track_index >= static_cast<std::size_t>(i)) {
-				current_track_index++;
-			}
-		}
+	if(find_track(*track) == playlist.end()) {
+		auto insert_at = (i >= 0 && static_cast<std::size_t>(i) < playlist.size())
+			? playlist.begin() + i
+			: playlist.end();
+
+		// Copy the track pointer so our local variable remains non-null.
+		playlist.insert(insert_at, track);
 	} else {
-		ERR_AUDIO << "tried to add duplicate track '" << track.file_path() << "'";
+		ERR_AUDIO << "tried to add duplicate track '" << track->file_path() << "'";
 	}
 
 	// They can tell us to start playing this list immediately.
-	if(track.immediate()) {
-		set_previous_track(current_track);
-		current_track = *iter;
-		current_track_index = iter - current_track_list.begin();
+	if(track->immediate()) {
+		set_current_track(std::move(track));
 		play_music();
-	} else if(!track.append() && !allow_interrupt_current_track && current_track) {
+	} else if(!track->append() && !allow_interrupt_current_track && current_track) {
 		// Make sure the current track will finish first
 		current_track->set_play_once(true);
 	}
 }
 
-void music_thinker::process(events::pump_info& info)
+void music_thinker::process()
 {
-	if(Mix_FadingMusic() != MIX_NO_FADING) {
+	if(MIX_GetTrackFadeFrames(music_channels[0]) != 0) {
 		// Do not block everything while fading.
 		return;
 	}
 
 	if(prefs::get().music_on()) {
-		if(!music_start_time && !current_track_list.empty() && !Mix_PlayingMusic()) {
+		// TODO: rethink the music_thinker design, especially the use of fade_out_time
+		auto now = std::chrono::steady_clock::now();
+
+		bool is_playing = MIX_TrackPlaying(music_channels[0]);
+		bool is_paused = MIX_TrackPaused(music_channels[0]);
+		if(!music_start_time && !playlist.empty() && !is_playing && !is_paused) {
 			// Pick next track, add ending time to its start time.
-			set_previous_track(current_track);
-			current_track = choose_track();
-			music_start_time = info.ticks();
+			set_current_track(choose_track());
+			music_start_time = now;
 			no_fading = true;
-			fadingout_time = 0;
+			fade_out_time = 0ms;
 		}
 
-		if(music_start_time && info.ticks(&music_refresh, music_refresh_rate) >= music_start_time - fadingout_time) {
-			want_new_music = true;
+		if(music_start_time && music_refresh_rate.poll()) {
+			want_new_music = now >= *music_start_time - fade_out_time;
 		}
 
 		if(want_new_music) {
-			if(Mix_PlayingMusic()) {
-				Mix_FadeOutMusic(fadingout_time);
+			if(MIX_TrackPlaying(music_channels[0])) {
+				MIX_StopTrack(music_channels[0], MIX_TrackMSToFrames(music_channels[0], fade_out_time.count()));
 				return;
 			}
 
-			unload_music = false;
 			play_new_music();
 		}
-	}
-
-	if(unload_music) {
-		// The custom shared_ptr deleter (Mix_FreeMusic) will handle the freeing of each track.
-		music_cache.clear();
-
-		Mix_HookMusicFinished(nullptr);
-
-		unload_music = false;
 	}
 }
 
@@ -824,11 +782,13 @@ music_muter::music_muter()
 void music_muter::handle_window_event(const SDL_Event& event)
 {
 	if(prefs::get().stop_music_in_background() && prefs::get().music_on()) {
-		if(event.window.event == SDL_WINDOWEVENT_FOCUS_GAINED) {
-			Mix_ResumeMusic();
-		} else if(event.window.event == SDL_WINDOWEVENT_FOCUS_LOST) {
-			if(Mix_PlayingMusic()) {
-				Mix_PauseMusic();
+		if(event.type == SDL_EVENT_WINDOW_FOCUS_GAINED) {
+			MIX_ResumeTrack(music_channels[0]);
+			DBG_AUDIO << "resuming music";
+		} else if(event.type == SDL_EVENT_WINDOW_FOCUS_LOST) {
+			if(MIX_TrackPlaying(music_channels[0])) {
+				MIX_PauseTrack(music_channels[0]);
+				DBG_AUDIO << "pausing music";
 			}
 		}
 	}
@@ -845,7 +805,7 @@ void commit_music_changes()
 		}
 
 		// If current track no longer on playlist, change it.
-		for(auto m : current_track_list) {
+		for(auto m : playlist) {
 			if(*current_track == *m) {
 				return;
 			}
@@ -853,13 +813,12 @@ void commit_music_changes()
 	}
 
 	// Victory empties playlist: if next scenario doesn't specify one...
-	if(current_track_list.empty()) {
+	if(playlist.empty()) {
 		return;
 	}
 
 	// FIXME: we don't pause ms_before on this first track.  Should we?
-	set_previous_track(current_track);
-	current_track = choose_track();
+	set_current_track(choose_track());
 	play_music();
 }
 
@@ -867,182 +826,168 @@ void write_music_play_list(config& snapshot)
 {
 	// First entry clears playlist, others append to it.
 	bool append = false;
-	for(auto m : current_track_list) {
+	for(auto m : playlist) {
 		m->write(snapshot, append);
 		append = true;
 	}
 }
 
-void reposition_sound(int id, unsigned int distance)
+void reposition_sound(unsigned id, unsigned int distance)
 {
-	audio_lock lock;
-	for(unsigned ch = 0; ch < channel_ids.size(); ++ch) {
-		if(channel_ids[ch] != id) {
-			continue;
-		}
-
-		if(distance >= DISTANCE_SILENT) {
-			Mix_HaltChannel(ch);
+	if(MIX_Track* track = get_positional_channel(id)) {
+		if(distance == distance_silent) {
+			MIX_StopTrack(track, 0);
 		} else {
-			Mix_SetDistance(ch, distance);
+			MIX_Point3D pos;
+			pos.x = 0;
+			pos.y = distance;
+			pos.z = 0;
+			MIX_SetTrack3DPosition(track, &pos);
 		}
 	}
 }
 
 bool is_sound_playing(int id)
 {
-	audio_lock lock;
-	return std::find(channel_ids.begin(), channel_ids.end(), id) != channel_ids.end();
+	MIX_Track* track = get_positional_channel(id);
+	return track && MIX_TrackPlaying(track);
 }
 
-void stop_sound(int id)
+void stop_sound(unsigned id)
 {
-	reposition_sound(id, DISTANCE_SILENT);
+	reposition_sound(id, distance_silent);
 }
 
-struct chunk_load_exception
+namespace
 {
-};
-
-static Mix_Chunk* load_chunk(const std::string& file, channel_group group)
+MIX_Track* find_free_channel(sound_tracks::type group)
 {
-	sound_cache_iterator it_bgn, it_end;
-	sound_cache_iterator it;
-
-	sound_cache_chunk temp_chunk(file); // search the sound cache on this key
-	it_bgn = sound_cache.begin();
-	it_end = sound_cache.end();
-	it = std::find(it_bgn, it_end, temp_chunk);
-
-	if(it != it_end) {
-		if(it->group != group) {
-			// cached item has been used in multiple sound groups
-			it->group = NULL_CHANNEL;
-		}
-
-		// splice the most recently used chunk to the front of the cache
-		sound_cache.splice(it_bgn, sound_cache, it);
-	} else {
-		// remove the least recently used chunk from cache if it's full
-		bool cache_full = (sound_cache.size() == max_cached_chunks);
-		while(cache_full && it != it_bgn) {
-			// make sure this chunk is not being played before freeing it
-			std::vector<Mix_Chunk*>::iterator ch_end = channel_chunks.end();
-			if(std::find(channel_chunks.begin(), ch_end, (--it)->get_data()) == ch_end) {
-				sound_cache.erase(it);
-				cache_full = false;
+	const auto search = [](const auto& span) -> MIX_Track* {
+		for(channel& c : span) {
+			if(!MIX_TrackPlaying(c)) {
+				return c;
 			}
 		}
 
-		if(cache_full) {
-			LOG_AUDIO << "Maximum sound cache size reached and all are busy, skipping.";
-			throw chunk_load_exception();
-		}
+		return nullptr;
+	};
 
-		temp_chunk.group = group;
-		const auto filename = filesystem::get_binary_file_location("sounds", file);
-		const auto localized = filesystem::get_localized_path(filename.value_or(""));
-
-		if(filename) {
-			filesystem::rwops_ptr rwops = filesystem::make_read_RWops(localized.value_or(filename.value()));
-			temp_chunk.set_data(Mix_LoadWAV_RW(rwops.release(), true)); // SDL takes ownership of rwops
-		} else {
-			ERR_AUDIO << "Could not load sound file '" << file << "'.";
-			throw chunk_load_exception();
-		}
-
-		if(temp_chunk.get_data() == nullptr) {
-			ERR_AUDIO << "Could not load sound file '" << filename.value() << "': " << Mix_GetError();
-			throw chunk_load_exception();
-		}
-
-		sound_cache.push_front(temp_chunk);
+	switch(group) {
+	case sound_tracks::type::music:
+		return search(music_channels);
+	case sound_tracks::type::sound_bell:
+		return search(bell_channels);
+	case sound_tracks::type::sound_timer:
+		return search(timer_channels);
+	case sound_tracks::type::sound_source:
+		return search(positional_channels);
+	case sound_tracks::type::sound_ui:
+		return search(UI_channels);
+	case sound_tracks::type::sound_fx:
+		return search(SFX_channels);
+	default:
+		return nullptr;
 	}
-
-	return sound_cache.begin()->get_data();
 }
 
-static void play_sound_internal(const std::string& files,
-		channel_group group,
+void play_sound_internal(const std::string& files,
+		sound_tracks::type group,
 		unsigned int repeats = 0,
 		unsigned int distance = 0,
-		int id = -1,
-		int loop_ticks = 0,
-		int fadein_ticks = 0)
+		unsigned int soundsource_id = UINT_MAX,
+		const std::chrono::milliseconds& loop_ticks = 0ms,
+		const std::chrono::milliseconds& fadein_ticks = 0ms)
 {
-	if(files.empty() || distance >= DISTANCE_SILENT || !mix_ok) {
+	if(files.empty() || !mixer) {
 		return;
 	}
 
-	audio_lock lock;
-
-	// find a free channel in the desired group
-	int channel = Mix_GroupAvailable(group);
-	if(channel == -1) {
-		LOG_AUDIO << "All channels dedicated to sound group(" << group << ") are busy, skipping.";
-		return;
-	}
-
-	Mix_Chunk* chunk;
-	std::string file = pick_one(files);
-
-	try {
-		chunk = load_chunk(file, group);
-		assert(chunk);
-	} catch(const chunk_load_exception&) {
-		return;
-	}
-
-	/*
-	 * This check prevents SDL_Mixer from blowing up on Windows when UI sound is played
-	 * in response to toggling the checkbox which disables sound.
-	 */
-	if(group != SOUND_UI) {
-		Mix_SetDistance(channel, distance);
-	}
-
-	int res;
-	if(loop_ticks > 0) {
-		if(fadein_ticks > 0) {
-			res = Mix_FadeInChannelTimed(channel, chunk, -1, fadein_ticks, loop_ticks);
+	if(group == sound_tracks::type::sound_source) {
+		if(soundsource_id != UINT_MAX) {
+			if(is_sound_playing(soundsource_id)) {
+				return;
+			}
 		} else {
-			res = Mix_PlayChannel(channel, chunk, -1);
+			return;
 		}
+	}
 
-		if(res >= 0) {
-			Mix_ExpireChannel(channel, loop_ticks);
+	// find a free track in the desired group
+	MIX_Track* free_channel = find_free_channel(group);
+	if(!free_channel) {
+		LOG_AUDIO << "All tracks dedicated to sound group(" << sound_tracks::get_string(group) << ") are busy, skipping.";
+		return;
+	}
+
+	std::string file = pick_one(files);
+	const auto filename = filesystem::get_binary_file_location("sounds", file);
+	if(!filename) {
+		ERR_AUDIO << "Could not locate sound file '" << file << "'.";
+		return;
+	}
+	const auto localized = filesystem::get_localized_path(filename.value_or(""));
+	std::string real_path = localized.value_or(filename.value());
+
+	MIX_Point3D pos;
+	pos.x = 0;
+	pos.y = distance;
+	pos.z = 0;
+	MIX_SetTrack3DPosition(free_channel, &pos);
+
+	MIX_Audio* sound = sound_cache.get_or_insert(mixer, real_path);
+	MIX_SetTrackAudio(free_channel, sound);
+
+	sdl3_properties props;
+	if(loop_ticks > 0ms) {
+		SDL_SetNumberProperty(props, MIX_PROP_PLAY_LOOPS_NUMBER, -1);
+		if(fadein_ticks > 0ms) {
+			SDL_SetNumberProperty(props, MIX_PROP_PLAY_FADE_IN_MILLISECONDS_NUMBER, fadein_ticks.count());
+			SDL_SetNumberProperty(props, MIX_PROP_PLAY_MAX_MILLISECONDS_NUMBER, loop_ticks.count());
 		}
 	} else {
-		if(fadein_ticks > 0) {
-			res = Mix_FadeInChannel(channel, chunk, repeats, fadein_ticks);
+		if(fadein_ticks > 0ms) {
+			SDL_SetNumberProperty(props, MIX_PROP_PLAY_FADE_IN_MILLISECONDS_NUMBER, fadein_ticks.count());
 		} else {
-			res = Mix_PlayChannel(channel, chunk, repeats);
+			SDL_SetNumberProperty(props, MIX_PROP_PLAY_LOOPS_NUMBER, repeats);
 		}
 	}
 
-	if(res < 0) {
-		ERR_AUDIO << "error playing sound effect: " << Mix_GetError();
-		// still keep it in the sound cache, in case we want to try again later
+	if(!MIX_PlayTrack(free_channel, props)) {
+		ERR_AUDIO << "error playing sound effect " << real_path << " : " << SDL_GetError();
 		return;
+	} else if(group == sound_tracks::type::sound_source) {
+		// first->first since emplace returns an iterator to a pair (what we actually want) and a boolean
+		// const_cast since the callback signature only accepts void*, not const void*
+		std::scoped_lock lock(soundsource_map_mutex);
+		unsigned int* key = const_cast<unsigned int*>(&(soundsource_map.emplace(soundsource_id, free_channel).first->first));
+		DBG_AUDIO << "adding callback for soundsource id " << *key;
+		MIX_SetTrackStoppedCallback(free_channel, [](void* userdata, MIX_Track*){
+			std::scoped_lock lock(soundsource_map_mutex);
+			DBG_AUDIO << "in callback to erase soundsource mapping for id " << *static_cast<unsigned int*>(userdata);
+			soundsource_map.erase(*static_cast<unsigned int*>(userdata));
+		}, key);
 	}
-
-	channel_ids[channel] = id;
-
-	// reserve the channel's chunk from being freed, since it is playing
-	channel_chunks[res] = chunk;
 }
 
-void play_sound(const std::string& files, channel_group group, unsigned int repeats)
+/** Clamp gain value to a sensible (albeit arbitrary) range. */
+volume clamp_gain(volume value)
+{
+	return std::clamp(value, sound::silence, sound::max_volume);
+}
+
+} // namespace
+
+void play_sound(const std::string& files, sound_tracks::type group, unsigned int repeats)
 {
 	if(prefs::get().sound()) {
-		play_sound_internal(files, group, repeats);
+		sound::play_sound_internal(files, group, repeats);
 	}
 }
 
-void play_sound_positioned(const std::string& files, int id, int repeats, unsigned int distance)
+void play_sound_positioned(const std::string& files, int repeats, unsigned int distance, unsigned int id)
 {
 	if(prefs::get().sound()) {
-		play_sound_internal(files, SOUND_SOURCES, repeats, distance, id);
+		sound::play_sound_internal(files, sound_tracks::type::sound_source, repeats, distance, id);
 	}
 }
 
@@ -1050,15 +995,15 @@ void play_sound_positioned(const std::string& files, int id, int repeats, unsign
 void play_bell(const std::string& files)
 {
 	if(prefs::get().turn_bell()) {
-		play_sound_internal(files, SOUND_BELL);
+		sound::play_sound_internal(files, sound_tracks::type::sound_bell);
 	}
 }
 
 // Play timer with separate volume setting
-void play_timer(const std::string& files, int loop_ticks, int fadein_ticks)
+void play_timer(const std::string& files, const std::chrono::milliseconds& loop_ticks, const std::chrono::milliseconds& fadein_ticks)
 {
 	if(prefs::get().sound()) {
-		play_sound_internal(files, SOUND_TIMER, 0, 0, -1, loop_ticks, fadein_ticks);
+		sound::play_sound_internal(files, sound_tracks::type::sound_timer, 0, distance_none, UINT_MAX, loop_ticks, fadein_ticks);
 	}
 }
 
@@ -1066,82 +1011,70 @@ void play_timer(const std::string& files, int loop_ticks, int fadein_ticks)
 void play_UI_sound(const std::string& files)
 {
 	if(prefs::get().ui_sound_on()) {
-		play_sound_internal(files, SOUND_UI);
+		sound::play_sound_internal(files, sound_tracks::type::sound_ui);
 	}
 }
 
-int get_music_volume()
+volume get_music_volume()
 {
-	if(mix_ok) {
-		return Mix_VolumeMusic(-1);
+	if(mixer) {
+		return volume{MIX_GetTrackGain(sound::music_channels[0])};
 	}
 
-	return 0;
+	return sound::silence;
 }
 
-void set_music_volume(int vol)
+void set_music_volume(volume vol)
 {
-	if(mix_ok && vol >= 0) {
-		if(vol > MIX_MAX_VOLUME) {
-			vol = MIX_MAX_VOLUME;
-		}
-
-		Mix_VolumeMusic(vol);
+	if(mixer) {
+		MIX_SetTagGain(mixer, sound_tracks::music, clamp_gain(vol));
 	}
 }
 
-int get_sound_volume()
+volume get_sound_volume()
 {
-	if(mix_ok) {
-		// Since set_sound_volume sets all main channels to the same, just return the volume of any main channel
-		return Mix_Volume(source_channel_start, -1);
+	if(mixer) {
+		// Since set_sound_volume sets all main tracks to the same, just return the volume of any main track
+		return volume{MIX_GetTrackGain(sound::positional_channels[0])};
 	}
-	return 0;
+
+	return sound::silence;
 }
 
-void set_sound_volume(int vol)
+void set_sound_volume(volume vol)
 {
-	if(mix_ok && vol >= 0) {
-		if(vol > MIX_MAX_VOLUME) {
-			vol = MIX_MAX_VOLUME;
-		}
+	if(mixer) {
+		vol = clamp_gain(vol);
 
-		// Bell, timer and UI have separate channels which we can't set up from this
-		for(unsigned i = 0; i < n_of_channels; ++i) {
-			if(!(i >= UI_sound_channel_start && i <= UI_sound_channel_last) && i != bell_channel
-					&& i != timer_channel) {
-				Mix_Volume(i, vol);
-			}
-		}
+		MIX_SetTagGain(mixer, sound_tracks::sound_source, vol);
+		MIX_SetTagGain(mixer, sound_tracks::sound_fx, vol);
 	}
 }
 
 /*
  * For the purpose of volume setting, we treat turn timer the same as bell
  */
-void set_bell_volume(int vol)
+void set_bell_volume(volume vol)
 {
-	if(mix_ok && vol >= 0) {
-		if(vol > MIX_MAX_VOLUME) {
-			vol = MIX_MAX_VOLUME;
-		}
+	if(mixer) {
+		vol = clamp_gain(vol);
 
-		Mix_Volume(bell_channel, vol);
-		Mix_Volume(timer_channel, vol);
+		MIX_SetTagGain(mixer, sound_tracks::sound_bell, vol);
+		MIX_SetTagGain(mixer, sound_tracks::sound_timer, vol);
 	}
 }
 
-void set_UI_volume(int vol)
+void set_UI_volume(volume vol)
 {
-	if(mix_ok && vol >= 0) {
-		if(vol > MIX_MAX_VOLUME) {
-			vol = MIX_MAX_VOLUME;
-		}
-
-		for(unsigned i = UI_sound_channel_start; i <= UI_sound_channel_last; ++i) {
-			Mix_Volume(i, vol);
-		}
+	if(mixer) {
+		MIX_SetTagGain(mixer, sound_tracks::sound_ui, clamp_gain(vol));
 	}
+}
+
+void flush_cache()
+{
+	music_cache.clear();
+	sound_cache.clear();
 }
 
 } // end namespace sound

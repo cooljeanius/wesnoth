@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2008 - 2024
+	Copyright (C) 2008 - 2025
 	by Iris Morelle <shadowm2006@gmail.com>
 	Copyright (C) 2003 - 2008 by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
@@ -50,19 +50,35 @@ static lg::log_domain log_addons_client("addons-client");
 
 namespace {
 
+std::string format_remote_disconnect_message(const network_asio::error& e)
+{
+	std::string message = _("Remote host disconnected.");
+	const std::string details = e.what();
+
+	if(details.empty()) {
+		return message;
+	}
+
+	message += "\n\n";
+	message += _("Raw network error:");
+	message += "\n";
+	message += details;
+	return message;
+}
+
 bool get_addons_list(addons_client& client, addons_list& list)
 {
 	list.clear();
 
 	config cfg;
-	client.request_addons_list(cfg);
+	client.request_addons_list(cfg, prefs::get().addon_icons());
 
 	read_addons_list(cfg, list);
 
 	return true;
 }
 
-bool addons_manager_ui(const std::string& remote_address)
+bool addons_manager_ui(const std::string& remote_address, const utils::optional<ADDON_TYPE> initial_type_filter)
 {
 	bool need_wml_cache_refresh = false;
 
@@ -72,7 +88,7 @@ bool addons_manager_ui(const std::string& remote_address)
 		addons_client client(remote_address);
 		client.connect();
 
-		gui2::dialogs::addon_manager dlg(client);
+		gui2::dialogs::addon_manager dlg(client, initial_type_filter);
 		dlg.show();
 
 		need_wml_cache_refresh = dlg.get_need_wml_cache_refresh();
@@ -81,7 +97,7 @@ bool addons_manager_ui(const std::string& remote_address)
 		gui2::show_error_message(_("Network communication error."));
 	} catch(const network_asio::error& e) {
 		ERR_NET << "network_asio::error thrown during transaction with add-on server; \""<< e.what() << "\"";
-		gui2::show_error_message(_("Remote host disconnected."));
+		gui2::show_error_message(format_remote_disconnect_message(e));
 	} catch(const filesystem::io_exception& e) {
 		ERR_FS << "filesystem::io_exception thrown while installing an addon; \"" << e.what() << "\"";
 		gui2::show_error_message(_("A problem occurred when trying to create the files necessary to install this add-on."));
@@ -225,7 +241,7 @@ bool uninstall_local_addons()
 
 } // end anonymous namespace
 
-bool manage_addons()
+bool manage_addons(const utils::optional<ADDON_TYPE> initial_type_filter)
 {
 	static const int addon_download  = 0;
 	// NOTE: the following two values are also known by WML, so don't change them.
@@ -244,7 +260,7 @@ bool manage_addons()
 
 	switch(res) {
 		case addon_download:
-			return addons_manager_ui(host_name);
+			return addons_manager_ui(host_name, initial_type_filter);
 		case addon_uninstall:
 			return uninstall_local_addons();
 		default:
@@ -287,9 +303,7 @@ bool ad_hoc_addon_fetch_session(const std::vector<std::string>& addon_ids)
 				// if _info.cfg exists, compare the local vs remote add-on versions to determine whether a download is needed
 				if(filesystem::file_exists(info_cfg)) {
 					game_config::config_cache& cache = game_config::config_cache::instance();
-					config info;
-					cache.get_config(info_cfg, info);
-					version_info installed_addon_version(info.child_or_empty("info")["version"]);
+					version_info installed_addon_version(cache.get_config(info_cfg).child_or_empty("info")["version"]);
 
 					// if the installed version is outdated, download the most recent version from the add-ons server
 					if(installed_addon_version >= addon.current_version) {
@@ -322,7 +336,7 @@ bool ad_hoc_addon_fetch_session(const std::vector<std::string>& addon_ids)
 		gui2::show_error_message(_("Network communication error."));
 	} catch(const network_asio::error& e) {
 		ERR_NET << "network_asio::error thrown during transaction with add-on server; \""<< e.what() << "\"";
-		gui2::show_error_message(_("Remote host disconnected."));
+		gui2::show_error_message(format_remote_disconnect_message(e));
 	} catch(const filesystem::io_exception& e) {
 		ERR_FS << "io_exception thrown while installing an addon; \"" << e.what() << "\"";
 		gui2::show_error_message(_("A problem occurred when trying to create the files necessary to install this add-on."));

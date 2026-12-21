@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2003 - 2024
+	Copyright (C) 2003 - 2025
 	by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -69,7 +69,16 @@ public:
 	/** Gets an event handler by ID */
 	const handler_ptr get_event_handler_by_id(const std::string& id);
 
-	void add_events(const config::const_child_itors& cfgs, game_lua_kernel& lk, const std::string& type = std::string());
+	/**
+	 * Registers a batch of [event] tags found elsewhere in WML.
+	 *
+	 * @param cfgs   The [event] tag to register.
+	 * @param lk     The Lua kernel used to store the events.
+	 * @param type   The unit type the event is from. Used to prevent duplication
+	 * @param origin A human-readable description of where cfgs came from, used only for the
+	 *               warning logged when type is empty and an [event] here has no id=.
+	 */
+	void add_events(const config::const_child_itors& cfgs, game_lua_kernel& lk, const std::string& type, const std::string& origin);
 
 	// Normally non-serializable events are skipped when serializing (with a warning).
 	// If include_nonserializable is true, the game attempts to serialize them anyway.
@@ -77,7 +86,7 @@ public:
 	void write_events(config& cfg, bool include_nonserializable=false) const;
 
 	using event_func_t = std::function<void(game_events::manager&, handler_ptr&)>;
-	void execute_on_events(const std::string& event_id, event_func_t func);
+	void execute_on_events(const std::string& event_id, const event_func_t& func);
 
 	bool is_event_running() const;
 

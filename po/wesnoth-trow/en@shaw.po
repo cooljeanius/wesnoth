@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: en@shaw\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2024-05-26 20:07 UTC\n"
+"POT-Creation-Date: 2026-06-23 03:16 UTC\n"
 "PO-Revision-Date: 2009-10-13 02:35-0400\n"
 "Last-Translator: Arc Riley <arcriley@ubuntu.com>\n"
 "Language-Team: Shavian English <ubuntu-l10n-en-shaw@lists.launchpad.net>\n"
@@ -68,9 +68,15 @@ msgstr "𐑤𐑹𐑛"
 
 #. [campaign]: id=The_Rise_of_Wesnoth
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:24
+#, fuzzy
+#| msgid ""
+#| "Lead Prince Haldric through the destruction of the Green Isle and across "
+#| "the Ocean to establish the very kingdom of Wesnoth itself. The "
+#| "confrontation with Lich-Lord Jevyan awaits...\n"
+#| "\n"
 msgid ""
 "Lead Prince Haldric through the destruction of the Green Isle and across the "
-"Ocean to establish the very kingdom of Wesnoth itself. The confrontation "
+"Ocean to establish the very Kingdom of Wesnoth itself. The confrontation "
 "with Lich-Lord Jevyan awaits...\n"
 "\n"
 msgstr ""
@@ -229,7 +235,7 @@ msgstr "𐑓𐑹 𐑞𐑦𐑕 𐑦𐑟 𐑞 𐑕𐑑𐑹𐑦 𐑝 ·𐑣𐑭𐑤
 #. [side]: type=Noble Commander, id=Prince Haldric
 #. [side]: id=Prince Haldric, type=Noble Commander
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:77
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:27
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:28
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:21
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:34
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:34
@@ -253,7 +259,7 @@ msgstr "𐑓𐑹 𐑞𐑦𐑕 𐑦𐑟 𐑞 𐑕𐑑𐑹𐑦 𐑝 ·𐑣𐑭𐑤
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/19_The_Vanguard.cfg:23
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:23
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/21_The_Plan.cfg:21
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:24
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:26
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:21
 msgid "Prince Haldric"
 msgstr "𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒"
@@ -265,34 +271,34 @@ msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒"
 
 #. [side]: type=Wesfolk Outcast, gender=female, id=Wesfolk Leader
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:96
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:44
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:45
 msgid "Wesfolk Leader"
 msgstr "·𐑢𐑧𐑕𐑓𐑴𐑒 𐑤𐑰𐑛𐑻"
 
 #. [side]: type=Wesfolk Outcast, gender=female, id=Wesfolk Leader
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:103
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:59
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:60
 msgid "Wesfolk"
 msgstr "·𐑢𐑧𐑕𐑓𐑴𐑒"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:117
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:116
 msgid "King Eldaric IV"
 msgstr "·𐑒𐑦𐑙 ·𐑧𐑤𐑛𐑺𐑦𐑒 𐑞 ·𐑓𐑹𐑞"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:122
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:162
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:121
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:163
 msgid "Defeat the Wesfolk Leader"
 msgstr "𐑛𐑦𐑓𐑰𐑑 𐑞 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑤𐑰𐑛𐑻"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:126
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:166
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:125
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:167
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:113
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:159
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:150
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:178
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:177
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/06_Temple_in_the_Deep.cfg:110
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:428
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:199
@@ -304,20 +310,20 @@ msgstr "𐑛𐑦𐑓𐑰𐑑 𐑞 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑤𐑰𐑛𐑻"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:234
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:112
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17c_Troll_Hole.cfg:250
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:308
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:307
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/19_The_Vanguard.cfg:190
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:178
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:265
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:266
 msgid "Death of Prince Haldric"
 msgstr "𐑛𐑧𐑔 𐑝 𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:130
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:129
 msgid "Death of King Eldaric"
 msgstr "𐑛𐑧𐑔 𐑝 ·𐑒𐑦𐑙 ·𐑧𐑤𐑛𐑺𐑦𐑒"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:147
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:146
 #, fuzzy
 #| msgid ""
 #| "The trouble seems to have finally reached to the heart of the Isle, to "
@@ -330,7 +336,7 @@ msgstr ""
 "·𐑧𐑤𐑛𐑺𐑦𐑒 𐑞 ·𐑓𐑹𐑞."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:152
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:151
 #, fuzzy
 #| msgid ""
 #| "It looks like a Wesfolk rabble have seized the Northern Keep! Prepare for "
@@ -342,14 +348,14 @@ msgstr ""
 "𐑦𐑑 𐑤𐑫𐑒𐑕 𐑤𐑲𐑒 𐑩 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑮𐑨𐑚𐑩𐑤 𐑣𐑨𐑝 𐑕𐑰𐑟𐑛 𐑞 𐑯𐑹𐑞𐑼𐑯 𐑒𐑰𐑐! 𐑐𐑮𐑰𐑐𐑺 𐑓𐑹 𐑚𐑨𐑑𐑩𐑤, ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:156
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:155
 #, fuzzy
 #| msgid "Father, I am of age now. May I lead our forces in battle?"
 msgid "Father, I am of age now. May I lead our forces into battle?"
 msgstr "𐑓𐑭𐑞𐑼, 𐑲 𐑨𐑥 𐑝 𐑱𐑡 𐑯𐑬. 𐑥𐑱 𐑲 𐑤𐑰𐑛 𐑬𐑼 𐑓𐑹𐑕𐑩𐑟 𐑦𐑯 𐑚𐑨𐑑𐑩𐑤?"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:160
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:159
 #, fuzzy
 #| msgid ""
 #| "You’re showing initiative, son! I’m proud of you! Yes, you may lead our "
@@ -365,7 +371,7 @@ msgstr ""
 "𐑔𐑦𐑙𐑒."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:165
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:163
 #, fuzzy
 msgid ""
 "They’re Wesfolk, reavers and thieves by nature; rare is the summer they do "
@@ -375,7 +381,7 @@ msgstr ""
 "𐑥𐑦𐑕𐑑𐑼𐑦 𐑦𐑟 𐑦𐑯 𐑦𐑑 𐑯𐑬?"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:170
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:168
 msgid ""
 "These are not normal times. When the Prince of Southbay has raised a host "
 "that could utterly destroy them, why would they compound their troubles by "
@@ -385,12 +391,12 @@ msgstr ""
 "𐑛𐑩𐑕𐑑𐑮𐑶 𐑞𐑧𐑥, 𐑢𐑲 𐑢𐑫𐑛 𐑞𐑱 𐑒𐑩𐑥𐑐𐑬𐑯𐑛 𐑞𐑺 𐑑𐑮𐑳𐑚𐑩𐑤𐑟 𐑚𐑲 𐑮𐑱𐑟𐑦𐑙 𐑩 𐑒𐑢𐑪𐑮𐑩𐑤 𐑢𐑦𐑞 𐑩𐑯𐑳𐑞𐑼 𐑒𐑦𐑙?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:174
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:172
 msgid "Perhaps these are refugees fleeing his advance?"
 msgstr "𐑐𐑼𐑣𐑨𐑐𐑕 𐑞𐑰𐑟 𐑸 𐑮𐑧𐑓𐑿𐑡𐑰𐑟 𐑓𐑤𐑰𐑦𐑙 𐑣𐑦𐑟 𐑩𐑛𐑝𐑭𐑯𐑕?"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:178
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:176
 msgid ""
 "Unlikely. The Prince they might evade in the wild country; south and east of "
 "here is more thickly settled with our folk, and a greater danger to them. "
@@ -402,13 +408,13 @@ msgstr ""
 "𐑒𐑹𐑑 𐑞 𐑮𐑪𐑔 𐑝 𐑞 𐑜𐑮𐑱𐑑𐑼 𐑒𐑦𐑙𐑛𐑩𐑥𐑟?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:183
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:181
 msgid ""
 "We must inquire of the survivors after we defeat them. Onward to victory!"
 msgstr "𐑢𐑰 𐑥𐑳𐑕𐑑 𐑩𐑯𐑒𐑢𐑲𐑼 𐑝 𐑞 𐑕𐑻𐑝𐑲𐑝𐑻𐑟 𐑭𐑓𐑑𐑼 𐑢𐑰 𐑛𐑦𐑓𐑰𐑑 𐑞𐑧𐑥. 𐑪𐑯𐑢𐑼𐑛 𐑑 𐑝𐑦𐑒𐑑𐑼𐑦!"
 
 #. [message]: speaker=Wesfolk Leader
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:187
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:185
 #, fuzzy
 msgid ""
 "Look, a little princeling and his merry men! We’ll teach you a lesson for "
@@ -418,28 +424,28 @@ msgstr ""
 "𐑛𐑦𐑛 𐑑 𐑳𐑕!"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:202
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:200
 msgid ""
 "Don’t forget about some of the more isolated villages, we’ll need the gold!"
 msgstr "𐑛𐑴𐑯𐑑 𐑓𐑼𐑜𐑧𐑑 𐑩𐑚𐑬𐑑 𐑕𐑳𐑥 𐑝 𐑞 𐑥𐑹 𐑲𐑕𐑩𐑤𐑱𐑑𐑩𐑛 𐑝𐑦𐑤𐑦𐑡𐑦𐑟, 𐑢𐑰'𐑤 𐑯𐑰𐑛 𐑞 𐑜𐑴𐑤𐑛!"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:210
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:208
 msgid "Make haste, son! We must win before the summer crop is in ruin."
 msgstr "𐑥𐑱𐑒 𐑣𐑱𐑕𐑑, 𐑕𐑳𐑯! 𐑢𐑰 𐑥𐑳𐑕𐑑 𐑢𐑦𐑯 𐑚𐑦𐑓𐑹 𐑞 𐑕𐑳𐑥𐑼 𐑒𐑮𐑪𐑐 𐑦𐑟 𐑦𐑯 𐑮𐑵𐑦𐑯."
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:221
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:219
 msgid "I invoke the right of surrender! Don’t kill me..."
 msgstr "𐑲 𐑦𐑯𐑝𐑴𐑒 𐑞 𐑮𐑲𐑑 𐑝 𐑕𐑻𐑧𐑯𐑛𐑻! 𐑛𐑴𐑯𐑑 𐑒𐑦𐑤 𐑥𐑰..."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:225
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:223
 msgid "Why have you come to trouble our lands?"
 msgstr "𐑢𐑲 𐑣𐑨𐑝 𐑿 𐑒𐑳𐑥 𐑑 𐑑𐑮𐑳𐑚𐑩𐑤 𐑬𐑼 𐑤𐑨𐑯𐑛𐑟?"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:229
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:227
 msgid ""
 "Trouble your lands! Bah! Your fool Prince of Southbay has attacked our "
 "lands. The Lich-Lords had no choice... They opened a gate... and..."
@@ -448,12 +454,12 @@ msgstr ""
 "𐑣𐑨𐑛 𐑯𐑴 𐑗𐑶𐑕... 𐑞𐑱 𐑴𐑐𐑩𐑯𐑛 𐑩 𐑜𐑱𐑑... 𐑯..."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:233
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:231
 msgid "And what?"
 msgstr "𐑯 𐑢𐑪𐑑?"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:237
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:235
 #, fuzzy
 msgid ""
 "They pledged to visit all of the terrors of the hells upon the Isle. They "
@@ -465,12 +471,12 @@ msgstr ""
 "𐑚𐑰 𐑕𐑤𐑱𐑝𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:241
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:239
 msgid "Orcs are just creatures of tall tales!"
 msgstr "𐑹𐑒𐑕 𐑸 𐑡𐑳𐑕𐑑 𐑒𐑮𐑰𐑗𐑼𐑟 𐑝 𐑑𐑷𐑤 𐑑𐑱𐑤𐑟!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:245
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:243
 msgid ""
 "You’ve been on this island too long. I assure you that orcs exist. By now "
 "there are probably a half dozen gates to the orcish homeland. There is no "
@@ -480,7 +486,7 @@ msgstr ""
 "𐑣𐑭𐑓 𐑛𐑳𐑟𐑩𐑯 𐑜𐑱𐑑𐑕 𐑑 𐑞 𐑹𐑒𐑦𐑖 𐑣𐑴𐑥𐑤𐑨𐑯𐑛. 𐑞𐑺 𐑦𐑟 𐑯𐑴 𐑣𐑴𐑐."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:249
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:247
 msgid ""
 "We must prepare the defenses! Haldric, stay at the keep. I must go and "
 "fortify our frontier."
@@ -489,7 +495,7 @@ msgstr ""
 "𐑓𐑮𐑪𐑯𐑑𐑽."
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:253
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:251
 #, fuzzy
 #| msgid ""
 #| "My forces are defeated, under your customs of surrender I will go now."
@@ -497,7 +503,7 @@ msgid "My forces are defeated. Under your customs of surrender, I will go now."
 msgstr "𐑥𐑲 𐑓𐑹𐑕𐑩𐑟 𐑸 𐑛𐑦𐑓𐑰𐑑𐑩𐑛, 𐑳𐑯𐑛𐑼 𐑿𐑼 𐑒𐑳𐑕𐑑𐑩𐑥𐑟 𐑝 𐑕𐑻𐑧𐑯𐑛𐑻 𐑲 𐑢𐑦𐑤 𐑜𐑴 𐑯𐑬."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:257
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:255
 msgid ""
 "You may go. See to it that you trouble us no more, for the custom states "
 "that you may invoke surrender but once. If we meet again, I won’t be so "
@@ -507,17 +513,17 @@ msgstr ""
 "𐑕𐑻𐑧𐑯𐑛𐑻 𐑚𐑳𐑑 𐑢𐑳𐑯𐑕. 𐑦𐑓 𐑢𐑰 𐑥𐑰𐑑 𐑩𐑜𐑱𐑯, 𐑲 𐑢𐑴𐑯𐑑 𐑚𐑰 𐑕𐑴 𐑥𐑻𐑕𐑦𐑓𐑩𐑤."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:277
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:275
 msgid "We have run out of time... The crops shall spoil, we’ll starve!"
 msgstr "𐑢𐑰 𐑣𐑨𐑝 𐑮𐑳𐑯 𐑬𐑑 𐑝 𐑑𐑲𐑥... 𐑞 𐑒𐑮𐑪𐑐𐑕 𐑖𐑨𐑤 𐑕𐑐𐑶𐑤, 𐑢𐑰'𐑤 𐑕𐑑𐑸𐑝!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:293
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:291
 msgid "Die, Wesfolk scum!"
 msgstr "𐑛𐑲, ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑕𐑒𐑩𐑥!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:306
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/01_A_Summer_of_Storms.cfg:304
 msgid "Feel my wrath, you fiend!"
 msgstr "𐑓𐑰𐑤 𐑥𐑲 𐑮𐑪𐑔, 𐑿 𐑓𐑰𐑯𐑛!"
 
@@ -527,7 +533,7 @@ msgid "The Fall"
 msgstr "𐑞 ·𐑓𐑷𐑤"
 
 #. [part]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:15
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:16
 msgid ""
 "Summer passes into fall, and King Eldaric fortifies his frontiers. It is not "
 "long before the first orcish scouts are spotted. War has come to the valley."
@@ -536,13 +542,13 @@ msgstr ""
 "𐑞 𐑓𐑻𐑕𐑑 𐑹𐑒𐑦𐑖 𐑕𐑒𐑬𐑑𐑕 𐑸 𐑕𐑐𐑭𐑑𐑩𐑛. 𐑢𐑹 𐑣𐑨𐑟 𐑒𐑳𐑥 𐑑 𐑞 𐑝𐑨𐑤𐑰."
 
 #. [side]: type=Noble Fighter, id=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:34
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:35
 #, fuzzy
 msgid "Stormvale"
 msgstr "Stormvale"
 
 #. [side]: type=Orcish Warlord, id=Tan-Rarbag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:68
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:69
 #, fuzzy
 msgid "Tan-Rarbag"
 msgstr "𐑑𐑨𐑯-Rarbag"
@@ -570,8 +576,8 @@ msgstr "𐑑𐑨𐑯-Rarbag"
 #. [side]: type=Draug, id=General Heravan
 #. [side]: type=Orcish Warlord, id=Tan-Halg
 #. [side]: type=Orcish Warlord, id=Tan-Rinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:76
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:100
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:77
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:101
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:42
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:67
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:58
@@ -597,41 +603,41 @@ msgid "Orcs"
 msgstr "𐑹𐑒𐑕"
 
 #. [side]: type=Orcish Warrior, id=Tan-Erang
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:93
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:94
 #, fuzzy
 msgid "Tan-Erang"
 msgstr "𐑑𐑨𐑯-Erang"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:155
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:156
 #, fuzzy
 msgid "Thegwyn"
 msgstr "Thegwyn"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:156
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:157
 #, fuzzy
 msgid "Galdred"
 msgstr "Galdred"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:157
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:158
 #, fuzzy
 msgid "Tromas"
 msgstr "Tromas"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:170
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:171
 msgid "Death of King Eldaric IV"
 msgstr "𐑛𐑧𐑔 𐑝 ·𐑒𐑦𐑙 ·𐑧𐑤𐑛𐑺𐑦𐑒 𐑞 ·𐑓𐑹𐑞"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:174
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:175
 msgid "Orcs kill the Wesfolk Leader"
 msgstr "𐑹𐑒𐑕 𐑒𐑦𐑤 𐑞 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑤𐑰𐑛𐑻"
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:192
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:193
 msgid ""
 "Haldric, things have not gone well! The orcs have arrived. We met them at "
 "the north keep but they were just too many. They have flanked us to the east "
@@ -644,7 +650,7 @@ msgstr ""
 "𐑦𐑝𐑨𐑒𐑘𐑩𐑱𐑑 𐑬𐑼 𐑣𐑴𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:197
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:198
 #, fuzzy
 msgid ""
 "That’s awful! And it only gets worse. That Wesfolk rabble has set up shop "
@@ -654,7 +660,7 @@ msgstr ""
 "𐑕𐑬𐑔 𐑐𐑭𐑕..."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:203
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:204
 #, fuzzy
 msgid ""
 "That’s the only way out of the valley! This is a disaster! We must defeat "
@@ -666,24 +672,24 @@ msgstr ""
 
 #. [message]: speaker=Tan-Rarbag
 #. meat is a derogatory term for humans used by orcs and also is a subtle reference to orcs eating humans opportunistically
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:209
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:210
 msgid ""
 "Run, meat, run! Sooner or later, you will tire and our wolves will hunt you "
 "down!"
 msgstr ""
 
 #. [message]: speaker=Tan-Erang
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:214
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:215
 msgid "The meat will die! Die! Die! Die!"
 msgstr ""
 
 #. [message]: speaker=Wesfolk Leader
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:219
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:220
 msgid "This is going to get ugly..."
 msgstr "𐑞𐑦𐑕 𐑦𐑟 𐑜𐑴𐑦𐑙 𐑑 𐑜𐑧𐑑 𐑳𐑜𐑤𐑦..."
 
 #. [message]: speaker=King Eldaric IV
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:227
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:228
 msgid "Hurry! Only death awaits in this valley!"
 msgstr "𐑣𐑳𐑮𐑦! 𐑴𐑯𐑤𐑦 𐑛𐑧𐑔 𐑩𐑢𐑱𐑑𐑕 𐑦𐑯 𐑞𐑦𐑕 𐑝𐑨𐑤𐑰!"
 
@@ -714,7 +720,7 @@ msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑢𐑪𐑑 𐑕𐑱 𐑿 𐑪𐑯 𐑞
 
 #. [message]: speaker=Prince Haldric
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/02_The_Fall.cfg:291
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:368
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:366
 msgid "Hmm... after some thought..."
 msgstr "𐑣𐑥... 𐑭𐑓𐑑𐑼 𐑕𐑳𐑥 𐑔𐑷𐑑..."
 
@@ -824,7 +830,7 @@ msgstr "𐑩 ·𐑣𐑨𐑮𐑴𐑦𐑙 ·𐑦𐑕𐑒𐑱𐑐"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:41
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:41
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:28
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:106
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:105
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/06_Temple_in_the_Deep.cfg:36
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/07_Return_to_Oldwood.cfg:28
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:29
@@ -841,7 +847,7 @@ msgstr "𐑩 ·𐑣𐑨𐑮𐑴𐑦𐑙 ·𐑦𐑕𐑒𐑱𐑐"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/19_The_Vanguard.cfg:31
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:32
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/21_The_Plan.cfg:27
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:32
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:34
 msgid "Refugees"
 msgstr "𐑮𐑧𐑓𐑿𐑡𐑰𐑟"
 
@@ -890,7 +896,7 @@ msgstr "Gruumogth"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:109
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:155
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:146
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:174
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:173
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:424
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:197
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:375
@@ -898,7 +904,7 @@ msgstr "Gruumogth"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/14_Rough_Landing.cfg:158
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:108
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17c_Troll_Hole.cfg:246
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:285
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:284
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/19_The_Vanguard.cfg:186
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:174
 msgid "Defeat all enemy leaders"
@@ -1008,7 +1014,7 @@ msgstr ""
 "𐑕𐑯𐑴?... 𐑢𐑰'𐑼 𐑛𐑵𐑥𐑛!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:240
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:239
 msgid ""
 "SE — The River Road.\n"
 "SW — The Midlands."
@@ -1017,13 +1023,13 @@ msgstr ""
 "SW - 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:262
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:260
 #, fuzzy
 msgid "GO HOME! AIN’T NUTTIN TO SEE HEER!"
 msgstr "𐑜𐑴 𐑣𐑴𐑥! 𐑱𐑯𐑑 NUTTIN 𐑑 𐑕𐑰 𐑣𐑰𐑻!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:272
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:270
 #, fuzzy
 msgid ""
 "Now, should I go southeast on the river road, or southwest through the "
@@ -1036,18 +1042,18 @@ msgstr ""
 "𐑚𐑳𐑑 𐑣𐑵 𐑯𐑴𐑟 𐑢𐑪𐑑'𐑕 𐑜𐑴𐑦𐑙 𐑪𐑯 𐑞𐑺 𐑯𐑬."
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:275
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:273
 #, fuzzy
 msgid "I think I’ll take the river road..."
 msgstr "𐑲 𐑔𐑦𐑙𐑒 𐑲'𐑤 𐑑𐑱𐑒 𐑞 𐑮𐑦𐑝𐑼 𐑮𐑴𐑛..."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:279
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:277
 msgid "Good. The Midlands are probably an orc-infested ruin by now."
 msgstr "𐑜𐑫𐑛. 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟 𐑸 𐑐𐑮𐑪𐑚𐑩𐑚𐑤𐑦 𐑩𐑯 𐑹𐑒-𐑦𐑯𐑓𐑧𐑕𐑑𐑩𐑛 𐑮𐑵𐑦𐑯 𐑚𐑲 𐑯𐑬."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:284
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:282
 #, fuzzy
 msgid ""
 "<i>Swamp</i>?! I’m under five feet tall, and I don’t float! ... Argh, have "
@@ -1055,17 +1061,17 @@ msgid ""
 msgstr "𐑕𐑢𐑭𐑥𐑐! 𐑲'𐑧𐑥 𐑳𐑯𐑛𐑼 5 𐑓𐑰𐑑 𐑑𐑷𐑤, 𐑯 𐑲 𐑛𐑴𐑯𐑑 𐑓𐑤𐑴𐑑! 𐑸𐑜, 𐑣𐑨𐑝 𐑦𐑑 𐑿𐑼 𐑢𐑱."
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:297
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:295
 msgid "We’ll go through the Midlands..."
 msgstr "𐑢𐑰'𐑤 𐑜𐑴 𐑔𐑮𐑵 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟..."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:301
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:299
 msgid "I suspect that the Midlands might be in ruins by now."
 msgstr "𐑲 𐑕𐑳𐑕𐑐𐑧𐑒𐑑 𐑞𐑨𐑑 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟 𐑥𐑲𐑑 𐑚𐑰 𐑦𐑯 𐑮𐑵𐑦𐑯𐑟 𐑚𐑲 𐑯𐑬."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:306
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:304
 #, fuzzy
 msgid ""
 "It’s better than the swamp. I’m under five feet tall, and I don’t float! "
@@ -1075,29 +1081,29 @@ msgstr ""
 "𐑦𐑯𐑡𐑶 𐑥𐑰𐑑𐑦𐑙 𐑥𐑹 𐑹𐑒𐑕."
 
 #. [message]: speaker=Tan-NauVong
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:342
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:340
 msgid "Come and get it!"
 msgstr "𐑒𐑳𐑥 𐑯 𐑜𐑧𐑑 𐑦𐑑!"
 
 #. [message]: type=Orcish Slayer
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:352
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:400
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:350
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:398
 msgid "Die, human."
 msgstr "𐑛𐑲, 𐑣𐑿𐑥𐑩𐑯."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:357
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:405
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:355
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:403
 msgid "Uh-oh!"
 msgstr "𐑩-𐑴!"
 
 #. [message]: speaker=Tan-Schmog
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:390
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:388
 msgid "I’ll not go so easily!"
 msgstr "𐑲'𐑤 𐑯𐑪𐑑 𐑜𐑴 𐑕𐑴 𐑰𐑟𐑦𐑤𐑦!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:420
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:418
 #, fuzzy
 msgid ""
 "We’ve escaped the pass. Well, at least I know that the orcs can be beaten. "
@@ -1108,7 +1114,7 @@ msgstr ""
 "𐑞𐑦𐑕 𐑦𐑟 𐑞 𐑤𐑭𐑕𐑑 𐑲'𐑤 𐑕𐑰 𐑝 𐑥𐑲 𐑣𐑴𐑥... 𐑯 𐑥𐑲 𐑓𐑭𐑞𐑼. (𐑕𐑲)"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:424
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/03_A_Harrowing_Escape.cfg:422
 msgid ""
 "We should make our way to Southbay. It is the largest city on the Isle. We "
 "should be able to make a stand there. Failing that, there’s always "
@@ -1311,30 +1317,30 @@ msgstr ""
 "𐑧𐑯𐑑𐑼 𐑨𐑑 𐑿𐑼 𐑴𐑯 𐑮𐑦𐑕𐑒!"
 
 #. [message]: speaker=Lollyra
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:495
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:494
 #, fuzzy
 #| msgid "May I live forever in Un-death!"
 msgid "May I live forever in Undeath!"
 msgstr "𐑥𐑱 𐑲 𐑤𐑦𐑝 𐑓𐑹𐑧𐑝𐑼 𐑦𐑯 𐑩𐑯-𐑛𐑧𐑔!"
 
 #. [message]: speaker=Clurka
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:506
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:505
 msgid "Ohh! To be risen again!"
 msgstr "𐑴𐑴! 𐑑 𐑚𐑰 𐑮𐑦𐑟𐑩𐑯 𐑩𐑜𐑱𐑯!"
 
 #. [message]: speaker=Cleon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:517
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:516
 msgid "A prayer for life immortal!"
 msgstr "𐑩 𐑐𐑮𐑺 𐑓𐑹 𐑤𐑲𐑓 𐑦𐑥𐑹𐑑𐑩𐑤!"
 
 #. [unit]: type=Knight, id=Sir Ruddry
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:542
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:541
 #, fuzzy
 msgid "Sir Ruddry"
 msgstr "𐑕𐑻 Ruddry"
 
 #. [message]: speaker=Sir Ruddry
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:560
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:559
 msgid ""
 "I don’t know who you are, but you can’t continue down this road! There is a "
 "horde of those orcs bigger than any army I’ve ever seen just down the road!"
@@ -1343,7 +1349,7 @@ msgstr ""
 "𐑞𐑨𐑯 𐑧𐑯𐑦 𐑸𐑥𐑦 𐑲'𐑝 𐑧𐑝𐑼 𐑕𐑰𐑯 𐑡𐑳𐑕𐑑 𐑛𐑬𐑯 𐑞 𐑮𐑴𐑛!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:565
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:564
 msgid ""
 "I’m Haldric; my father was King Eldaric IV in the lands northwest of here. "
 "Soldier, have you deserted your post?"
@@ -1352,7 +1358,7 @@ msgstr ""
 "𐑕𐑴𐑤𐑡𐑼, 𐑣𐑨𐑝 𐑿 𐑛𐑩𐑟𐑻𐑑𐑩𐑛 𐑿𐑼 𐑐𐑴𐑕𐑑?"
 
 #. [message]: speaker=Sir Ruddry
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:570
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:569
 msgid ""
 "No, Sir! I’m the sole survivor of the Clearwater Port expeditionary force. "
 "Trust me, you can’t continue down this road, Sir. Especially with the "
@@ -1362,12 +1368,12 @@ msgstr ""
 "𐑒𐑩𐑯𐑑𐑦𐑯𐑿 𐑛𐑬𐑯 𐑞𐑦𐑕 𐑮𐑴𐑛, 𐑕𐑻. 𐑦𐑕𐑐𐑧𐑖𐑩𐑤𐑦 𐑢𐑦𐑞 𐑞 𐑮𐑧𐑓𐑿𐑡𐑰𐑟, 𐑿'𐑤 𐑚𐑰 𐑕𐑤𐑪𐑑𐑻𐑛."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:575
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:574
 msgid "Tell me, does Clearwater Port still stand? Is the port free?"
 msgstr "𐑑𐑧𐑤 𐑥𐑰, 𐑛𐑳𐑟 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑 𐑕𐑑𐑦𐑤 𐑕𐑑𐑨𐑯𐑛? 𐑦𐑟 𐑞 𐑐𐑹𐑑 𐑓𐑮𐑰?"
 
 #. [message]: speaker=Sir Ruddry
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:580
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:579
 #, fuzzy
 #| msgid ""
 #| "As far as I know, Sir. We have a large army, and they were pressing all "
@@ -1383,7 +1389,7 @@ msgstr ""
 "𐑓𐑹𐑕𐑩𐑟 𐑘𐑧𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:585
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:584
 #, fuzzy
 #| msgid ""
 #| "Well, we can’t go back, and the road ahead is blocked... I guess we’ll "
@@ -1398,7 +1404,7 @@ msgstr ""
 "𐑔𐑮𐑵 𐑞 ·𐑴𐑤𐑛𐑢𐑫𐑛 𐑓𐑹𐑦𐑕𐑑, 𐑞𐑧𐑯 𐑥𐑱𐑒 𐑩 𐑚𐑮𐑱𐑒 𐑓𐑹 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:590
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:589
 #, fuzzy
 #| msgid ""
 #| "Oh great, now a forest... I should have stayed at home and took my "
@@ -1410,19 +1416,19 @@ msgstr "𐑴 𐑜𐑮𐑱𐑑, 𐑯𐑬 𐑩 𐑓𐑹𐑦𐑕𐑑... 𐑲 𐑖�
 
 #. [message]: speaker=Sir Ruddry
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:596
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:423
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:595
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:420
 msgid "Sir, if you don’t mind, I’ll go with you."
 msgstr "𐑕𐑻, 𐑦𐑓 𐑿 𐑛𐑴𐑯𐑑 𐑥𐑲𐑯𐑛, 𐑲'𐑤 𐑜𐑴 𐑢𐑦𐑞 𐑿."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:601
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:428
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:600
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:425
 msgid "On we go..."
 msgstr "𐑪𐑯 𐑢𐑰 𐑜𐑴..."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:616
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04a_The_Swamp_of_Esten.cfg:615
 msgid ""
 "We have run out of time... We’ll be trapped in this swamp when winter "
 "arrives!"
@@ -1503,66 +1509,66 @@ msgid "HUMANS... I see humans!"
 msgstr "𐑣𐑿𐑥𐑩𐑯𐑟... 𐑲 𐑕𐑰 𐑣𐑿𐑥𐑩𐑯𐑟!"
 
 #. [message]: speaker=Tan-Bok
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:195
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:194
 msgid ""
 "Ha, Hogar! You said we wouldn’t see any action this far back from the front."
 msgstr "𐑣𐑭, 𐑣𐑴𐑜𐑸! 𐑿 𐑕𐑧𐑛 𐑢𐑰 𐑢𐑫𐑛𐑯𐑑 𐑕𐑰 𐑧𐑯𐑦 𐑨𐑒𐑖𐑩𐑯 𐑞𐑦𐑕 𐑓𐑸 𐑚𐑨𐑒 𐑓𐑮𐑪𐑥 𐑞 𐑓𐑮𐑳𐑯𐑑."
 
 #. [message]: speaker=Tan-Hogar
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:200
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:199
 msgid "Shut yer mouth! Let’s just get ’em."
 msgstr "𐑖𐑳𐑑 𐑘𐑻 𐑥𐑬𐑔! 𐑤𐑧𐑑'𐑕 𐑡𐑳𐑕𐑑 𐑜𐑧𐑑 '𐑧𐑥."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:218
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:216
 #, fuzzy
 msgid "SE — The Oldwood. Enter at Your Own Risk!"
 msgstr "𐑕𐑬𐑔𐑰𐑕𐑑 - 𐑞 ·𐑴𐑤𐑛𐑢𐑫𐑛. 𐑧𐑯𐑑𐑼 𐑨𐑑 𐑿𐑼 𐑴𐑯 𐑮𐑦𐑕𐑒!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:239
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:236
 msgid "SW — Southbay."
 msgstr "SW - ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:263
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:260
 msgid "Grilg"
 msgstr "·𐑜𐑮𐑦𐑤𐑜"
 
 #. [message]: speaker=Grilg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:273
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:270
 msgid "What? More humans here? Get them!"
 msgstr "𐑢𐑪𐑑? 𐑥𐑹 𐑣𐑿𐑥𐑩𐑯𐑟 𐑣𐑽? 𐑜𐑧𐑑 𐑞𐑧𐑥!"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:295
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:292
 #, fuzzy
 msgid "Vrogar"
 msgstr "Vrogar"
 
 #. [message]: speaker=Vrogar
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:308
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:305
 msgid "They’re attacking the Chief! Kill the meat before it gets any farther!"
 msgstr ""
 
 #. [message]: speaker=Tan-Hogar
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:321
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:318
 msgid "Better him than me! Reserves!"
 msgstr "𐑚𐑧𐑑𐑼 𐑣𐑦𐑥 𐑞𐑨𐑯 𐑥𐑰! 𐑮𐑦𐑟𐑻𐑝𐑟!"
 
 #. [message]: speaker=Tan-Bok
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:338
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:335
 msgid "Hogar was a fool! Reserves!"
 msgstr "𐑣𐑴𐑜𐑸 𐑢𐑪𐑟 𐑩 𐑓𐑵𐑤! 𐑮𐑦𐑟𐑻𐑝𐑟!"
 
 #. [unit]: type=Knight, id=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:368
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:365
 #, fuzzy
 msgid "Sir Ladoc"
 msgstr "𐑕𐑻 Ladoc"
 
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:387
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:384
 #, fuzzy
 #| msgid ""
 #| "Hold there! You can not pass. You’ve already stumbled on the orcish rear "
@@ -1577,7 +1583,7 @@ msgstr ""
 "𐑞𐑺 𐑓𐑹𐑕𐑩𐑟 𐑦𐑟 𐑪𐑯 𐑞 𐑮𐑴𐑛 𐑑 ·𐑕𐑬𐑔𐑚𐑱. 𐑦𐑑 𐑦𐑟 𐑩𐑯 𐑸𐑥𐑦 𐑝 𐑯𐑲𐑑𐑥𐑺𐑦𐑖 𐑕𐑲𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:392
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:389
 msgid ""
 "I’m Haldric, my father was King Eldaric IV in the lands northwest of here. "
 "Soldier, aren’t you on the wrong side of the lines?"
@@ -1586,7 +1592,7 @@ msgstr ""
 "𐑕𐑴𐑤𐑡𐑼, 𐑸𐑯𐑑 𐑿 𐑪𐑯 𐑞 𐑮𐑪𐑙 𐑕𐑲𐑛 𐑝 𐑞 𐑤𐑲𐑯𐑟?"
 
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:397
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:394
 msgid ""
 "They overran my post. I got hit on the head pretty good. When I came to the "
 "orcish army had already passed my position."
@@ -1595,12 +1601,12 @@ msgstr ""
 "𐑷𐑤𐑮𐑧𐑛𐑦 𐑐𐑭𐑕𐑑 𐑥𐑲 𐑐𐑩𐑟𐑦𐑖𐑩𐑯."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:402
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:399
 msgid "Tell me, how fares Southbay?"
 msgstr "𐑑𐑧𐑤 𐑥𐑰, 𐑣𐑬 𐑓𐑺𐑟 ·𐑕𐑬𐑔𐑚𐑱?"
 
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:407
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:404
 msgid ""
 "Southbay won’t fall without one hell of a fight, sir. They’ll stand to the "
 "last! I only wish I was there!"
@@ -1609,7 +1615,7 @@ msgstr ""
 "𐑢𐑪𐑟 𐑞𐑺!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:412
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:409
 msgid ""
 "Well, we can’t go back, and the road ahead is blocked... I guess we’ll have "
 "to risk it and go through the Oldwood forest, then make a break for "
@@ -1619,7 +1625,7 @@ msgstr ""
 "𐑔𐑮𐑵 𐑞 ·𐑴𐑤𐑛𐑢𐑫𐑛 𐑓𐑹𐑦𐑕𐑑, 𐑞𐑧𐑯 𐑥𐑱𐑒 𐑩 𐑚𐑮𐑱𐑒 𐑓𐑹 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:417
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:414
 #, fuzzy
 #| msgid ""
 #| "Oh great, now a forest. I should have stayed at home and took my chances "
@@ -1630,7 +1636,7 @@ msgid ""
 msgstr "𐑴 𐑜𐑮𐑱𐑑, 𐑯𐑬 𐑩 𐑓𐑹𐑦𐑕𐑑. 𐑲 𐑖𐑫𐑛 𐑣𐑨𐑝 𐑕𐑑𐑱𐑛 𐑨𐑑 𐑣𐑴𐑥 𐑯 𐑑𐑫𐑒 𐑥𐑲 𐑗𐑭𐑯𐑕𐑩𐑟 𐑢𐑦𐑞 𐑞 𐑹𐑒𐑕!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:440
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/04b_The_Midlands.cfg:437
 msgid ""
 "We have run out of time... We’ll be trapped in the midlands when winter "
 "comes!"
@@ -1654,61 +1660,61 @@ msgid "Tan-Rugar"
 msgstr "𐑑𐑨𐑯-Rugar"
 
 #. [side]: type=Ancient Wose, id=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:99
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:98
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/07_Return_to_Oldwood.cfg:56
 msgid "Elilmaldur-Rithrandil"
 msgstr "·𐑧𐑤𐑦𐑤𐑥𐑨𐑤𐑛𐑻-𐑮𐑦𐑔𐑮𐑨𐑯𐑛𐑦𐑤"
+
+#. [event]
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:152
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:160
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:166
+#, fuzzy
+msgid "Muldondindal"
+msgstr "Muldondindal"
 
 #. [event]
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:153
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:161
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:167
 #, fuzzy
-msgid "Muldondindal"
-msgstr "Muldondindal"
-
-#. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:154
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:162
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:168
-#, fuzzy
 msgid "Landunwonbam"
 msgstr "Landunwonbam"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:155
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:163
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:154
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:162
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/07_Return_to_Oldwood.cfg:89
 #, fuzzy
 msgid "Bolwuldelman"
 msgstr "Bolwuldelman"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:156
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:164
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:155
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:163
 #, fuzzy
 msgid "Laffalialomdium"
 msgstr "Laffalialomdium"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:157
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:156
 #, fuzzy
 msgid "Wonrunmaldin"
 msgstr "Wonrunmaldin"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:158
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:157
 #, fuzzy
 msgid "Lassemista"
 msgstr "Lassemista"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:182
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:181
 msgid "Death of Elilmaldur-Rithrandil"
 msgstr "𐑛𐑧𐑔 𐑝 ·𐑧𐑤𐑦𐑤𐑥𐑨𐑤𐑛𐑻-𐑮𐑦𐑔𐑮𐑨𐑯𐑛𐑦𐑤"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:199
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:198
 msgid ""
 "Haldric’s band finds itself at the heart of the Oldwood Forest. The road "
 "quickly narrows and becomes little more than a path. Branches reach high "
@@ -1720,7 +1726,7 @@ msgstr ""
 "𐑤𐑲𐑑... 𐑞 𐑭𐑥𐑩𐑯𐑩𐑕 𐑯𐑶𐑟𐑩𐑟 𐑝 𐑞 𐑛𐑰𐑐 𐑢𐑫𐑛𐑟 𐑧𐑒𐑴 𐑷𐑤 𐑩𐑮𐑬𐑯𐑛."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:204
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:203
 msgid ""
 "Will this evil forest ever end! There are mosquitoes as big as my fist in "
 "here, and these nasty old trees are giving me the creeps."
@@ -1729,7 +1735,7 @@ msgstr ""
 "𐑯𐑭𐑕𐑑𐑦 𐑴𐑤𐑛 𐑑𐑮𐑰𐑟 𐑸 𐑜𐑦𐑝𐑦𐑙 𐑥𐑰 𐑞 𐑒𐑮𐑰𐑐𐑕."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:209
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:208
 #, fuzzy
 msgid ""
 "This isn’t so bad. Haldric’s kind are such a suspicious lot when it comes to "
@@ -1739,22 +1745,22 @@ msgstr ""
 "𐑝 𐑔𐑦𐑙𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:213
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:212
 msgid "Quiet. Listen, I think I hear something."
 msgstr "𐑒𐑢𐑲𐑧𐑑. 𐑤𐑦𐑕𐑩𐑯, 𐑲 𐑔𐑦𐑙𐑒 𐑲 𐑣𐑽 𐑕𐑳𐑥𐑔𐑦𐑙."
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:220
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:219
 msgid "All I hear are more tree-foes!"
 msgstr "𐑷𐑤 𐑲 𐑣𐑽 𐑸 𐑥𐑹 𐑑𐑮𐑰-𐑓𐑴𐑟!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:224
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:223
 msgid "That tree, it speaks! No— No— We are tree-friends, really!"
 msgstr "𐑞𐑨𐑑 𐑑𐑮𐑰, 𐑦𐑑 𐑕𐑐𐑰𐑒𐑕! 𐑯𐑴- 𐑯𐑴- 𐑢𐑰 𐑸 𐑑𐑮𐑰-𐑓𐑮𐑧𐑯𐑛𐑟, 𐑮𐑾𐑤𐑦!"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:229
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:228
 msgid ""
 "Your kind has long come with your axes, some tree-friends you are. Still, "
 "you seem less of a menace than these new monsters that have come to plague "
@@ -1765,7 +1771,7 @@ msgstr ""
 "𐑓𐑹 𐑯𐑴 𐑮𐑰𐑟𐑩𐑯 𐑨𐑑 𐑷𐑤!"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:233
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:232
 msgid ""
 "You claim to be a tree-friend; show it to be true. For we are in dire need, "
 "or you may meet your fate with the rest of these monsters."
@@ -1774,24 +1780,24 @@ msgstr ""
 "𐑓𐑱𐑑 𐑢𐑦𐑞 𐑞 𐑮𐑧𐑕𐑑 𐑝 𐑞𐑰𐑟 𐑥𐑪𐑯𐑕𐑑𐑼𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:237
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:236
 msgid "We will help."
 msgstr ""
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:237
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:236
 #, fuzzy
 msgid "quietly^Be careful with the trees."
 msgstr "𐑢𐑰 𐑢𐑦𐑤 𐑣𐑧𐑤𐑐. (𐑒𐑢𐑲𐑧𐑑𐑤𐑦) 𐑚𐑰 𐑒𐑺𐑓𐑩𐑤 𐑢𐑦𐑞 𐑞 𐑑𐑮𐑰𐑟."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:241
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:240
 #, fuzzy
 msgid "What? What are you looking at me for?"
 msgstr "𐑢𐑪𐑑! 𐑢𐑪𐑑 𐑸 𐑿 𐑤𐑫𐑒𐑦𐑙 𐑨𐑑 𐑥𐑰 𐑓𐑹?"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:256
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:255
 msgid ""
 "The temple has already been looted, but the entrance to its catacombs seems "
 "to be blocked by a wall of magical energy."
@@ -1800,17 +1806,17 @@ msgstr ""
 "𐑚𐑲 𐑩 𐑢𐑷𐑤 𐑝 𐑥𐑨𐑡𐑦𐑒𐑩𐑤 𐑧𐑯𐑼𐑡𐑦."
 
 #. [message]: speaker=Tan-Rugar
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:267
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:266
 msgid "Stupid stinking trees, we’ll show you!"
 msgstr "𐑕𐑑𐑵𐑐𐑦𐑛 𐑕𐑑𐑦𐑙𐑒𐑦𐑙 𐑑𐑮𐑰𐑟, 𐑢𐑰'𐑤 𐑖𐑴 𐑿!"
 
 #. [message]: speaker=Tan-Gralg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:275
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:274
 msgid "Chop ’em down. It’s cool in these woods, I think we need a fire!"
 msgstr "𐑗𐑪𐑐 '𐑧𐑥 𐑛𐑬𐑯. 𐑦𐑑'𐑕 𐑒𐑵𐑤 𐑦𐑯 𐑞𐑰𐑟 𐑢𐑫𐑛𐑟, 𐑲 𐑔𐑦𐑙𐑒 𐑢𐑰 𐑯𐑰𐑛 𐑩 𐑓𐑲𐑼!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:286
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:285
 msgid ""
 "Without the help of these tree-folk we’ll be trapped in these woods till we "
 "die! There will be nothing to hold the orcs back!"
@@ -1819,18 +1825,18 @@ msgstr ""
 "𐑯𐑳𐑔𐑦𐑙 𐑑 𐑣𐑴𐑤𐑛 𐑞 𐑹𐑒𐑕 𐑚𐑨𐑒!"
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:291
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:290
 msgid "Stupid tree-folk."
 msgstr "𐑕𐑑𐑵𐑐𐑦𐑛 𐑑𐑮𐑰-𐑓𐑴𐑒."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:304
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:303
 #, fuzzy
 msgid "We’ve defeated the orcs!"
 msgstr "𐑢𐑰'𐑝 𐑛𐑦𐑓𐑰𐑑𐑩𐑛 𐑞 𐑹𐑒𐑕!"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:318
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:317
 msgid ""
 "On this day you have proved yourself to be a tree-friend. For so long your "
 "kind has only come with sharp blades to harm my kind. You come to build "
@@ -1842,7 +1848,7 @@ msgstr ""
 "𐑚𐑰 𐑕𐑤𐑴, 𐑚𐑳𐑑 𐑞𐑱 𐑸 𐑕𐑑𐑮𐑪𐑙. 𐑢𐑰 𐑢𐑦𐑤 𐑦𐑝𐑧𐑯𐑗𐑩𐑢𐑩𐑤𐑰 𐑒𐑤𐑱𐑥 𐑷𐑤 𐑝 𐑞 𐑕𐑑𐑴𐑯𐑟 𐑚𐑨𐑒 𐑓𐑹 𐑞 𐑻𐑔."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:322
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:321
 msgid ""
 "Well, I suspect you won’t have to worry about my kind for much longer. The "
 "orcs have come, and they are taking this Isle!"
@@ -1851,7 +1857,7 @@ msgstr ""
 "𐑞𐑱 𐑸 𐑑𐑱𐑒𐑦𐑙 𐑞𐑦𐑕 𐑲𐑤!"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:326
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:325
 #, fuzzy
 msgid ""
 "Hmmmm— my kind were here before your kind, and we will be here after the "
@@ -1862,12 +1868,12 @@ msgstr ""
 "𐑢𐑰 𐑢𐑻 𐑣𐑽 𐑚𐑦𐑓𐑹 𐑷𐑤 𐑳𐑞𐑼𐑟, 𐑯 𐑲 𐑕𐑳𐑕𐑐𐑧𐑒𐑑 𐑞𐑨𐑑 𐑢𐑰 𐑢𐑦𐑤 𐑚𐑰 𐑣𐑽 𐑦𐑯 𐑞 𐑧𐑯𐑛."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:330
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:329
 msgid "Can you help us fight the orcs?"
 msgstr "𐑒𐑨𐑯 𐑿 𐑣𐑧𐑤𐑐 𐑳𐑕 𐑓𐑲𐑑 𐑞 𐑹𐑒𐑕?"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:334
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:333
 msgid ""
 "My kind are bound to the forest, we would be of little help to you beyond "
 "our borders. Maybe we could still be of some aid to you. In a war of your "
@@ -1880,7 +1886,7 @@ msgstr ""
 "𐑢𐑪𐑗𐑦𐑙."
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:338
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:337
 msgid ""
 "After we drove your kind off we figured out how to break the spell that "
 "holds the Evil in the catacombs, and keeps others from entering them."
@@ -1889,12 +1895,12 @@ msgstr ""
 "𐑒𐑨𐑑𐑩𐑒𐑴𐑥𐑟, 𐑯 𐑒𐑰𐑐𐑕 𐑳𐑞𐑼𐑟 𐑓𐑮𐑪𐑥 𐑧𐑯𐑑𐑼𐑦𐑙 𐑞𐑧𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:342
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:341
 msgid "This helps us how?"
 msgstr "𐑞𐑦𐑕 𐑣𐑧𐑤𐑐𐑕 𐑳𐑕 𐑣𐑬?"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:346
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:345
 msgid ""
 "The lich was carrying a powerful artifact. We know, we can feel it. This "
 "artifact may aid you in your quest."
@@ -1903,7 +1909,7 @@ msgstr ""
 "𐑦𐑯 𐑿𐑼 𐑒𐑢𐑧𐑕𐑑."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:351
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:349
 #, fuzzy
 msgid ""
 "He must mean the Ruby of Fire. It was our most powerful artifact. We brought "
@@ -1914,17 +1920,17 @@ msgstr ""
 "𐑓𐑮𐑪𐑥 𐑞 𐑰𐑕𐑑. 𐑢𐑰 𐑔𐑷𐑑 𐑦𐑑 𐑢𐑪𐑟 𐑤𐑪𐑕𐑑 𐑦𐑯 𐑞 𐑢𐑹 𐑢𐑦𐑞 𐑿𐑼 𐑐𐑰𐑐𐑩𐑤, 𐑢𐑧𐑯 𐑤𐑦𐑗-𐑤𐑹𐑛 ·𐑤𐑧𐑯𐑝𐑨𐑯 𐑓𐑧𐑤!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:355
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:353
 msgid "At this point we need all of the help we can get!"
 msgstr "𐑨𐑑 𐑞𐑦𐑕 𐑐𐑶𐑯𐑑 𐑢𐑰 𐑯𐑰𐑛 𐑷𐑤 𐑝 𐑞 𐑣𐑧𐑤𐑐 𐑢𐑰 𐑒𐑨𐑯 𐑜𐑧𐑑!"
 
 #. [message]: speaker=Elilmaldur-Rithrandil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:359
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:357
 msgid "Then I will open the catacombs for you..."
 msgstr "𐑞𐑧𐑯 𐑲 𐑢𐑦𐑤 𐑴𐑐𐑩𐑯 𐑞 𐑒𐑨𐑑𐑩𐑒𐑴𐑥𐑟 𐑓𐑹 𐑿..."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:369
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:367
 msgid ""
 "Young Prince, while the lich-lords have betrayed us by allying themselves "
 "with that orcish scum, I can’t bring myself to fight against one of the "
@@ -1934,12 +1940,12 @@ msgstr ""
 "𐑲 𐑒𐑭𐑯𐑑 𐑚𐑮𐑦𐑙 𐑥𐑲𐑕𐑧𐑤𐑓 𐑑 𐑓𐑲𐑑 𐑩𐑜𐑱𐑯𐑕𐑑 𐑢𐑳𐑯 𐑝 𐑞 𐑜𐑮𐑱𐑑𐑩𐑕𐑑 𐑤𐑰𐑛𐑼𐑟 𐑝 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:373
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:371
 msgid "Lady, why would you let those monsters lead your people?"
 msgstr "𐑤𐑱𐑛𐑦, 𐑢𐑲 𐑢𐑫𐑛 𐑿 𐑤𐑧𐑑 𐑞𐑴𐑟 𐑥𐑪𐑯𐑕𐑑𐑼𐑟 𐑤𐑰𐑛 𐑿𐑼 𐑐𐑰𐑐𐑩𐑤?"
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:377
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:375
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/07_Return_to_Oldwood.cfg:224
 msgid ""
 "Haldric, we are an ancient people who lived in a land filled with all manner "
@@ -1953,7 +1959,7 @@ msgstr ""
 "𐑥𐑲𐑯𐑛𐑤𐑩𐑕 𐑕𐑤𐑱𐑝𐑟."
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:381
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:379
 #, fuzzy
 msgid ""
 "Other than losing our war in the far West, then our refugee war to your "
@@ -1967,7 +1973,7 @@ msgstr ""
 "𐑣𐑰'𐑟 𐑑𐑵 𐑣𐑨𐑐𐑦."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:385
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:383
 msgid ""
 "Uh-huh. Have you considered the possibility that the unholy act of turning "
 "your best and brightest into undead is what causes them to fall into "
@@ -1977,7 +1983,7 @@ msgstr ""
 "𐑦𐑯𐑑𐑫 𐑳𐑯𐑛𐑧𐑛 𐑦𐑟 𐑢𐑪𐑑 𐑒𐑷𐑟𐑩𐑟 𐑞𐑧𐑥 𐑑 𐑓𐑷𐑤 𐑦𐑯𐑑𐑫 𐑛𐑸𐑒𐑯𐑩𐑕?"
 
 #. [message]: speaker=Lady Outlaw
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:389
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:387
 msgid ""
 "We should save the debate for later. I can still be of use to you. I shall "
 "scout the road ahead. We need to know if we can make it to Southbay. I’ll "
@@ -1987,7 +1993,7 @@ msgstr ""
 "𐑢𐑰 𐑯𐑰𐑛 𐑑 𐑯𐑴 𐑦𐑓 𐑢𐑰 𐑒𐑨𐑯 𐑥𐑱𐑒 𐑦𐑑 𐑑 ·𐑕𐑬𐑔𐑚𐑱. 𐑲'𐑤 𐑮𐑦𐑑𐑻𐑯 𐑦𐑯 𐑩 𐑓𐑿 𐑛𐑱𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:405
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/05_The_Oldwood.cfg:403
 msgid ""
 "We have run out of time... We’ll be trapped in these woods until we die!"
 msgstr "𐑢𐑰 𐑣𐑨𐑝 𐑮𐑳𐑯 𐑬𐑑 𐑝 𐑑𐑲𐑥... 𐑢𐑰'𐑤 𐑚𐑰 𐑑𐑮𐑨𐑐𐑑 𐑦𐑯 𐑞𐑰𐑟 𐑢𐑫𐑛𐑟 𐑳𐑯𐑑𐑦𐑤 𐑢𐑰 𐑛𐑲!"
@@ -2456,7 +2462,7 @@ msgstr "·𐑒𐑤𐑽𐑢𐑪𐑑𐑻 ·𐑐𐑹𐑑"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:50
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:59
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:27
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:40
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:39
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:30
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:45
 msgid "Humans"
@@ -2465,7 +2471,7 @@ msgstr "𐑣𐑿𐑥𐑩𐑯𐑟"
 #. [side]: type=Lieutenant, id=Commander Aethyr
 #. [case]
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:40
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:530
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:527
 msgid "Commander Aethyr"
 msgstr "𐑒𐑩𐑥𐑭𐑯𐑛𐑼 ·𐑱𐑔𐑽"
 
@@ -2538,9 +2544,9 @@ msgstr "𐑣𐑽𐑴𐑦𐑒: 𐑓𐑤𐑰 𐑪𐑯 𐑞 𐑔𐑻𐑛 𐑖𐑦�
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:238
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:116
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17c_Troll_Hole.cfg:254
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:312
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:311
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:182
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:269
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:270
 msgid "Death of Lady Jessene"
 msgstr "𐑛𐑧𐑔 𐑝 𐑤𐑱𐑛𐑦 ·𐑡𐑧𐑕𐑰𐑯"
 
@@ -2856,7 +2862,7 @@ msgstr ""
 "𐑩𐑜𐑱𐑯𐑕𐑑 𐑿𐑼 𐑐𐑰𐑐𐑩𐑤."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1022
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1021
 msgid ""
 "Erm, yes... He was Caror, the arch rival of our dearly departed Lich-Lord "
 "Lenvan. He coveted the ruby, and was studying it. The only copy of his "
@@ -2867,13 +2873,13 @@ msgstr ""
 "𐑛𐑸𐑒𐑯𐑩𐑕, 𐑢𐑪𐑟 𐑐𐑧𐑑𐑮𐑩𐑓𐑲𐑛 𐑩𐑤𐑪𐑙 𐑢𐑦𐑞 𐑣𐑦𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1027
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1026
 msgid ""
 "If we make landfall outside of Southbay, we’ll be trapped. Of that I am sure!"
 msgstr "𐑦𐑓 𐑢𐑰 𐑥𐑱𐑒 𐑤𐑨𐑯𐑛𐑓𐑪𐑤 𐑬𐑑𐑕𐑲𐑛 𐑝 ·𐑕𐑬𐑔𐑚𐑱, 𐑢𐑰'𐑤 𐑚𐑰 𐑑𐑮𐑨𐑐𐑑. 𐑝 𐑞𐑨𐑑 𐑲 𐑨𐑥 𐑖𐑫𐑼!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1032
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1031
 msgid ""
 "My family was from Southbay. My father was a soldier there. The city’s sewer "
 "entrance is near that fossil of a lich."
@@ -2882,7 +2888,7 @@ msgstr ""
 "𐑯𐑽 𐑞𐑨𐑑 𐑓𐑭𐑕𐑩𐑤 𐑝 𐑩 𐑤𐑦𐑗."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1037
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1036
 msgid ""
 "Wow, this is beginning to sound dangerously like a plan. Commander Aethyr, "
 "will you join us?"
@@ -2890,7 +2896,7 @@ msgstr ""
 "𐑢𐑬𐑢, 𐑞𐑦𐑕 𐑦𐑟 𐑚𐑩𐑜𐑦𐑯𐑦𐑙 𐑑 𐑕𐑬𐑯𐑛 𐑛𐑱𐑯𐑡𐑼𐑩𐑕𐑤𐑦 𐑤𐑲𐑒 𐑩 𐑐𐑤𐑨𐑯. 𐑒𐑩𐑥𐑭𐑯𐑛𐑼 ·𐑱𐑔𐑽, 𐑢𐑦𐑤 𐑿 𐑡𐑶𐑯 𐑳𐑕?"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1042
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1041
 msgid ""
 "No. These monsters killed my family. My wife, my daughters. There is nothing "
 "left for me. I’ll stay. By the time the orcs wrestle Clearwater Port away "
@@ -2901,14 +2907,14 @@ msgstr ""
 "𐑮𐑩𐑚𐑩𐑤 𐑤𐑧𐑓𐑑!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1047
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1046
 msgid ""
 "The peasant farmers seem to like you. Who knows, maybe they’ll be of some "
 "help."
 msgstr "𐑞 𐑐𐑧𐑟𐑩𐑯𐑑 𐑓𐑸𐑥𐑼𐑟 𐑕𐑰𐑥 𐑑 𐑤𐑲𐑒 𐑿. 𐑣𐑵 𐑯𐑴𐑟, 𐑥𐑱𐑚𐑰 𐑞𐑱𐑤 𐑚𐑰 𐑝 𐑕𐑳𐑥 𐑣𐑧𐑤𐑐."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1052
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/08_Clearwater_Port.cfg:1051
 msgid ""
 "Resources are scarce, we need all of the help we can get. Be brave and fight "
 "hard, my friend!"
@@ -2953,7 +2959,7 @@ msgid "Haldric enters Southbay’s sewer"
 msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑧𐑯𐑑𐑼𐑟 ·𐑕𐑬𐑔𐑚𐑱𐑟 𐑰𐑹𐑱𐑕𐑿𐑼"
 
 #. [message]: speaker=Tan-Pulk
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:220
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:219
 #, fuzzy
 msgid ""
 "Da big bosses said we’d be in da city by winter. Bosses wrong, human-worms "
@@ -2963,12 +2969,12 @@ msgstr ""
 "𐑯 𐑲'𐑧𐑥 𐑩 tinkin- -"
 
 #. [message]: speaker=Ut'Tan-Grilg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:224
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:223
 msgid "Wait! I see a ship! Humans is coming! Smash ’em good!"
 msgstr "𐑢𐑱𐑑! 𐑲 𐑕𐑰 𐑩 𐑖𐑦𐑐! 𐑣𐑿𐑥𐑩𐑯𐑟 𐑦𐑟 𐑒𐑳𐑥𐑦𐑙! 𐑕𐑥𐑨𐑖 '𐑧𐑥 𐑜𐑫𐑛!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:247
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:246
 #, fuzzy
 msgid ""
 "Prince Haldric has arrived at Fallen Lich Point, to retrieve Lich-Lord "
@@ -2978,7 +2984,7 @@ msgstr ""
 "𐑓𐑲𐑼 𐑯 𐑛𐑸𐑒𐑯𐑩𐑕, 𐑯 𐑓𐑤𐑰 𐑦𐑯𐑑𐑫 𐑞 𐑰𐑹𐑱𐑖𐑕𐑿𐑼𐑟 𐑝 ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:272
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:270
 #, fuzzy
 #| msgid ""
 #| "Okay. Let’s un-petrify that lich and take his book, then get into the "
@@ -2991,32 +2997,32 @@ msgstr ""
 "𐑢𐑪𐑑 𐑤𐑨𐑙𐑜𐑢𐑩𐑡 𐑢𐑫𐑛 𐑞𐑨𐑑 𐑚𐑫𐑒 𐑚𐑰 𐑦𐑯?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:276
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:274
 msgid "Some pep talk. The book will probably be in the Old Wesfolk tongue."
 msgstr "𐑕𐑳𐑥 𐑐𐑧𐑐 𐑑𐑷𐑒. 𐑞 𐑚𐑫𐑒 𐑢𐑦𐑤 𐑐𐑮𐑪𐑚𐑩𐑚𐑤𐑦 𐑚𐑰 𐑦𐑯 𐑞 𐑴𐑤𐑛 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑑𐑳𐑙."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:280
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:278
 msgid "Ohh."
 msgstr "𐑴𐑴."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:284
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:282
 msgid "Just get the book, I think I should be able to translate it."
 msgstr "𐑡𐑳𐑕𐑑 𐑜𐑧𐑑 𐑞 𐑚𐑫𐑒, 𐑲 𐑔𐑦𐑙𐑒 𐑲 𐑖𐑫𐑛 𐑚𐑰 𐑱𐑚𐑩𐑤 𐑑 𐑑𐑮𐑩𐑯𐑕𐑤𐑱𐑑 𐑦𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:288
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:286
 msgid "Then, into Southbay’s sewer."
 msgstr "𐑞𐑧𐑯, 𐑦𐑯𐑑𐑫 ·𐑕𐑬𐑔𐑚𐑱𐑟 𐑰𐑹𐑱𐑕𐑿𐑼."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:292
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:290
 msgid "Right."
 msgstr "𐑮𐑲𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:316
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:314
 #, fuzzy
 msgid ""
 "There’s an odd monolith standing near here. Maybe it has something to do "
@@ -3026,12 +3032,12 @@ msgstr ""
 "𐑖𐑫𐑛 𐑦𐑯𐑝𐑧𐑕𐑑𐑦𐑜𐑱𐑑 𐑥𐑹 𐑒𐑤𐑴𐑕𐑤𐑦."
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:323
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:321
 msgid "There’s an odd monolith standing near here."
 msgstr "𐑞𐑺'𐑟 𐑩𐑯 𐑪𐑛 𐑥𐑭𐑯𐑩𐑤𐑦𐑔 𐑕𐑑𐑨𐑯𐑛𐑦𐑙 𐑯𐑽 𐑣𐑽."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:328
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:326
 msgid ""
 "Haldric, this looks like a job for you, probably something to do with the "
 "lich. Maybe you should get yourself over here."
@@ -3040,7 +3046,7 @@ msgstr ""
 "𐑖𐑫𐑛 𐑜𐑧𐑑 𐑿𐑼𐑕𐑧𐑤𐑓 𐑴𐑝𐑼 𐑣𐑽."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:347
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:345
 #, fuzzy
 msgid ""
 "This monolith was erected by me, ― (<i>chipped away</i>), First Mage of the "
@@ -3053,12 +3059,12 @@ msgstr ""
 "𐑕𐑐𐑧𐑤 𐑩 𐑯𐑴𐑚𐑤 𐑝 𐑞 𐑤𐑲𐑯 𐑝 𐑒𐑦𐑙𐑟 𐑖𐑫𐑛 𐑳𐑑𐑼 𐑞 𐑓𐑪𐑤𐑴𐑦𐑙..."
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:372
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:370
 msgid "I think I’ll say that magic phrase."
 msgstr "𐑲 𐑔𐑦𐑙𐑒 𐑲'𐑤 𐑕𐑱 𐑞𐑨𐑑 𐑥𐑨𐑡𐑦𐑒 𐑓𐑮𐑱𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:391
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:389
 #, fuzzy
 #| msgid ""
 #| "The lich is free! Let’s bash him and grab that book. That sounds like a "
@@ -3071,130 +3077,130 @@ msgstr ""
 "·𐑡𐑧𐑕𐑰𐑯!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:395
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:393
 msgid "Hmph! You’re just happy because that monolith proves your paternity!"
 msgstr "𐑣𐑥𐑝! 𐑿'𐑼 𐑡𐑳𐑕𐑑 𐑣𐑨𐑐𐑦 𐑚𐑦𐑒𐑪𐑟 𐑞𐑨𐑑 𐑥𐑭𐑯𐑩𐑤𐑦𐑔 𐑐𐑮𐑵𐑝𐑟 𐑿𐑼 𐑐𐑩𐑑𐑻𐑯𐑦𐑑𐑰!"
 
 #. [message]: speaker=Lich-Lord Caror
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:399
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:397
 msgid "Free, I’m free, and I feel the Ruby of Fire! It will be mine."
 msgstr "𐑓𐑮𐑰, 𐑲'𐑧𐑥 𐑓𐑮𐑰, 𐑯 𐑲 𐑓𐑰𐑤 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼! 𐑦𐑑 𐑢𐑦𐑤 𐑚𐑰 𐑥𐑲𐑯."
 
 #. [message]: speaker=Minister Edren
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:403
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:401
 msgid "No you won’t, you soldier of darkness!"
 msgstr "𐑯𐑴 𐑿 𐑢𐑴𐑯𐑑, 𐑿 𐑕𐑴𐑤𐑡𐑼 𐑝 𐑛𐑸𐑒𐑯𐑩𐑕!"
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:409
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:407
 msgid "I think I’ll wait a while before uttering any magic phrases."
 msgstr "𐑲 𐑔𐑦𐑙𐑒 𐑲'𐑤 𐑢𐑱𐑑 𐑩 𐑢𐑲𐑤 𐑚𐑦𐑓𐑹 𐑳𐑑𐑼𐑦𐑙 𐑧𐑯𐑦 𐑥𐑨𐑡𐑦𐑒 𐑓𐑮𐑱𐑟𐑩𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:414
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:412
 msgid "We have more pressing matters to deal with before we free that lich."
 msgstr "𐑢𐑰 𐑣𐑨𐑝 𐑥𐑹 𐑐𐑮𐑧𐑕𐑦𐑙 𐑥𐑨𐑑𐑼𐑟 𐑑 𐑛𐑰𐑤 𐑢𐑦𐑞 𐑚𐑦𐑓𐑹 𐑢𐑰 𐑓𐑮𐑰 𐑞𐑨𐑑 𐑤𐑦𐑗."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:419
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:417
 msgid "Afraid you’ll find out you’re not of the line of Kings?"
 msgstr "𐑩𐑓𐑮𐑱𐑛 𐑿'𐑤 𐑓𐑲𐑯𐑛 𐑬𐑑 𐑿'𐑼 𐑯𐑪𐑑 𐑝 𐑞 𐑤𐑲𐑯 𐑝 𐑒𐑦𐑙𐑟?"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:429
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:427
 msgid "This sounds like a job for Prince Haldric, hopefully."
 msgstr "𐑞𐑦𐑕 𐑕𐑬𐑯𐑛𐑟 𐑤𐑲𐑒 𐑩 𐑡𐑪𐑚 𐑓𐑹 𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑣𐑴𐑐𐑓𐑩𐑤𐑰."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:442
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:440
 msgid "The Lich-Lord is already free."
 msgstr "𐑞 𐑤𐑦𐑗-𐑤𐑹𐑛 𐑦𐑟 𐑷𐑤𐑮𐑧𐑛𐑦 𐑓𐑮𐑰."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:465
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:462
 msgid "NW — Southbay."
 msgstr "NW - ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:470
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:467
 #, fuzzy
 msgid "More like ‘NW — Every orc on the Isle’. Hmph!"
 msgstr "𐑥𐑹 𐑤𐑲𐑒 NW - 𐑧𐑝𐑮𐑦 𐑹𐑒 𐑪𐑯 𐑞 𐑲𐑤. 𐑣𐑥𐑝!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:501
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:498
 #, fuzzy
 msgid "We have the book! Let’s get out of here!"
 msgstr "𐑢𐑰 𐑣𐑨𐑝 𐑞 𐑚𐑫𐑒, 𐑤𐑧𐑑'𐑕 𐑜𐑧𐑑 𐑬𐑑 𐑝 𐑣𐑽!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:506
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:503
 msgid "Sounds good to me."
 msgstr "𐑕𐑬𐑯𐑛𐑟 𐑜𐑫𐑛 𐑑 𐑥𐑰."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:519
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:516
 msgid "I feel like I’m forgetting something. Ohh, the book!"
 msgstr "𐑲 𐑓𐑰𐑤 𐑤𐑲𐑒 𐑲'𐑧𐑥 𐑓𐑼𐑜𐑧𐑑𐑦𐑙 𐑕𐑳𐑥𐑔𐑦𐑙. 𐑴𐑴, 𐑞 𐑚𐑫𐑒!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:529
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:526
 msgid "Prince Haldric must be the first into the sewers of Southbay."
 msgstr "𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑥𐑳𐑕𐑑 𐑚𐑰 𐑞 𐑓𐑻𐑕𐑑 𐑦𐑯𐑑𐑫 𐑞 𐑰𐑹𐑱𐑖𐑕𐑿𐑼𐑟 𐑝 ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:558
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:555
 msgid "Rarlg"
 msgstr "𐑮𐑸𐑤𐑜"
 
 #. [message]: speaker=Rarlg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:562
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:559
 msgid "Rarlg — argh, a raul-rarlg!"
 msgstr "𐑮𐑸𐑤𐑜 - 𐑸𐑜, 𐑩 𐑮𐑪𐑤-𐑮𐑸𐑤𐑜!"
 
 #. [message]: speaker=Prince Haldric
 #. [message]: speaker=Ut'Tan-Grilg
 #. [message]: speaker=Tan-Pulk
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:566
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:571
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:575
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:563
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:568
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:572
 msgid "Oh my!"
 msgstr "𐑴 𐑥𐑲!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:579
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:576
 msgid "And he brought a friend."
 msgstr "𐑯 𐑣𐑰 𐑚𐑮𐑷𐑑 𐑩 𐑓𐑮𐑧𐑯𐑛."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:586
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:583
 msgid "Raul-Rarlg"
 msgstr "𐑮𐑪𐑤-𐑮𐑸𐑤𐑜"
 
 #. [message]: speaker=Lich-Lord Caror
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:597
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:594
 msgid "So close. So close."
 msgstr "𐑕𐑴 𐑒𐑤𐑴𐑟. 𐑕𐑴 𐑒𐑤𐑴𐑟."
 
 #. [message]: speaker=second_unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:602
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:599
 msgid "I found the book in what was left of his robes! Let’s get out of here!"
 msgstr "𐑲 𐑓𐑬𐑯𐑛 𐑞 𐑚𐑫𐑒 𐑦𐑯 𐑢𐑪𐑑 𐑢𐑪𐑟 𐑤𐑧𐑓𐑑 𐑝 𐑣𐑦𐑟 𐑮𐑴𐑚𐑟! 𐑤𐑧𐑑'𐑕 𐑜𐑧𐑑 𐑬𐑑 𐑝 𐑣𐑽!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:616
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:613
 #, fuzzy
 msgid ""
 "We have the book and the orcs are out of our way. Let’s get out of here!"
 msgstr "𐑲 𐑓𐑬𐑯𐑛 𐑞 𐑚𐑫𐑒 𐑦𐑯 𐑢𐑪𐑑 𐑢𐑪𐑟 𐑤𐑧𐑓𐑑 𐑝 𐑣𐑦𐑟 𐑮𐑴𐑚𐑟! 𐑤𐑧𐑑'𐑕 𐑜𐑧𐑑 𐑬𐑑 𐑝 𐑣𐑽!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:638
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:635
 msgid "I can hear their reinforcements coming! We’re trapped! All is lost!"
 msgstr "𐑲 𐑒𐑨𐑯 𐑣𐑽 𐑞𐑺 𐑮𐑦𐑦𐑯𐑓𐑹𐑕𐑥𐑩𐑯𐑑𐑕 𐑒𐑳𐑥𐑦𐑙! 𐑢𐑰'𐑼 𐑑𐑮𐑨𐑐𐑑! 𐑷𐑤 𐑦𐑟 𐑤𐑪𐑕𐑑!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:656
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/09_Fallen_Lich_Point.cfg:653
 msgid "Sewer — Danger Keep Out!"
 msgstr "𐑰𐑹𐑱𐑕𐑿𐑼 - 𐑛𐑱𐑯𐑡𐑼 𐑒𐑰𐑐 𐑬𐑑!"
 
@@ -3391,7 +3397,7 @@ msgid "King Addroran IX"
 msgstr "·𐑒𐑦𐑙 ·𐑨𐑛𐑮𐑹𐑨𐑯 𐑞 ·𐑯𐑲𐑯𐑔"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:94
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:93
 msgid ""
 "Prince Haldric has emerged from the sewers of Southbay in the very heart of "
 "the city. After some commotion, he gains an audience with the King of "
@@ -3401,17 +3407,17 @@ msgstr ""
 "𐑭𐑓𐑑𐑼 𐑕𐑳𐑥 𐑒𐑪𐑥𐑴𐑖𐑩𐑯, 𐑣𐑰 𐑜𐑱𐑯𐑟 𐑩𐑯 𐑷𐑛𐑦𐑩𐑯𐑕 𐑢𐑦𐑞 𐑞 𐑒𐑦𐑙 𐑝 ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:99
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:98
 msgid "So, Prince, you bring refugees, but do you bring swords as well?"
 msgstr "𐑕𐑴, 𐑐𐑮𐑦𐑯𐑕, 𐑿 𐑚𐑮𐑦𐑙 𐑮𐑧𐑓𐑿𐑡𐑰𐑟, 𐑚𐑳𐑑 𐑛𐑵 𐑿 𐑚𐑮𐑦𐑙 𐑕𐑹𐑛𐑟 𐑨𐑟 𐑢𐑧𐑤?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:103
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:102
 msgid "I bear both, and all are loyal to the King of Southbay!"
 msgstr "𐑲 𐑚𐑺 𐑚𐑴𐑔, 𐑯 𐑷𐑤 𐑸 𐑤𐑶𐑩𐑤 𐑑 𐑞 𐑒𐑦𐑙 𐑝 ·𐑕𐑬𐑔𐑚𐑱!"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:107
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:106
 msgid ""
 "I knew you as a boy, and your people have preceded you. Your father was an "
 "honorable man, and so are you. Aren’t you the king now?"
@@ -3420,12 +3426,12 @@ msgstr ""
 "𐑸 𐑿. 𐑸𐑯𐑑 𐑿 𐑞 𐑒𐑦𐑙 𐑯𐑬?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:111
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:110
 msgid "A king with no land and no crown is no king, my Lord."
 msgstr "𐑩 𐑒𐑦𐑙 𐑢𐑦𐑞 𐑯𐑴 𐑤𐑨𐑯𐑛 𐑯 𐑯𐑴 𐑒𐑮𐑬𐑯 𐑦𐑟 𐑯𐑴 𐑒𐑦𐑙, 𐑥𐑲 𐑤𐑹𐑛."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:115
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:114
 msgid ""
 "It is so. These are dark days to live through, my young prince. You’ve done "
 "your father proud. Far better than my legacy, a dead adventurer and a "
@@ -3436,12 +3442,12 @@ msgstr ""
 "𐑖𐑫𐑛 𐑧𐑯𐑛 𐑢𐑦𐑞 𐑥𐑲 𐑒𐑦𐑙𐑛𐑩𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:119
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:118
 msgid "You should not say such things!"
 msgstr "𐑿 𐑖𐑫𐑛 𐑯𐑪𐑑 𐑕𐑱 𐑕𐑳𐑗 𐑔𐑦𐑙𐑟!"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:124
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:123
 msgid ""
 "Hmph! It matters little now. What’s this? You bring a Wesfolk waif with you. "
 "Put her out with the others!"
@@ -3450,19 +3456,19 @@ msgstr ""
 "𐑞 𐑳𐑞𐑼𐑟!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:128
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:127
 msgid "You’ve put my people out in the snow? Prepare to meet your fate you—"
 msgstr "𐑿'𐑝 𐑐𐑫𐑑 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤 𐑬𐑑 𐑦𐑯 𐑞 𐑕𐑯𐑴? 𐑐𐑮𐑰𐑐𐑺 𐑑 𐑥𐑰𐑑 𐑿𐑼 𐑓𐑱𐑑 𐑿- -"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:132
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:131
 msgid ""
 "She and her people have been of great service to me. Open the gates, let "
 "them in."
 msgstr "𐑖𐑰 𐑯 𐑣𐑻 𐑐𐑰𐑐𐑩𐑤 𐑣𐑨𐑝 𐑚𐑰𐑯 𐑝 𐑜𐑮𐑱𐑑 𐑕𐑻𐑝𐑦𐑕 𐑑 𐑥𐑰. 𐑴𐑐𐑩𐑯 𐑞 𐑜𐑱𐑑𐑕, 𐑤𐑧𐑑 𐑞𐑧𐑥 𐑦𐑯."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:136
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:135
 msgid ""
 "What? On your word alone, boy? And what of the other Wesfolk that have "
 "drifted to our gate?"
@@ -3470,12 +3476,12 @@ msgstr ""
 "𐑢𐑪𐑑? 𐑪𐑯 𐑿𐑼 𐑢𐑻𐑛 𐑩𐑤𐑴𐑯, 𐑚𐑶? 𐑯 𐑢𐑪𐑑 𐑝 𐑞 𐑳𐑞𐑼 ·𐑢𐑧𐑕𐑓𐑴𐑒 𐑞𐑨𐑑 𐑣𐑨𐑝 𐑛𐑮𐑦𐑓𐑑𐑩𐑛 𐑑 𐑬𐑼 𐑜𐑱𐑑?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:140
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:139
 msgid "Let them all in! For the sake of humanity on this isle!"
 msgstr "𐑤𐑧𐑑 𐑞𐑧𐑥 𐑷𐑤 𐑦𐑯! 𐑓𐑹 𐑞 𐑕𐑱𐑒 𐑝 𐑣𐑿𐑥𐑨𐑯𐑦𐑑𐑦 𐑪𐑯 𐑞𐑦𐑕 𐑲𐑤!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:144
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:143
 #, fuzzy
 #| msgid ""
 #| "And because I can sweeten the deal. I can save the lives of all of the "
@@ -3494,12 +3500,12 @@ msgstr ""
 "𐑯𐑧𐑒𐑕𐑑."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:148
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:147
 msgid "Hmm... Very well. I so swear. Speak."
 msgstr "𐑣𐑥... 𐑝𐑧𐑮𐑦 𐑢𐑧𐑤. 𐑲 𐑕𐑴 𐑕𐑢𐑺. 𐑕𐑐𐑰𐑒."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:152
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:151
 #, fuzzy
 msgid ""
 "First, I <i>can</i> translate the book that will allow Haldric to use the "
@@ -3509,7 +3515,7 @@ msgstr ""
 "𐑖𐑫𐑛 𐑣𐑧𐑤𐑐 𐑢𐑦𐑞 𐑢𐑪𐑑 𐑥𐑳𐑕𐑑 𐑒𐑳𐑥."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:156
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:155
 msgid ""
 "Second, I know the way to the mysterious lands of the east. Addroran, I was "
 "your son’s navigator and companion. Believe me, you must go east."
@@ -3518,18 +3524,18 @@ msgstr ""
 "𐑯𐑨𐑝𐑩𐑜𐑱𐑑𐑻 𐑯 𐑒𐑩𐑥𐑐𐑨𐑯𐑦𐑩𐑯. 𐑚𐑦𐑤𐑰𐑝 𐑥𐑰, 𐑿 𐑥𐑳𐑕𐑑 𐑜𐑴 𐑰𐑕𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:160
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:159
 #, fuzzy
 msgid "Compan— What?"
 msgstr "Compan- - 𐑢𐑪𐑑?"
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:165
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:164
 msgid "She’s just full of surprises."
 msgstr "𐑖𐑰'𐑟 𐑡𐑳𐑕𐑑 𐑓𐑫𐑤 𐑝 𐑕𐑻𐑐𐑮𐑲𐑟𐑦𐑟."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:169
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:168
 msgid ""
 "I was the navigator. Haldric, your people simply washed up here long ago, "
 "but my people came here on purpose. You’d all still be herding sheep and "
@@ -3540,7 +3546,7 @@ msgstr ""
 "𐑓𐑹 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:173
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:172
 msgid ""
 "Some favor your people did for us. Why flee at all? And why east? We’ve "
 "already repelled one orcish assault. We should be working toward taking back "
@@ -3550,7 +3556,7 @@ msgstr ""
 "𐑹𐑒𐑦𐑖 𐑩𐑕𐑪𐑤𐑑. 𐑢𐑰 𐑖𐑫𐑛 𐑚𐑰 𐑢𐑻𐑒𐑦𐑙 𐑑𐑫𐑢𐑹𐑛 𐑑𐑱𐑒𐑦𐑙 𐑚𐑨𐑒 𐑞 𐑲𐑤."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:177
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:176
 msgid ""
 "This is no time for bravado. You must head east because my people came from "
 "the west, which is teeming with every form of enemy and monster imaginable. "
@@ -3563,7 +3569,7 @@ msgstr ""
 "𐑛𐑧𐑛."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:181
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:180
 msgid ""
 "Learn the lesson of my people. If we had fled here while even one of our "
 "great cities still stood we could have taken this Isle with ease. But we "
@@ -3577,7 +3583,7 @@ msgstr ""
 "𐑓𐑮𐑪𐑥 𐑒𐑳𐑥𐑦𐑙."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:185
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:184
 #, fuzzy
 #| msgid ""
 #| "Hmm. There is wisdom in your words, and my end should be in this place. "
@@ -3597,12 +3603,12 @@ msgstr ""
 "𐑐𐑮𐑩𐑝𐑦𐑠𐑩𐑯𐑛 𐑖𐑦𐑐𐑕!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:189
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:188
 msgid "Don’t you intend to come with us?"
 msgstr "𐑛𐑴𐑯𐑑 𐑿 𐑦𐑯𐑑𐑧𐑯𐑛 𐑑 𐑒𐑳𐑥 𐑢𐑦𐑞 𐑳𐑕?"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:193
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:192
 #, fuzzy
 #| msgid ""
 #| "No. Flee, and flee east. It is my duty to hold this city as long as I can "
@@ -3618,7 +3624,7 @@ msgstr ""
 "𐑦𐑝𐑨𐑒𐑘𐑩𐑢𐑱𐑖𐑩𐑯."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:197
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:196
 msgid ""
 "King, there will be a new kingdom in the east, and the bulk of the fleet "
 "will bear the flag of Southbay. A new throne and new lands await you in the "
@@ -3628,7 +3634,7 @@ msgstr ""
 "·𐑕𐑬𐑔𐑚𐑱. 𐑩 𐑯𐑿 𐑔𐑮𐑴𐑯 𐑯 𐑯𐑿 𐑤𐑨𐑯𐑛𐑟 𐑩𐑢𐑱𐑑 𐑿 𐑦𐑯 𐑞 𐑰𐑕𐑑."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:201
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:200
 msgid ""
 "My bloodline has ended with my sons, and I am old. Let the ships take the "
 "women, children, and young men first. A new kingdom must be born of vital "
@@ -3640,7 +3646,7 @@ msgstr ""
 "𐑕𐑑𐑦𐑤 𐑝 𐑕𐑳𐑥 𐑝𐑨𐑤𐑿. 𐑢𐑰 𐑢𐑦𐑤 𐑥𐑱𐑒 𐑞 𐑹𐑒𐑕 𐑐𐑱 𐑛𐑽𐑤𐑦 𐑢𐑧𐑯 𐑞𐑱 𐑒𐑳𐑥 𐑑 𐑑𐑱𐑒 𐑞𐑦𐑕 𐑐𐑤𐑱𐑕!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:205
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:204
 msgid ""
 "If there is no other way. May the bards forever sing of the valor of the "
 "Kings of Southbay! Jessene, about that book?"
@@ -3649,7 +3655,7 @@ msgstr ""
 "𐑩𐑚𐑬𐑑 𐑞𐑨𐑑 𐑚𐑫𐑒?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:209
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/11_Southbay_in_Winter.cfg:208
 msgid ""
 "I’ll begin my translation. Oh, and you should seal up the sewer entrance."
 msgstr "𐑲'𐑤 𐑚𐑩𐑜𐑦𐑯 𐑥𐑲 𐑑𐑮𐑩𐑯𐑕𐑤𐑱𐑖𐑩𐑯. 𐑴, 𐑯 𐑿 𐑖𐑫𐑛 𐑕𐑰𐑤 𐑳𐑐 𐑞 𐑰𐑹𐑱𐑕𐑿𐑼 𐑩𐑯𐑑𐑮𐑭𐑯𐑕."
@@ -3705,7 +3711,7 @@ msgid "Death of Lord Typhon"
 msgstr "𐑛𐑧𐑔 𐑝 𐑤𐑹𐑛 ·𐑑𐑲𐑓𐑪𐑯"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:414
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:413
 msgid ""
 "Several months pass. Jessene has translated Lich-Lord Caror’s Book of Fire "
 "and Darkness. Prince Haldric is busy probing the secrets of the Ruby of Fire."
@@ -3714,12 +3720,12 @@ msgstr ""
 "𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑦𐑟 𐑚𐑦𐑟𐑰 𐑐𐑮𐑴𐑚𐑦𐑙 𐑞 𐑕𐑰𐑒𐑮𐑩𐑑𐑕 𐑝 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:419
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:418
 msgid "I think I’ve figured something out. Look."
 msgstr "𐑲 𐑔𐑦𐑙𐑒 𐑲'𐑝 𐑓𐑦𐑜𐑘𐑻𐑛 𐑕𐑳𐑥𐑔𐑦𐑙 𐑬𐑑. 𐑤𐑫𐑒."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:443
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:442
 msgid ""
 "Ouch! Hot, hot, hot! Gee, somebody should really attach this thing to a "
 "scepter or something! I think I’ll save it for closer-ranged combat for now."
@@ -3728,12 +3734,12 @@ msgstr ""
 "𐑔𐑦𐑙𐑒 𐑲'𐑤 𐑕𐑱𐑝 𐑦𐑑 𐑓𐑹 𐑒𐑤𐑴𐑕𐑼-𐑮𐑱𐑯𐑡𐑛 𐑒𐑪𐑥𐑚𐑨𐑑 𐑓𐑹 𐑯𐑬."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:448
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:447
 msgid "Watch it! Well, at least you’re improving."
 msgstr "𐑢𐑪𐑡 𐑦𐑑! 𐑢𐑧𐑤, 𐑨𐑑 𐑤𐑰𐑕𐑑 𐑿'𐑼 𐑦𐑥𐑐𐑮𐑵𐑝𐑦𐑙."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:452
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:451
 msgid ""
 "Humph. Fool of a boy’s just gonna burn us all up. Humans, always playing at "
 "being wizards."
@@ -3742,19 +3748,19 @@ msgstr ""
 "𐑢𐑦𐑟𐑼𐑛𐑟."
 
 #. [message]: speaker=Southbay Guard 1
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:457
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:456
 msgid "Orcs sighted! They’ve seized the frontier! To arms! To arms!"
 msgstr "𐑹𐑒𐑕 𐑕𐑲𐑑𐑩𐑛! 𐑞𐑱'𐑝 𐑕𐑰𐑟𐑛 𐑞 𐑓𐑮𐑪𐑯𐑑𐑽! 𐑑 𐑸𐑥𐑟! 𐑑 𐑸𐑥𐑟!"
 
 #. [message]: speaker=Sir Ladoc
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:461
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:888
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:460
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:885
 msgid "For the glory of Southbay!"
 msgstr "𐑓𐑹 𐑞 𐑜𐑤𐑹𐑦 𐑝 ·𐑕𐑬𐑔𐑚𐑱!"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:465
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:464
 msgid ""
 "Prince Haldric, I’ll concentrate on holding Southbay. You must defeat the "
 "orcs. The ships aren’t ready yet. We must defeat this army of orcs to buy us "
@@ -3765,27 +3771,27 @@ msgstr ""
 "𐑷𐑤 𐑢𐑦𐑞 𐑞𐑨𐑑 𐑮𐑵𐑚𐑰!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:469
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:468
 msgid "Very well. I’ll do my best."
 msgstr "𐑝𐑧𐑮𐑦 𐑢𐑧𐑤. 𐑲'𐑤 𐑛𐑵 𐑥𐑲 𐑚𐑧𐑕𐑑."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:482
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:481
 msgid "Lord Typhon"
 msgstr "𐑤𐑹𐑛 ·𐑑𐑲𐑓𐑪𐑯"
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:515
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:514
 msgid "I come seeking the Crown Prince!"
 msgstr "𐑲 𐑒𐑳𐑥 𐑕𐑰𐑒𐑦𐑙 𐑞 𐑒𐑮𐑬𐑯 𐑐𐑮𐑦𐑯𐑕!"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:519
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:518
 msgid "Who is this fish man?"
 msgstr "𐑣𐑵 𐑦𐑟 𐑞𐑦𐑕 𐑓𐑦𐑖 𐑥𐑨𐑯?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:523
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:522
 #, fuzzy
 msgid ""
 "He’s a large part of the reason your son made it to the lands of the east. "
@@ -3798,17 +3804,17 @@ msgstr ""
 "𐑐𐑶𐑯𐑑𐑕 𐑯 fishhooks. 𐑦𐑑'𐑕 𐑛𐑦𐑓𐑦𐑒𐑩𐑤𐑑 𐑑 𐑚𐑰 𐑩 𐑚𐑤𐑨𐑒𐑕𐑥𐑦𐑔 𐑢𐑧𐑯 𐑿 𐑤𐑦𐑝 𐑩𐑯𐑛𐑻𐑢𐑪𐑑𐑻."
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:527
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:526
 msgid "Indeed it is. But where is the Prince?"
 msgstr "𐑦𐑯𐑛𐑰𐑛 𐑦𐑑 𐑦𐑟. 𐑚𐑳𐑑 𐑢𐑺 𐑦𐑟 𐑞 𐑐𐑮𐑦𐑯𐑕?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:531
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:530
 msgid "The Crown Prince is dead. But we have need of your services again—"
 msgstr "𐑞 𐑒𐑮𐑬𐑯 𐑐𐑮𐑦𐑯𐑕 𐑦𐑟 𐑛𐑧𐑛. 𐑚𐑳𐑑 𐑢𐑰 𐑣𐑨𐑝 𐑯𐑰𐑛 𐑝 𐑿𐑼 𐑕𐑻𐑝𐑦𐑕𐑩𐑟 𐑩𐑜𐑱𐑯- -"
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:535
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:534
 msgid "Under the same terms?"
 msgstr "𐑳𐑯𐑛𐑼 𐑞 𐑕𐑱𐑥 𐑑𐑻𐑥𐑟?"
 
@@ -3817,16 +3823,16 @@ msgstr "𐑳𐑯𐑛𐑼 𐑞 𐑕𐑱𐑥 𐑑𐑻𐑥𐑟?"
 #. [message]: speaker=Lord Aryad
 #. [message]: speaker=Lord El’Isomithir
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:539
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:424
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:428
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:141
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:149
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:538
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:421
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:425
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:134
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:142
 msgid "Agreed."
 msgstr "𐑩𐑜𐑮𐑰𐑛."
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:543
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:542
 #, fuzzy
 #| msgid ""
 #| "Good. We need the steel for our own war in the deep. I formally place the "
@@ -3839,37 +3845,37 @@ msgstr ""
 "𐑛𐑦𐑕𐑐𐑴𐑟𐑩𐑤!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:548
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:547
 msgid "You can now recruit merfolk!"
 msgstr ""
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:564
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:563
 msgid "Make haste. We must secure the frontier or it’s all over!"
 msgstr "𐑥𐑱𐑒 𐑣𐑱𐑕𐑑. 𐑢𐑰 𐑥𐑳𐑕𐑑 𐑕𐑦𐑒𐑘𐑫𐑼 𐑞 𐑓𐑮𐑪𐑯𐑑𐑽 𐑹 𐑦𐑑'𐑕 𐑷𐑤 𐑴𐑝𐑼!"
 
 #. [event]
 #. [unit_type]: id=Familiar, race=undead
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:579
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:291
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:577
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:290
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/14_Rough_Landing.cfg:367
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:461
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:259
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:247
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:459
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:258
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:249
 #: data/campaigns/The_Rise_Of_Wesnoth/units/Familiar.cfg:4
 msgid "Familiar"
 msgstr "𐑓𐑩𐑥𐑦𐑤𐑦𐑼"
 
 #. [event]
 #. [side]: type=Jevyan Cloaked, id=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:592
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:268
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:47
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:589
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:267
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:49
 msgid "Lich-Lord Jevyan"
 msgstr "𐑤𐑦𐑗-𐑤𐑹𐑛 ·𐑡𐑧𐑝𐑾𐑯"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:599
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:596
 msgid ""
 "King Addroran, your day is done. Prepare to be ground to dust. If you’re "
 "lucky I may raise you from death for my own amusement. Oh, and what’s this? "
@@ -3879,18 +3885,18 @@ msgstr ""
 "𐑓𐑮𐑪𐑥 𐑛𐑧𐑔 𐑓𐑹 𐑥𐑲 𐑴𐑯 𐑨𐑥𐑿𐑟𐑥𐑩𐑯𐑑. 𐑴, 𐑯 𐑢𐑪𐑑'𐑕 𐑞𐑦𐑕? 𐑲 𐑕𐑧𐑯𐑕, 𐑲 𐑕𐑧𐑯𐑕 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:603
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:600
 msgid ""
 "You monster! You’ve betrayed our people — to ally yourself with these orcs?!"
 msgstr "𐑿 𐑥𐑪𐑯𐑕𐑑𐑼! 𐑿'𐑝 𐑚𐑦𐑑𐑮𐑱𐑛 𐑬𐑼 𐑐𐑰𐑐𐑩𐑤 - 𐑑 𐑨𐑤𐑲 𐑿𐑼𐑕𐑧𐑤𐑓 𐑢𐑦𐑞 𐑞𐑰𐑟 𐑹𐑒𐑕?!"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:606
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:603
 msgid "Fool Prince"
 msgstr "𐑓𐑵𐑤 𐑐𐑮𐑦𐑯𐑕"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:610
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:607
 msgid ""
 "Fool girl! My ambition is boundless; I will survive to rule the orcs and all "
 "else. That is more than can be said for you. King Addroran, meet your son — "
@@ -3900,85 +3906,85 @@ msgstr ""
 "𐑞𐑨𐑯 𐑒𐑨𐑯 𐑚𐑰 𐑕𐑧𐑛 𐑓𐑹 𐑿. ·𐑒𐑦𐑙 ·𐑨𐑛𐑮𐑹𐑨𐑯, 𐑥𐑰𐑑 𐑿𐑼 𐑕𐑳𐑯 - 𐑿'𐑤 𐑚𐑰 𐑡𐑶𐑯𐑦𐑙 𐑣𐑦𐑥 𐑕𐑵𐑯 𐑦𐑯𐑳𐑓."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:614
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:611
 msgid "NO!"
 msgstr "𐑯𐑴!"
 
 #. [message]: speaker=Fool Prince
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:618
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:615
 msgid "Fath-er! Join... us..."
 msgstr "𐑓𐑨𐑔-𐑩𐑩! 𐑡𐑶𐑯... 𐑳𐑕..."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:622
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:619
 msgid "His older brother was more attractive..."
 msgstr "𐑣𐑦𐑟 𐑴𐑤𐑛𐑼 𐑚𐑮𐑳𐑞𐑼 𐑢𐑪𐑟 𐑥𐑹 𐑩𐑑𐑮𐑨𐑒𐑑𐑦𐑝..."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:665
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:662
 msgid ""
 "Their reserves are arriving, and we haven’t secured the frontier! We’re dead!"
 msgstr "𐑞𐑺 𐑮𐑦𐑟𐑻𐑝𐑟 𐑸 𐑻𐑲𐑝𐑦𐑙, 𐑯 𐑢𐑰 𐑣𐑨𐑝𐑯𐑑 𐑕𐑦𐑒𐑘𐑫𐑼𐑛 𐑞 𐑓𐑮𐑪𐑯𐑑𐑽! 𐑢𐑰'𐑼 𐑛𐑧𐑛!"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:682
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:679
 msgid "Southbay"
 msgstr "·𐑕𐑬𐑔𐑚𐑱"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:702
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:699
 msgid "To Clearwater Port"
 msgstr "𐑑 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:722
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:719
 msgid "To the Midlands &amp; Oldwood"
 msgstr "𐑑 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟 &𐑨𐑥𐑐; ·𐑴𐑤𐑛𐑢𐑫𐑛"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:742
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:739
 #, fuzzy
 msgid "To the Northrun"
 msgstr "𐑑 𐑞 Northrun"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:762
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:759
 msgid "To the Midlands"
 msgstr "𐑑 𐑞 𐑥𐑦𐑛𐑤𐑨𐑯𐑛𐑟"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:782
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:779
 msgid "New Southbay"
 msgstr "𐑯𐑿 ·𐑕𐑬𐑔𐑚𐑱"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:802
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:799
 msgid "They sealed it, there is no escape for you!"
 msgstr "𐑞𐑱 𐑕𐑰𐑤𐑛 𐑦𐑑, 𐑞𐑺 𐑦𐑟 𐑯𐑴 𐑦𐑕𐑒𐑱𐑐 𐑓𐑹 𐑿!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:816
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:813
 msgid "I am finished."
 msgstr "𐑲 𐑨𐑥 𐑓𐑦𐑯𐑦𐑖𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:820
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:817
 msgid "We needed him to hold Southbay. We’re done for!"
 msgstr "𐑢𐑰 𐑯𐑰𐑛𐑩𐑛 𐑣𐑦𐑥 𐑑 𐑣𐑴𐑤𐑛 ·𐑕𐑬𐑔𐑚𐑱. 𐑢𐑰'𐑼 𐑛𐑳𐑯 𐑓𐑹!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:833
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:830
 msgid "We’ve defeated the orcs. Let’s rig the ships and get out of here."
 msgstr "𐑢𐑰'𐑝 𐑛𐑦𐑓𐑰𐑑𐑩𐑛 𐑞 𐑹𐑒𐑕. 𐑤𐑧𐑑'𐑕 𐑮𐑦𐑜 𐑞 𐑖𐑦𐑐𐑕 𐑯 𐑜𐑧𐑑 𐑬𐑑 𐑝 𐑣𐑽."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:837
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:834
 msgid ""
 "Oh, for my sons... — As we agreed. I will hold Southbay until my last breath."
 msgstr "𐑴, 𐑓𐑹 𐑥𐑲 𐑕𐑳𐑯𐑟... - 𐑨𐑟 𐑢𐑰 𐑩𐑜𐑮𐑰𐑛. 𐑲 𐑢𐑦𐑤 𐑣𐑴𐑤𐑛 ·𐑕𐑬𐑔𐑚𐑱 𐑳𐑯𐑑𐑦𐑤 𐑥𐑲 𐑤𐑭𐑕𐑑 𐑚𐑮𐑧𐑔."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:841
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:838
 #, fuzzy
 #| msgid ""
 #| "With the help of the Merfolk, and my knowledge of an island that will "
@@ -3993,7 +3999,7 @@ msgstr ""
 "𐑐𐑶𐑯𐑑, 𐑢𐑰 𐑖𐑫𐑛 𐑚𐑰 𐑱𐑚𐑩𐑤 𐑑 𐑧𐑥𐑚𐑸𐑒 𐑓𐑹 𐑞 𐑜𐑮𐑱𐑑 𐑤𐑨𐑯𐑛𐑟 𐑞𐑨𐑑 𐑸 𐑑 𐑞 𐑰𐑕𐑑."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:845
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:842
 #, fuzzy
 msgid ""
 "What I don’t like is the fact that Lich-Lord Jevyan, after whom our very "
@@ -4004,7 +4010,7 @@ msgstr ""
 "𐑯𐑱𐑥𐑛, 𐑚𐑦𐑑𐑮𐑱𐑛 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤. 𐑑 𐑥𐑱𐑒 𐑥𐑨𐑑𐑼𐑟 𐑢𐑻𐑕, 𐑣𐑰 𐑯𐑴𐑟 𐑞𐑨𐑑 𐑿 𐑣𐑨𐑝 𐑞𐑨𐑑 𐑮𐑵𐑚𐑰."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:849
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:846
 msgid ""
 "There’s not much we can do about that now. I dub this fine ship the Eldaric, "
 "in honor of my father. About that island..."
@@ -4013,12 +4019,12 @@ msgstr ""
 "𐑓𐑭𐑞𐑼. 𐑩𐑚𐑬𐑑 𐑞𐑨𐑑 𐑲𐑤𐑩𐑯𐑛..."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:853
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:850
 msgid "Great, more boats, and now an ocean!"
 msgstr "𐑜𐑮𐑱𐑑, 𐑥𐑹 𐑚𐑴𐑑𐑕, 𐑯 𐑯𐑬 𐑩𐑯 𐑴𐑖𐑩𐑯!"
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:857
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:854
 msgid ""
 "After you make it to this new land, send some of the ships back, for there "
 "may still be survivors in Southbay."
@@ -4027,7 +4033,7 @@ msgstr ""
 "𐑦𐑯 ·𐑕𐑬𐑔𐑚𐑱."
 
 #. [message]: speaker=King Addroran IX
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:875
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/12_A_Final_Spring.cfg:872
 msgid "My son!"
 msgstr "𐑥𐑲 𐑕𐑳𐑯!"
 
@@ -4070,7 +4076,7 @@ msgid "Kegrid"
 msgstr "Kegrid"
 
 #. [side]: type=Drake Flameheart, id=Kegrid
-#. [side]: type=Drake Flameheart, id=Gerrick
+#. [side]: type=Drake Flameheart, id=Garash
 #. [side]: type=Drake Flameheart, id=Merkush
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:52
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:74
@@ -4078,10 +4084,10 @@ msgstr "Kegrid"
 msgid "Drakes"
 msgstr "𐑛𐑮𐑱𐑒𐑕"
 
-#. [side]: type=Drake Flameheart, id=Gerrick
+#. [side]: type=Drake Flameheart, id=Garash
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:68
-msgid "Gerrick"
-msgstr "𐑡𐑺𐑦𐑒"
+msgid "Garash"
+msgstr ""
 
 #. [side]: type=Drake Flameheart, id=Merkush
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:96
@@ -4123,36 +4129,36 @@ msgstr "𐑢𐑰 𐑒𐑳𐑥 𐑦𐑯 𐑐𐑰𐑕. 𐑢𐑰 𐑴𐑯𐑤𐑦 �
 msgid "I don’t think diplomacy is going to work."
 msgstr ""
 
-#. [message]: speaker=Gerrick
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:221
+#. [message]: speaker=Garash
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:220
 #, fuzzy
 msgid ""
-"Ssso humansss, you’ve come to trouble usss again. Prepare to die! For the "
-"glory of the Lords of Morogor!"
+"So, prey, you have come to trouble us again. Prepare to die! For the glory "
+"of Morogor!"
 msgstr ""
 "Ssso humansss, 𐑿'𐑝 𐑒𐑳𐑥 𐑑 𐑑𐑮𐑳𐑚𐑩𐑤 usss 𐑩𐑜𐑱𐑯. 𐑐𐑮𐑰𐑐𐑺 𐑑 𐑛𐑲! 𐑓𐑹 𐑞 𐑜𐑤𐑹𐑦 𐑝 𐑞 𐑤𐑹𐑛𐑟 𐑝 "
 "Morogor!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:225
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:224
 #, fuzzy
 msgid "Do I need to say, <i>“I told you so”</i>?"
 msgstr "(𐑢𐑦𐑕𐑐𐑻𐑛) 𐑛𐑵 𐑲 𐑯𐑰𐑛 𐑑 𐑕𐑱, '𐑲 𐑑𐑴𐑤𐑛 𐑿 𐑕𐑴'?"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:243
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:242
 #, fuzzy
 msgid "Bitey the Serpent"
 msgstr "Bitey 𐑞 𐑕𐑻𐑐𐑩𐑯𐑑"
 
 #. [message]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:251
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:250
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/14_Rough_Landing.cfg:334
 msgid "Look out, a serpent has emerged from the deep."
 msgstr "𐑤𐑫𐑒 𐑬𐑑, 𐑩 𐑕𐑻𐑐𐑩𐑯𐑑 𐑣𐑨𐑟 𐑦𐑥𐑻𐑡𐑛 𐑓𐑮𐑪𐑥 𐑞 𐑛𐑰𐑐."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:266
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:265
 msgid ""
 "Well, it looks like their warriors have given up the fight. We should be "
 "able to re-provision the ships now."
@@ -4161,7 +4167,7 @@ msgstr ""
 "𐑞 𐑖𐑦𐑐𐑕 𐑯𐑬."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:270
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:269
 msgid ""
 "The nice thing is, they’ll go back to guarding this island after we’re gone "
 "for a while. It’ll make a good way of preventing others from following us."
@@ -4170,7 +4176,7 @@ msgstr ""
 "𐑩 𐑜𐑫𐑛 𐑢𐑱 𐑝 𐑐𐑮𐑦𐑝𐑧𐑯𐑑𐑦𐑙 𐑳𐑞𐑼𐑟 𐑓𐑮𐑪𐑥 𐑓𐑪𐑤𐑴𐑦𐑙 𐑳𐑕."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:274
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:273
 msgid ""
 "This island is slowly sinking. Hmm, I wonder what they’ll do when it gets "
 "too small for them?"
@@ -4178,7 +4184,7 @@ msgstr ""
 "𐑞𐑦𐑕 𐑲𐑤𐑩𐑯𐑛 𐑦𐑟 𐑕𐑤𐑴𐑤𐑦 𐑕𐑦𐑙𐑒𐑦𐑙. 𐑣𐑥, 𐑲 𐑢𐑳𐑯𐑛𐑼 𐑢𐑪𐑑 𐑞𐑱𐑤 𐑛𐑵 𐑢𐑧𐑯 𐑦𐑑 𐑜𐑧𐑑𐑕 𐑑𐑵 𐑕𐑥𐑷𐑤 𐑓𐑹 𐑞𐑧𐑥?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:278
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:277
 msgid ""
 "They seem rather intelligent. They’re certainly belligerent and numerous. "
 "I’m sure they’ll eventually evacuate. Just like us right now."
@@ -4187,21 +4193,21 @@ msgstr ""
 "𐑦𐑝𐑧𐑯𐑗𐑩𐑢𐑩𐑤𐑰 𐑦𐑝𐑨𐑒𐑘𐑩𐑱𐑑. 𐑡𐑳𐑕𐑑 𐑤𐑲𐑒 𐑳𐑕 𐑮𐑲𐑑 𐑯𐑬."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:282
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:281
 msgid "I don’t find that thought very comforting."
 msgstr "𐑲 𐑛𐑴𐑯𐑑 𐑓𐑲𐑯𐑛 𐑞𐑨𐑑 𐑔𐑷𐑑 𐑝𐑧𐑮𐑦 𐑒𐑳𐑥𐑓𐑼𐑑𐑦𐑙."
 
 #. [message]: speaker=Familiar
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:295
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:293
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/14_Rough_Landing.cfg:371
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:327
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:364
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:471
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:325
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:365
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:472
 msgid "<i>Clack</i>! <i>Clack!</i>"
 msgstr ""
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:320
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:318
 msgid ""
 "The fleet is starving, we’ll never pacify this island before we all die!"
 msgstr "𐑞 𐑓𐑤𐑰𐑑 𐑦𐑟 𐑕𐑑𐑸𐑝𐑦𐑙, 𐑢𐑰'𐑤 𐑯𐑧𐑝𐑼 𐑐𐑨𐑕𐑩𐑓𐑲 𐑞𐑦𐑕 𐑲𐑤𐑩𐑯𐑛 𐑚𐑦𐑓𐑹 𐑢𐑰 𐑷𐑤 𐑛𐑲!"
@@ -4469,7 +4475,7 @@ msgid "By the right of treaty, ancient but still true—"
 msgstr "𐑚𐑲 𐑞 𐑮𐑲𐑑 𐑝 𐑑𐑮𐑰𐑑𐑦, 𐑱𐑯𐑖𐑩𐑯𐑑 𐑚𐑳𐑑 𐑕𐑑𐑦𐑤 𐑑𐑮𐑵- "
 
 #. [message]: speaker=Dursil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:280
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:279
 #, fuzzy
 msgid ""
 "Hmph! You namby-pamby elves: <i>“We don’t cut the trees, we groom the "
@@ -4482,12 +4488,12 @@ msgstr ""
 "𐑮𐑦𐑗, 𐑯 𐑲'𐑧𐑥 𐑯𐑪𐑑 𐑞 𐑓𐑻𐑕𐑑 𐑑 𐑣𐑨𐑝 𐑞 𐑔𐑷𐑑!"
 
 #. [message]: speaker=Glimir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:284
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:283
 msgid "Wait, I see a ship. Many ships. We’re being invaded!"
 msgstr "𐑢𐑱𐑑, 𐑲 𐑕𐑰 𐑩 𐑖𐑦𐑐. 𐑥𐑧𐑯𐑦 𐑖𐑦𐑐𐑕. 𐑢𐑰'𐑼 𐑚𐑰𐑦𐑙 𐑦𐑯𐑝𐑱𐑛𐑩𐑛!"
 
 #. [message]: speaker=Dursil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:288
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:287
 #, fuzzy
 msgid ""
 "Umm, we’re being invaded? Fine, we’ll sort out our differences later. Let’s "
@@ -4497,17 +4503,17 @@ msgstr ""
 "𐑓𐑻𐑕𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:352
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:351
 msgid "We come in peace. May our peoples—"
 msgstr "𐑢𐑰 𐑒𐑳𐑥 𐑦𐑯 𐑐𐑰𐑕. 𐑥𐑱 𐑬𐑼 𐑐𐑰𐑐𐑩𐑤𐑟-"
 
 #. [message]: speaker=Dursil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:356
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:355
 msgid "Get them!"
 msgstr "𐑜𐑧𐑑 𐑞𐑧𐑥!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:360
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:359
 #, fuzzy
 #| msgid ""
 #| "Gee, and you were practicing that speech for days. I guess that’s it for "
@@ -4523,7 +4529,7 @@ msgstr ""
 "𐑚𐑰 𐑩 𐑐𐑰𐑕𐑓𐑩𐑤 𐑮𐑧𐑟𐑩𐑤𐑵𐑖𐑩𐑯 𐑑 𐑞𐑦𐑕."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:364
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:363
 msgid ""
 "In the name of... This is the continent of my home. But I set out east. I "
 "must have traveled clear around the world."
@@ -4532,7 +4538,7 @@ msgstr ""
 "𐑑𐑮𐑨𐑝𐑩𐑤𐑛 𐑒𐑤𐑽 𐑩𐑮𐑬𐑯𐑛 𐑞 𐑢𐑻𐑤𐑛."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:368
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:367
 msgid ""
 "My people are too far south. I don’t know what’s going on here. I’ll stick "
 "with you until the end. You’ve been a good friend. Just no more sea voyages."
@@ -4541,25 +4547,25 @@ msgstr ""
 "𐑧𐑯𐑛. 𐑿'𐑝 𐑚𐑰𐑯 𐑩 𐑜𐑫𐑛 𐑓𐑮𐑧𐑯𐑛. 𐑡𐑳𐑕𐑑 𐑯𐑴 𐑥𐑹 𐑕𐑰 𐑝𐑶𐑦𐑡𐑩𐑟."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:378
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:377
 msgid "I bet this wasn’t the welcome you were expecting."
 msgstr "𐑲 𐑚𐑧𐑑 𐑞𐑦𐑕 𐑢𐑪𐑟𐑯𐑑 𐑞 𐑢𐑧𐑤𐑒𐑩𐑥 𐑿 𐑢𐑻 𐑦𐑒𐑕𐑐𐑧𐑒𐑑𐑦𐑙."
 
 #. [event]
 #. [side]: type=Autumn Shyde, id=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:411
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:410
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:35
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:35
 msgid "Lady Dionli"
 msgstr "𐑤𐑱𐑛𐑦 ·𐑛𐑾𐑯𐑤𐑰"
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:418
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:417
 msgid "What? What’s going on here? Dwarves? Humans? Ships? Glimir, tell me."
 msgstr "𐑢𐑪𐑑? 𐑢𐑪𐑑'𐑕 𐑜𐑴𐑦𐑙 𐑪𐑯 𐑣𐑽? 𐑛𐑢𐑹𐑝𐑟? 𐑣𐑿𐑥𐑩𐑯𐑟? 𐑖𐑦𐑐𐑕? ·𐑜𐑤𐑦𐑥𐑽, 𐑑𐑧𐑤 𐑥𐑰."
 
 #. [message]: speaker=Glimir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:422
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:421
 msgid ""
 "The stories are true. There must be dwarven colonists in the Brown Hills. We "
 "caught this band chopping wood near the bay. Then we saw lots of ships. Not "
@@ -4571,7 +4577,7 @@ msgstr ""
 "·𐑕𐑬𐑔𐑚𐑱 𐑯 𐑣𐑦𐑟 𐑤𐑴𐑯 𐑖𐑦𐑐. 𐑦𐑑 𐑢𐑪𐑟 𐑷𐑤𐑢𐑱𐑟 𐑦𐑯𐑑𐑼𐑩𐑕𐑑𐑦𐑙 𐑢𐑧𐑯 𐑣𐑰 𐑕𐑑𐑪𐑐𐑑 𐑚𐑲."
 
 #. [message]: speaker=Glimir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:427
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:425
 msgid ""
 "We thought we were being invaded. We, erm, put our differences aside with "
 "the dwarves, for the moment, and decided to deal with this first."
@@ -4580,7 +4586,7 @@ msgstr ""
 "𐑥𐑴𐑥𐑩𐑯𐑑, 𐑯 𐑛𐑦𐑕𐑲𐑛𐑩𐑛 𐑑 𐑛𐑰𐑤 𐑢𐑦𐑞 𐑞𐑦𐑕 𐑓𐑻𐑕𐑑."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:431
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:429
 msgid ""
 "These are disturbing trends. Human, it is by luck alone that I am here to "
 "spare you. For on this day the Council of Lords is meeting in a forest not "
@@ -4590,17 +4596,17 @@ msgstr ""
 "𐑞𐑦𐑕 𐑛𐑱 𐑞 𐑒𐑬𐑯𐑕𐑩𐑤 𐑝 𐑤𐑹𐑛𐑟 𐑦𐑟 𐑥𐑰𐑑𐑦𐑙 𐑦𐑯 𐑩 𐑓𐑹𐑦𐑕𐑑 𐑯𐑪𐑑 𐑓𐑸 𐑓𐑮𐑪𐑥 𐑣𐑽."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:435
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:433
 msgid "I am Prince Haldric. We come in peace. May our peoples—"
 msgstr "𐑲 𐑨𐑥 𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒. 𐑢𐑰 𐑒𐑳𐑥 𐑦𐑯 𐑐𐑰𐑕. 𐑥𐑱 𐑬𐑼 𐑐𐑰𐑐𐑩𐑤𐑟-"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:439
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:437
 msgid "Haldric."
 msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:443
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:441
 msgid ""
 "As for you, dwarf, return to the Brown Hills. Then tell your people to "
 "prepare to return to the north."
@@ -4608,13 +4614,13 @@ msgstr ""
 "𐑨𐑟 𐑓𐑹 𐑿, 𐑛𐑢𐑹𐑓, 𐑮𐑦𐑑𐑻𐑯 𐑑 𐑞 𐑚𐑮𐑬𐑯 𐑣𐑦𐑤𐑟. 𐑞𐑧𐑯 𐑑𐑧𐑤 𐑿𐑼 𐑐𐑰𐑐𐑩𐑤 𐑑 𐑐𐑮𐑰𐑐𐑺 𐑑 𐑮𐑦𐑑𐑻𐑯 𐑑 𐑞 𐑯𐑹𐑔."
 
 #. [message]: speaker=Dursil
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:447
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:445
 msgid ""
 "I’ll return to the hills, but I can’t promise that my people will go. Hmph!"
 msgstr "𐑲'𐑤 𐑮𐑦𐑑𐑻𐑯 𐑑 𐑞 𐑣𐑦𐑤𐑟, 𐑚𐑳𐑑 𐑲 𐑒𐑭𐑯𐑑 𐑐𐑮𐑪𐑥𐑦𐑕 𐑞𐑨𐑑 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤 𐑢𐑦𐑤 𐑜𐑴. 𐑣𐑥𐑝!"
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:451
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:449
 msgid ""
 "Haldric, is it? You are their leader? You and your advisers are to come with "
 "me. It will be safe for your passengers to disembark here."
@@ -4623,7 +4629,7 @@ msgstr ""
 "𐑓𐑹 𐑿𐑼 𐑐𐑨𐑕𐑩𐑯𐑡𐑼𐑟 𐑑 𐑛𐑦𐑕𐑧𐑥𐑚𐑸𐑒 𐑣𐑽."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:476
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:474
 #, fuzzy
 msgid ""
 "Maybe it’d be best if you didn’t mention our little friend following us..."
@@ -4631,7 +4637,7 @@ msgstr ""
 "(𐑢𐑦𐑕𐑐𐑻𐑛) 𐑥𐑱𐑚𐑰 𐑦𐑑𐑩𐑛 𐑚𐑰 𐑚𐑧𐑕𐑑 𐑦𐑓 𐑿 𐑛𐑦𐑛𐑯𐑑 𐑥𐑧𐑯𐑖𐑩𐑯 𐑬𐑼 𐑤𐑦𐑑𐑩𐑤 𐑓𐑮𐑧𐑯𐑛 𐑓𐑪𐑤𐑴𐑦𐑙 𐑳𐑕..."
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:482
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:480
 msgid ""
 "I must return to my people. You have kept your word, you may avail of my "
 "services in the future. The services of my people will remain at your "
@@ -4641,7 +4647,7 @@ msgstr ""
 "𐑓𐑿𐑗𐑼. 𐑞 𐑕𐑻𐑝𐑦𐑕𐑩𐑟 𐑝 𐑥𐑲 𐑐𐑰𐑐𐑩𐑤 𐑢𐑦𐑤 𐑮𐑦𐑥𐑱𐑯 𐑨𐑑 𐑿𐑼 𐑛𐑦𐑕𐑐𐑴𐑟𐑩𐑤."
 
 #. [message]: speaker=Lord Typhon
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:492
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:490
 msgid ""
 "I must return to my people. My warriors that fought by your side wish to "
 "remain with you. You have kept your word, and you may avail of my services "
@@ -4651,7 +4657,7 @@ msgstr ""
 "𐑣𐑨𐑝 𐑒𐑧𐑐𐑑 𐑿𐑼 𐑢𐑻𐑛, 𐑯 𐑿 𐑥𐑱 𐑩𐑝𐑱𐑤 𐑝 𐑥𐑲 𐑕𐑻𐑝𐑦𐑕𐑩𐑟 𐑦𐑯 𐑞 𐑓𐑿𐑗𐑼."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:502
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:500
 #, fuzzy
 msgid ""
 "Jessene, send word that a third of the fleet is to return to the Green Isle, "
@@ -4663,12 +4669,12 @@ msgstr ""
 "𐑒𐑰𐑐 𐑮𐑦𐑑𐑻𐑯𐑦𐑙 𐑳𐑯𐑑𐑦𐑤 𐑯𐑴 𐑥𐑹 𐑕𐑻𐑝𐑲𐑝𐑻𐑟 𐑸 𐑓𐑬𐑯𐑛."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:502
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:500
 msgid "May the currents carry you swiftly, my friend. "
 msgstr ""
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:506
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:504
 #, fuzzy
 msgid ""
 "Man the ships with skeleton crews, and give them the remaining supplies. "
@@ -4683,7 +4689,7 @@ msgstr ""
 "𐑞𐑰𐑟, 𐑢𐑪𐑑 𐑸 𐑞𐑱? 𐑭, 𐑧𐑤𐑝𐑟."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:510
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/15_A_New_Land.cfg:508
 msgid ""
 "This is the second Eldaric I get to say goodbye to. At least this time it is "
 "easier than the first."
@@ -4704,8 +4710,8 @@ msgstr "𐑞 ·𐑒𐑱𐑤𐑾𐑯"
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:50
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:62
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:39
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:51
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:64
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:50
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:62
 msgid "Elves"
 msgstr "𐑧𐑤𐑝𐑟"
 
@@ -4718,66 +4724,66 @@ msgstr "𐑤𐑹𐑛 ·𐑤𐑪𐑜𐑨𐑤𐑥𐑰𐑮"
 
 #. [side]: type=Elvish Sharpshooter, id=Lord Aryad
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:58
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:60
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:58
 msgid "Lord Aryad"
 msgstr "𐑤𐑹𐑛 ·𐑺𐑰𐑨𐑛"
 
 #. [event]
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:137
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:103
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:100
 #, fuzzy
 msgid "Lord El’Isomithir"
 msgstr "𐑤𐑹𐑛 El'Isomithir"
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:144
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:142
 msgid "I think I’ll fight the dragon!"
 msgstr "𐑲 𐑔𐑦𐑙𐑒 𐑲'𐑤 𐑓𐑲𐑑 𐑞 𐑛𐑮𐑨𐑜𐑩𐑯!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:156
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:154
 msgid "Lord Logalmier, I shall defeat your dragon."
 msgstr "𐑤𐑹𐑛 ·𐑤𐑪𐑜𐑨𐑤𐑥𐑰𐑮, 𐑲 𐑖𐑨𐑤 𐑛𐑦𐑓𐑰𐑑 𐑿𐑼 𐑛𐑮𐑨𐑜𐑩𐑯."
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:174
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:172
 msgid "Let’s get those saurians and nagas on that beach!"
 msgstr "𐑤𐑧𐑑'𐑕 𐑜𐑧𐑑 𐑞𐑴𐑟 𐑕𐑸𐑾𐑯𐑟 𐑯 𐑯𐑭𐑜𐑩𐑟 𐑪𐑯 𐑞𐑨𐑑 𐑚𐑰𐑗!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:186
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:184
 msgid "Those cold blooded monsters will feel my wrath!"
 msgstr "𐑞𐑴𐑟 𐑒𐑴𐑤𐑛 𐑚𐑤𐑩𐑛𐑦𐑛 𐑥𐑪𐑯𐑕𐑑𐑼𐑟 𐑢𐑦𐑤 𐑓𐑰𐑤 𐑥𐑲 𐑮𐑪𐑔!"
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:204
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:202
 msgid "Let’s clear out that troll hole!"
 msgstr "𐑤𐑧𐑑'𐑕 𐑒𐑤𐑽 𐑬𐑑 𐑞𐑨𐑑 𐑑𐑮𐑴𐑤 𐑣𐑴𐑤!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:216
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:214
 msgid "So what exactly is a troll?"
 msgstr "𐑕𐑴 𐑢𐑪𐑑 𐑦𐑜𐑟𐑨𐑒𐑑𐑤𐑦 𐑦𐑟 𐑩 𐑑𐑮𐑴𐑤?"
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:233
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:231
 #, fuzzy
 #| msgid "Let’s put those souls to rest on the cursed isle!"
 msgid "Let’s put those souls on the cursed isle to rest!"
 msgstr "𐑤𐑧𐑑'𐑕 𐑐𐑫𐑑 𐑞𐑴𐑟 𐑕𐑴𐑤𐑟 𐑑 𐑮𐑧𐑕𐑑 𐑪𐑯 𐑞 𐑒𐑻𐑕𐑛 𐑲𐑤!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:245
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:243
 msgid "Undead. Bah! We’re pros at fighting them."
 msgstr "𐑳𐑯𐑛𐑧𐑛. 𐑚𐑭! 𐑢𐑰'𐑼 𐑐𐑮𐑴𐑟 𐑨𐑑 𐑓𐑲𐑑𐑦𐑙 𐑞𐑧𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:264
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:262
 msgid "In the name of peace between our peoples:"
 msgstr "𐑦𐑯 𐑞 𐑯𐑱𐑥 𐑝 𐑐𐑰𐑕 𐑚𐑦𐑑𐑢𐑰𐑯 𐑬𐑼 𐑐𐑰𐑐𐑩𐑤𐑟:"
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:281
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:279
 msgid ""
 "I fear my kin are too easy on you. I decree that you should be made to fight "
 "the Dragon of the Green Swamp and its saurian minions. If you can defeat "
@@ -4788,7 +4794,7 @@ msgstr ""
 "𐑞𐑦𐑕 𐑤𐑨𐑯𐑛."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:294
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:292
 msgid ""
 "There is a group of saurians, friends of the dragon I’m sure, who are "
 "trading metal with the nagas of the sea. We should put a stop to this. They "
@@ -4798,7 +4804,7 @@ msgstr ""
 "𐑯𐑭𐑜𐑩𐑟 𐑝 𐑞 𐑕𐑰. 𐑢𐑰 𐑖𐑫𐑛 𐑐𐑫𐑑 𐑩 𐑕𐑑𐑪𐑐 𐑑 𐑞𐑦𐑕. 𐑞𐑱 𐑸 𐑤𐑴𐑒𐑱𐑑𐑩𐑛 𐑪𐑯 𐑩 𐑚𐑰𐑗 𐑯𐑽 𐑣𐑽."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:307
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:305
 msgid ""
 "We are having a problem with a troll-hole in the Brown Hills. While I find "
 "the thought of those dwarves stumbling on the trolls vaguely amusing, this "
@@ -4808,7 +4814,7 @@ msgstr ""
 "𐑛𐑢𐑹𐑝𐑟 𐑕𐑑𐑳𐑥𐑚𐑤𐑦𐑙 𐑪𐑯 𐑞 𐑑𐑮𐑴𐑤𐑟 𐑝𐑱𐑜𐑤𐑦 𐑩𐑥𐑿𐑟𐑦𐑙, 𐑞𐑦𐑕 𐑖𐑫𐑛 𐑥𐑱𐑒 𐑩𐑯 𐑨𐑛𐑩𐑒𐑢𐑩𐑑 𐑒𐑢𐑧𐑕𐑑 𐑓𐑹 𐑿."
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:320
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:318
 #, fuzzy
 #| msgid ""
 #| "Long ago a clan of elves on the Isle of Tears fell under the sway of a "
@@ -4823,7 +4829,7 @@ msgstr ""
 "𐑣𐑪𐑯𐑑 𐑞𐑨𐑑 𐑐𐑤𐑱𐑕 𐑯 𐑯𐑴 𐑧𐑤𐑓 𐑢𐑦𐑤 𐑜𐑴 𐑞𐑺. 𐑿 𐑖𐑫𐑛 𐑒𐑤𐑽 𐑞𐑦𐑕 𐑲𐑤, 𐑯 𐑐𐑫𐑑 𐑞𐑺 𐑕𐑴𐑤𐑟 𐑑 𐑮𐑧𐑕𐑑."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:334
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:332
 msgid ""
 "Ahh, you have defeated the dragon, man of the west-north, you are truly "
 "impressive for a human."
@@ -4831,24 +4837,24 @@ msgstr ""
 "𐑭, 𐑿 𐑣𐑨𐑝 𐑛𐑦𐑓𐑰𐑑𐑩𐑛 𐑞 𐑛𐑮𐑨𐑜𐑩𐑯, 𐑥𐑨𐑯 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔, 𐑿 𐑸 𐑑𐑮𐑵𐑤𐑰 𐑦𐑥𐑐𐑮𐑧𐑕𐑦𐑝 𐑓𐑹 𐑩 𐑣𐑿𐑥𐑩𐑯."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:341
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:339
 msgid "So, you have defeated the trolls. Welcome back, Haldric."
 msgstr "𐑕𐑴, 𐑿 𐑣𐑨𐑝 𐑛𐑦𐑓𐑰𐑑𐑩𐑛 𐑞 𐑑𐑮𐑴𐑤𐑟. 𐑢𐑧𐑤𐑒𐑩𐑥 𐑚𐑨𐑒, ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒."
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:348
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:346
 #, fuzzy
 #| msgid "Finally the souls of our poor kin may rest. Thank you."
 msgid "Finally, the souls of our poor kin may rest. Thank you."
 msgstr "𐑓𐑲𐑯𐑩𐑤𐑦 𐑞 𐑕𐑴𐑤𐑟 𐑝 𐑬𐑼 𐑐𐑫𐑼 𐑒𐑦𐑯 𐑥𐑱 𐑮𐑧𐑕𐑑. 𐑔𐑨𐑙𐑒 𐑿."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:355
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:353
 msgid "Our beaches are free again. I knew I could trust you, Haldric."
 msgstr "𐑬𐑼 𐑚𐑰𐑗𐑩𐑟 𐑸 𐑓𐑮𐑰 𐑩𐑜𐑱𐑯. 𐑲 𐑯𐑿 𐑲 𐑒𐑫𐑛 𐑑𐑮𐑳𐑕𐑑 𐑿, ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:365
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:363
 msgid ""
 "Haldric and his companions find themselves before the Ka’lian, or the "
 "Council of Elven Lords."
@@ -4857,12 +4863,12 @@ msgstr ""
 "𐑤𐑹𐑛𐑟."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:375
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:373
 msgid "Dionli, why have you brought these humans before us?"
 msgstr "·𐑛𐑾𐑯𐑤𐑰, 𐑢𐑲 𐑣𐑨𐑝 𐑿 𐑚𐑮𐑷𐑑 𐑞𐑰𐑟 𐑣𐑿𐑥𐑩𐑯𐑟 𐑚𐑦𐑓𐑹 𐑳𐑕?"
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:379
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:377
 msgid ""
 "They are of the same people as the Prince of Southbay. They come as "
 "refugees. I can see a use for them."
@@ -4871,14 +4877,14 @@ msgstr ""
 "𐑞𐑧𐑥."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:384
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:381
 #, fuzzy
 msgid ""
 "What use would that be? What need could we have for the shortliveds here?"
 msgstr "𐑢𐑪𐑑 𐑿𐑕 𐑢𐑫𐑛 𐑞𐑨𐑑 𐑚𐑰? 𐑢𐑪𐑑 𐑯𐑰𐑛 𐑒𐑫𐑛 𐑢𐑰 𐑣𐑨𐑝 𐑓𐑹 𐑞 shortliveds 𐑣𐑽?"
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:388
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:385
 msgid ""
 "The dwarves have come to the Brown Hills. While they live long, even they "
 "grow like weeds when in an empty field. There is trouble brewing."
@@ -4887,7 +4893,7 @@ msgstr ""
 "𐑩𐑯 𐑧𐑥𐑐𐑑𐑦 𐑓𐑰𐑤𐑛. 𐑞𐑺 𐑦𐑟 𐑑𐑮𐑳𐑚𐑩𐑤 𐑚𐑮𐑵𐑦𐑙."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:392
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:389
 msgid ""
 "It is better to be the greater of three than the lesser of two. The Prince "
 "of Southbay was good, he was a credit to his people. Maybe these ones are "
@@ -4897,12 +4903,12 @@ msgstr ""
 "𐑢𐑪𐑟 𐑩 𐑒𐑮𐑧𐑛𐑦𐑑 𐑑 𐑣𐑦𐑟 𐑐𐑰𐑐𐑩𐑤. 𐑥𐑱𐑚𐑰 𐑞𐑰𐑟 𐑢𐑳𐑯𐑟 𐑸 𐑥𐑱𐑛 𐑝 𐑞 𐑕𐑱𐑥 𐑕𐑑𐑳𐑓."
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:396
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:393
 msgid "But why then do they come as refugees? Speak, human."
 msgstr "𐑚𐑳𐑑 𐑢𐑲 𐑞𐑧𐑯 𐑛𐑵 𐑞𐑱 𐑒𐑳𐑥 𐑨𐑟 𐑮𐑧𐑓𐑿𐑡𐑰𐑟? 𐑕𐑐𐑰𐑒, 𐑣𐑿𐑥𐑩𐑯."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:400
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:397
 msgid ""
 "Our people come in peace. There was a war in our homeland. We are refugees. "
 "We come seeking a new home, since our island to the west and north is now "
@@ -4912,13 +4918,13 @@ msgstr ""
 "𐑯𐑿 𐑣𐑴𐑥, 𐑕𐑦𐑯𐑕 𐑬𐑼 𐑲𐑤𐑩𐑯𐑛 𐑑 𐑞 𐑢𐑧𐑕𐑑 𐑯 𐑯𐑹𐑔 𐑦𐑟 𐑯𐑬 𐑓𐑹𐑓𐑦𐑑."
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:404
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:401
 msgid ""
 "So you come to steal our land? We know your kind, humans of the west-north."
 msgstr "𐑕𐑴 𐑿 𐑒𐑳𐑥 𐑑 𐑕𐑑𐑰𐑤 𐑬𐑼 𐑤𐑨𐑯𐑛? 𐑢𐑰 𐑯𐑴 𐑿𐑼 𐑒𐑲𐑯𐑛, 𐑣𐑿𐑥𐑩𐑯𐑟 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:408
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:405
 msgid ""
 "We only wish to live in peace. The dwarves are peoples of mountain and hill, "
 "the elves are people of the forests, we only seek some of the space in "
@@ -4928,35 +4934,35 @@ msgstr ""
 "𐑞 𐑓𐑪𐑮𐑦𐑕𐑑𐑕, 𐑢𐑰 𐑴𐑯𐑤𐑦 𐑕𐑰𐑒 𐑕𐑳𐑥 𐑝 𐑞 𐑕𐑐𐑱𐑕 𐑦𐑯 𐑚𐑦𐑑𐑢𐑰𐑯."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:412
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:409
 msgid ""
 "I suggest that we grant these humans the plains to the north and south of "
 "the Great River."
 msgstr "𐑲 𐑕𐑩𐑡𐑧𐑕𐑑 𐑞𐑨𐑑 𐑢𐑰 𐑜𐑮𐑭𐑯𐑑 𐑞𐑰𐑟 𐑣𐑿𐑥𐑩𐑯𐑟 𐑞 𐑐𐑤𐑱𐑯𐑟 𐑑 𐑞 𐑯𐑹𐑔 𐑯 𐑕𐑬𐑔 𐑝 𐑞 𐑜𐑮𐑱𐑑 𐑮𐑦𐑝𐑼."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:416
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:413
 msgid "They should be put to the test before such a grant is made."
 msgstr "𐑞𐑱 𐑖𐑫𐑛 𐑚𐑰 𐑐𐑫𐑑 𐑑 𐑞 𐑑𐑧𐑕𐑑 𐑚𐑦𐑓𐑹 𐑕𐑳𐑗 𐑩 𐑜𐑮𐑭𐑯𐑑 𐑦𐑟 𐑥𐑱𐑛."
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:420
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:417
 msgid "A quest for each of us then?"
 msgstr "𐑩 𐑒𐑢𐑧𐑕𐑑 𐑓𐑹 𐑰𐑗 𐑝 𐑳𐑕 𐑞𐑧𐑯?"
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:432
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:429
 #, fuzzy
 msgid "Agreed. (<i>Sigh</i>)"
 msgstr "𐑩𐑜𐑮𐑰𐑛. (𐑕𐑲)"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:436
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:433
 msgid "Umm, agreed."
 msgstr "𐑩𐑥, 𐑩𐑜𐑮𐑰𐑛."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:440
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:437
 #, fuzzy
 #| msgid ""
 #| "Well then, human. Each of us lords has a specific quest for you. If you "
@@ -4974,47 +4980,47 @@ msgstr ""
 "𐑿 𐑢𐑦𐑤 𐑚𐑰 𐑓𐑹𐑕𐑑 𐑑 𐑛𐑦𐑐𐑸𐑑. 𐑕𐑴 𐑢𐑦𐑗 𐑒𐑢𐑧𐑕𐑑 𐑛𐑵 𐑿 𐑢𐑦𐑖 𐑑 𐑳𐑯𐑛𐑼𐑑𐑱𐑒 𐑓𐑻𐑕𐑑?"
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:452
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:449
 msgid ""
 "Very good, but this is just the start, human. There is still much more for "
 "you to do."
 msgstr "𐑝𐑧𐑮𐑦 𐑜𐑫𐑛, 𐑚𐑳𐑑 𐑞𐑦𐑕 𐑦𐑟 𐑡𐑳𐑕𐑑 𐑞 𐑕𐑑𐑸𐑑, 𐑣𐑿𐑥𐑩𐑯. 𐑞𐑺 𐑦𐑟 𐑕𐑑𐑦𐑤 𐑥𐑳𐑗 𐑥𐑹 𐑓𐑹 𐑿 𐑑 𐑛𐑵."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:465
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:462
 msgid "You are victorious again. You may yet earn your place in this land."
 msgstr "𐑿 𐑸 𐑝𐑦𐑒𐑑𐑹𐑦𐑩𐑕 𐑩𐑜𐑱𐑯. 𐑿 𐑥𐑱 𐑘𐑧𐑑 𐑻𐑯 𐑿𐑼 𐑐𐑤𐑱𐑕 𐑦𐑯 𐑞𐑦𐑕 𐑤𐑨𐑯𐑛."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:478
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:475
 msgid "Ahh, my young prince, you’re not as soft as I thought."
 msgstr "𐑭, 𐑥𐑲 𐑘𐑳𐑙 𐑐𐑮𐑦𐑯𐑕, 𐑿'𐑼 𐑯𐑪𐑑 𐑨𐑟 𐑕𐑪𐑓𐑑 𐑨𐑟 𐑲 𐑔𐑷𐑑."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:490
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:487
 msgid "You were successful, Prince Haldric. I knew you could do it."
 msgstr "𐑿 𐑢𐑻 𐑕𐑩𐑒𐑕𐑧𐑕𐑓𐑩𐑤, 𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒. 𐑲 𐑯𐑿 𐑿 𐑒𐑫𐑛 𐑛𐑵 𐑦𐑑."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:495
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:492
 msgid ""
 "Man of the west-north, you have earned your place on this great continent."
 msgstr "𐑥𐑨𐑯 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔, 𐑿 𐑣𐑨𐑝 𐑻𐑯𐑛 𐑿𐑼 𐑐𐑤𐑱𐑕 𐑪𐑯 𐑞𐑦𐑕 𐑜𐑮𐑱𐑑 𐑒𐑪𐑯𐑑𐑦𐑯𐑩𐑯𐑑."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:500
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:497
 #, fuzzy
 msgid "As per our agreement, you and your people—"
 msgstr "𐑨𐑟 𐑐𐑻 𐑬𐑼 𐑩𐑜𐑮𐑰𐑥𐑩𐑯𐑑, 𐑿 𐑯 𐑿𐑼 𐑐𐑰𐑐𐑩𐑤 -"
 
 #. [message]: speaker=Lord El'Isomithir
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:505
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:502
 #, fuzzy
 msgid "—may stay."
 msgstr "𐑥𐑱 𐑕𐑑𐑱."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:510
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:507
 msgid ""
 "We hereby grant you the plains to the north of the Great River, and the "
 "plains and hills to the south of the Great River. Be kind to the land. In a "
@@ -5025,7 +5031,7 @@ msgstr ""
 "𐑡𐑧𐑯𐑻𐑭𐑕𐑩𐑑𐑰."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:515
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:512
 #, fuzzy
 msgid ""
 "Fair enough. I decree a ‘Pact of Mutual Aid’ between our peoples. But— "
@@ -5035,7 +5041,7 @@ msgstr ""
 "𐑦𐑯 𐑒𐑪𐑯𐑓𐑤𐑦𐑒𐑑 𐑢𐑦𐑞 𐑞 𐑛𐑢𐑹𐑝𐑟?"
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:520
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:517
 #, fuzzy
 msgid ""
 "No. The dwarves have returned to the north. But humans mine as well, no? "
@@ -5046,12 +5052,12 @@ msgstr ""
 "𐑜𐑸𐑛 𐑯𐑬. 𐑦𐑯 𐑞 𐑓𐑿𐑗𐑼 𐑢𐑰 𐑢𐑫𐑛 𐑚𐑰 𐑢𐑦𐑤𐑦𐑙 𐑑 𐑑𐑮𐑱𐑛 𐑢𐑦𐑞 𐑿."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:538
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:535
 msgid "Who is this?"
 msgstr "𐑣𐑵 𐑦𐑟 𐑞𐑦𐑕?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:543
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:540
 #, fuzzy
 msgid ""
 "It’s Commander Aethyr, of Clearwater Port. I was sure you perished in the "
@@ -5059,7 +5065,7 @@ msgid ""
 msgstr "𐑦𐑑'𐑕 𐑒𐑩𐑥𐑭𐑯𐑛𐑼 ·𐑱𐑔𐑽, 𐑝 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑. 𐑲 𐑢𐑪𐑟 𐑖𐑫𐑼 𐑿 𐑐𐑧𐑮𐑦𐑖𐑑 𐑦𐑯 𐑞 𐑓𐑲𐑑𐑦𐑙 𐑞𐑺?"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:548
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:545
 #, fuzzy
 msgid ""
 "No, sir. I was leading the final survivors of Clearwater Port. We were "
@@ -5071,7 +5077,7 @@ msgstr ""
 "𐑢𐑴𐑒 𐑳𐑐 𐑨𐑑 𐑕𐑰."
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:553
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:550
 #, fuzzy
 msgid ""
 "I come bearing news. Some ‘old friends’ have decided to make an appearance. "
@@ -5081,7 +5087,7 @@ msgstr ""
 "'𐑜𐑮𐑰𐑑' 𐑞𐑧𐑥."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:558
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/16_The_Kalian.cfg:555
 #, fuzzy
 msgid ""
 "I fear our friend has said too much. You go on ahead, I’ll catch up with you."
@@ -5155,17 +5161,17 @@ msgid "Flies, flies, everywhere! Ack!"
 msgstr "𐑓𐑤𐑲𐑟, 𐑓𐑤𐑲𐑟, 𐑧𐑝𐑮𐑰𐑢𐑺! 𐑨𐑒!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:275
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:274
 msgid "‘Prince Haldric the Dragonbane’ sounds rather nice."
 msgstr "'𐑐𐑮𐑦𐑯𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑞 𐑛𐑮𐑨𐑜𐑩𐑯𐑚𐑱𐑯' 𐑕𐑬𐑯𐑛𐑟 𐑮𐑭𐑞𐑼 𐑯𐑲𐑕."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:280
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:279
 msgid "We’ll see..."
 msgstr "𐑢𐑰'𐑤 𐑕𐑰..."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:288
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:287
 msgid ""
 "I’m glad that’s over. The elves certainly aren’t taking it easy on us. It’s "
 "a miracle any of us are alive at all."
@@ -5174,86 +5180,86 @@ msgstr ""
 "𐑧𐑯𐑦 𐑝 𐑳𐑕 𐑸 𐑩𐑤𐑲𐑝 𐑨𐑑 𐑷𐑤."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:293
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:292
 msgid "I’m still not calling you ‘the Dragonbane’."
 msgstr "𐑲'𐑧𐑥 𐑕𐑑𐑦𐑤 𐑯𐑪𐑑 𐑒𐑷𐑤𐑦𐑙 𐑿 '𐑞 𐑛𐑮𐑨𐑜𐑩𐑯𐑚𐑱𐑯'."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:332
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:331
 msgid "Watch for the big mudcrawlers. They divide when you kill them."
 msgstr "𐑢𐑪𐑡 𐑓𐑹 𐑞 𐑚𐑦𐑜 𐑥𐑳𐑛𐑒𐑮𐑪𐑤𐑻𐑟. 𐑞𐑱 𐑛𐑦𐑝𐑲𐑛 𐑢𐑧𐑯 𐑿 𐑒𐑦𐑤 𐑞𐑧𐑥."
 
 #. [then]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:371
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:403
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:370
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:402
 msgid "Shek’kahan"
 msgstr "𐑖𐑧𐑒'𐑒𐑨𐑣𐑱𐑯"
 
 #. [message]: speaker=Shek'kahan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:379
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:378
 msgid "It is unwise to trifle with dragons, boy!"
 msgstr "𐑦𐑑 𐑦𐑟 𐑩𐑯𐑢𐑲𐑟 𐑑 𐑑𐑮𐑲𐑓𐑩𐑤 𐑢𐑦𐑞 𐑛𐑮𐑨𐑜𐑩𐑯𐑟, 𐑚𐑶!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:383
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:382
 msgid "We shall see."
 msgstr "𐑢𐑰 𐑖𐑨𐑤 𐑕𐑰."
 
 #. [message]: speaker=Shek'kahan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:411
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:410
 msgid "Who dares disturb Shek’kahan the Terrible?"
 msgstr "𐑣𐑵 𐑛𐑺𐑟 𐑛𐑦𐑕𐑑𐑻𐑚 𐑖𐑧𐑒'𐑒𐑨𐑣𐑱𐑯 𐑞 𐑑𐑧𐑮𐑩𐑚𐑩𐑤?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:415
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:414
 msgid "I do, you fiend!"
 msgstr "𐑲 𐑛𐑵, 𐑿 𐑓𐑰𐑯𐑛!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:449
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:448
 msgid "We still have to slay the dragon!"
 msgstr "𐑢𐑰 𐑕𐑑𐑦𐑤 𐑣𐑨𐑝 𐑑 𐑕𐑤𐑱 𐑞 𐑛𐑮𐑨𐑜𐑩𐑯!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:461
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:528
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:460
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:527
 msgid "The dragon’s cave has yielded some treasure!"
 msgstr "𐑞 𐑛𐑮𐑨𐑜𐑩𐑯𐑟 𐑒𐑱𐑝 𐑣𐑨𐑟 𐑘𐑰𐑤𐑛𐑧𐑛 𐑕𐑳𐑥 𐑑𐑮𐑧𐑠𐑼!"
 
 #. [message]: speaker=Shek'kahan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:486
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:485
 msgid "No!"
 msgstr "𐑯𐑴!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:500
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:499
 msgid "We’ve slain the dragon: "
 msgstr "𐑢𐑰'𐑝 𐑕𐑤𐑱𐑯 𐑞 𐑛𐑮𐑨𐑜𐑩𐑯: "
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:504
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:503
 msgid "Let’s get out of here!"
 msgstr "𐑤𐑧𐑑'𐑕 𐑜𐑧𐑑 𐑬𐑑 𐑝 𐑣𐑽!"
 
 #. [option]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:515
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:514
 msgid "Let’s finish off the rest of these monsters!"
 msgstr "𐑤𐑧𐑑'𐑕 𐑓𐑦𐑯𐑦𐑖 𐑪𐑓 𐑞 𐑮𐑧𐑕𐑑 𐑝 𐑞𐑰𐑟 𐑥𐑪𐑯𐑕𐑑𐑼𐑟!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:554
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:553
 msgid "More saurians are arriving. They’ve surrounded us! We’re doomed."
 msgstr "𐑥𐑹 𐑕𐑸𐑾𐑯𐑟 𐑸 𐑻𐑲𐑝𐑦𐑙. 𐑞𐑱'𐑝 𐑕𐑼𐑬𐑯𐑛𐑩𐑛 𐑳𐑕! 𐑢𐑰'𐑼 𐑛𐑵𐑥𐑛."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:561
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:560
 msgid ""
 "We already killed the dragon. We really don’t need to be spending this much "
 "time chasing down the rest of these lizards."
 msgstr ""
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:566
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17a_The_Dragon.cfg:565
 msgid "You’re right, you’re right. Let’s head back."
 msgstr ""
 
@@ -5323,24 +5329,24 @@ msgid "We were too slow... Every naga in the sea will be upon us!"
 msgstr "𐑢𐑰 𐑢𐑻 𐑑𐑵 𐑕𐑤𐑴... 𐑧𐑝𐑮𐑦 𐑯𐑭𐑜𐑩 𐑦𐑯 𐑞 𐑕𐑰 𐑢𐑦𐑤 𐑚𐑰 𐑩𐑐𐑪𐑯 𐑳𐑕!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:192
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:191
 #, fuzzy
 msgid "Ick! When you kill them they divide."
 msgstr "Ick! 𐑢𐑧𐑯 𐑿 𐑒𐑦𐑤 𐑞𐑧𐑥 𐑞𐑱 𐑛𐑦𐑝𐑲𐑛."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:235
 #, fuzzy
 msgid "Riaa"
 msgstr "Riaa"
 
 #. [message]: speaker=Riaa
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:240
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:239
 msgid "We must protect the saurians. We need the metal!"
 msgstr "𐑢𐑰 𐑥𐑳𐑕𐑑 𐑐𐑮𐑩𐑑𐑧𐑒𐑑 𐑞 𐑕𐑸𐑾𐑯𐑟. 𐑢𐑰 𐑯𐑰𐑛 𐑞 𐑥𐑧𐑑𐑩𐑤!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:263
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17b_Lizard_Beach.cfg:262
 msgid "We’ve cleared the beach. Let’s return to the elves."
 msgstr "𐑢𐑰'𐑝 𐑒𐑤𐑽𐑛 𐑞 𐑚𐑰𐑗. 𐑤𐑧𐑑'𐑕 𐑮𐑦𐑑𐑻𐑯 𐑑 𐑞 𐑧𐑤𐑝𐑟."
 
@@ -5473,48 +5479,48 @@ msgid "Tinoldor"
 msgstr "Tinoldor"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:140
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:139
 msgid "She’s... She’s beautiful."
 msgstr "𐑖𐑰'𐑟... 𐑖𐑰'𐑟 𐑚𐑿𐑑𐑦𐑓𐑩𐑤."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:143
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:142
 msgid "Midnight Queen"
 msgstr "𐑥𐑦𐑛𐑯𐑲𐑑 𐑒𐑢𐑰𐑯"
 
 #. [message]: speaker=Midnight Queen
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:155
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:154
 msgid "You will be made to serve... Come admire me. Feel my love."
 msgstr "𐑿 𐑢𐑦𐑤 𐑚𐑰 𐑥𐑱𐑛 𐑑 𐑕𐑻𐑝... 𐑒𐑳𐑥 𐑩𐑛𐑥𐑲𐑼 𐑥𐑰. 𐑓𐑰𐑤 𐑥𐑲 𐑤𐑳𐑝."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:159
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:158
 msgid "She is so..."
 msgstr "𐑖𐑰 𐑦𐑟 𐑕𐑴..."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:164
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:163
 msgid "Haldric, think with your brain!"
 msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑔𐑦𐑙𐑒 𐑢𐑦𐑞 𐑿𐑼 𐑚𐑮𐑱𐑯!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:168
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:167
 #, fuzzy
 msgid "Get her before she ensorcels us all!"
 msgstr "𐑜𐑧𐑑 𐑣𐑻 𐑚𐑦𐑓𐑹 𐑖𐑰 ensorcels 𐑳𐑕 𐑷𐑤!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:191
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:190
 msgid "The temple is quite empty."
 msgstr "𐑞 𐑑𐑧𐑥𐑐𐑩𐑤 𐑦𐑟 𐑒𐑢𐑲𐑑 𐑧𐑥𐑐𐑑𐑦."
 
 #. [objective]: condition=win
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:299
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:298
 msgid "Defeat the Vampire Queen"
 msgstr "𐑛𐑦𐑓𐑰𐑑 𐑞 𐑝𐑨𐑥𐑐𐑲𐑮 𐑒𐑢𐑰𐑯"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:329
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:328
 msgid ""
 "After a short trip by sea, Haldric arrives on the elves’ cursed Isle of "
 "Tears. A fog hangs in the air."
@@ -5523,7 +5529,7 @@ msgstr ""
 "𐑞 𐑺."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:335
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:334
 #, fuzzy
 msgid ""
 "I said no more ships. Double-crossing humans! Ahh, I’ve been with you this "
@@ -5533,12 +5539,12 @@ msgstr ""
 "𐑩 𐑯𐑪𐑑𐑩𐑒𐑩𐑤 𐑛𐑢𐑹𐑓."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:341
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:340
 msgid "I expect we’ll be facing more undead. Be careful."
 msgstr "𐑲 𐑦𐑒𐑕𐑐𐑧𐑒𐑑 𐑢𐑰'𐑤 𐑚𐑰 𐑓𐑱𐑕𐑦𐑙 𐑥𐑹 𐑳𐑯𐑛𐑧𐑛. 𐑚𐑰 𐑒𐑺𐑓𐑩𐑤."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:346
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:345
 msgid ""
 "These will be the long dead. Not like the undead that my people used, and "
 "they are elf-dead. Be careful indeed."
@@ -5547,12 +5553,12 @@ msgstr ""
 "𐑚𐑰 𐑒𐑺𐑓𐑩𐑤 𐑦𐑯𐑛𐑰𐑛."
 
 #. [message]: speaker=Minister Edren
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:351
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:350
 msgid "All soldiers of darkness will meet the same fate by my hand."
 msgstr "𐑷𐑤 𐑕𐑴𐑤𐑡𐑼𐑟 𐑝 𐑛𐑸𐑒𐑯𐑩𐑕 𐑢𐑦𐑤 𐑥𐑰𐑑 𐑞 𐑕𐑱𐑥 𐑓𐑱𐑑 𐑚𐑲 𐑥𐑲 𐑣𐑨𐑯𐑛."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:359
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:358
 msgid ""
 "Those elves are finally at rest. I hope that the curses they laid upon us "
 "hold no weight."
@@ -5560,42 +5566,42 @@ msgstr ""
 "𐑞𐑴𐑟 𐑧𐑤𐑝𐑟 𐑸 𐑓𐑲𐑯𐑩𐑤𐑦 𐑨𐑑 𐑮𐑧𐑕𐑑. 𐑲 𐑣𐑴𐑐 𐑞𐑨𐑑 𐑞 𐑒𐑻𐑕𐑦𐑟 𐑞𐑱 𐑤𐑱𐑛 𐑩𐑐𐑪𐑯 𐑳𐑕 𐑣𐑴𐑤𐑛 𐑯𐑴 𐑢𐑱𐑑."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:364
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:363
 msgid "Haldric, you’re too paranoid."
 msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑿'𐑼 𐑑𐑵 𐑐𐑺𐑩𐑯𐑶𐑛."
 
 #. [message]: speaker=Isorfilad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:387
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:386
 msgid "A curse upon all of your kin that visit this isle."
 msgstr "𐑩 𐑒𐑻𐑕 𐑩𐑐𐑪𐑯 𐑷𐑤 𐑝 𐑿𐑼 𐑒𐑦𐑯 𐑞𐑨𐑑 𐑝𐑦𐑟𐑦𐑑 𐑞𐑦𐑕 𐑲𐑤."
 
 #. [message]: speaker=Tinoldor
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:398
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:397
 msgid "I wish a blight upon you and yours. May you never see peace."
 msgstr "𐑲 𐑢𐑦𐑖 𐑩 𐑚𐑤𐑲𐑑 𐑩𐑐𐑪𐑯 𐑿 𐑯 𐑿𐑼𐑟. 𐑥𐑱 𐑿 𐑯𐑧𐑝𐑼 𐑕𐑰 𐑐𐑰𐑕."
 
 #. [message]: speaker=Midnight Queen
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:409
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:408
 msgid "My soul will haunt this place until the end of time! A curse upon you!"
 msgstr "𐑥𐑲 𐑕𐑴𐑤 𐑢𐑦𐑤 𐑣𐑪𐑯𐑑 𐑞𐑦𐑕 𐑐𐑤𐑱𐑕 𐑳𐑯𐑑𐑦𐑤 𐑞 𐑧𐑯𐑛 𐑝 𐑑𐑲𐑥! 𐑩 𐑒𐑻𐑕 𐑩𐑐𐑪𐑯 𐑿!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:417
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:416
 msgid "Without their queen the undead are simply fading away!"
 msgstr "𐑢𐑦𐑞𐑬𐑑 𐑞𐑺 𐑒𐑢𐑰𐑯 𐑞 𐑳𐑯𐑛𐑧𐑛 𐑸 𐑕𐑦𐑥𐑐𐑤𐑦 𐑓𐑱𐑛𐑦𐑙 𐑩𐑢𐑱!"
 
 #. [message]: speaker=second_unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:442
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:441
 msgid "Back, back to the grave with you!"
 msgstr "𐑚𐑨𐑒, 𐑚𐑨𐑒 𐑑 𐑞 𐑜𐑮𐑱𐑝 𐑢𐑦𐑞 𐑿!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:456
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:455
 msgid "We still have to defeat that vampire queen!"
 msgstr "𐑢𐑰 𐑕𐑑𐑦𐑤 𐑣𐑨𐑝 𐑑 𐑛𐑦𐑓𐑰𐑑 𐑞𐑨𐑑 𐑝𐑨𐑥𐑐𐑲𐑮 𐑒𐑢𐑰𐑯!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:476
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/17d_Cursed_Isle.cfg:475
 msgid ""
 "No! The ship that was supposed to pick us up sees that there’s still "
 "fighting. It’s not stopping. We’re trapped."
@@ -5609,12 +5615,12 @@ msgid "A Spy in the Woods"
 msgstr "𐑩 ·𐑕𐑐𐑲 𐑦𐑯 𐑞 ·𐑢𐑫𐑛𐑟"
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:95
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:92
 msgid "Jessene in Hiding"
 msgstr "·𐑡𐑧𐑕𐑰𐑯 𐑦𐑯 𐑣𐑲𐑛𐑦𐑙"
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:120
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:114
 #, fuzzy
 #| msgid ""
 #| "So a doom has followed them here from their old home. My Outriders have "
@@ -5632,7 +5638,7 @@ msgstr ""
 "𐑩 𐑯𐑲𐑑𐑥𐑺 𐑑 𐑓𐑮𐑲𐑑𐑩𐑯 𐑗𐑦𐑤𐑛𐑮𐑩𐑯, 𐑯 𐑯𐑧𐑝𐑼 𐑮𐑾𐑤 𐑨𐑑 𐑷𐑤."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:124
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:118
 msgid ""
 "And he bears an artifact of some power. The orcs would not be able to sense "
 "that. There is some hand we cannot see at work here."
@@ -5641,7 +5647,7 @@ msgstr ""
 "𐑣𐑨𐑯𐑛 𐑢𐑰 𐑒𐑨𐑯𐑪𐑑 𐑕𐑰 𐑨𐑑 𐑢𐑻𐑒 𐑣𐑽."
 
 #. [message]: speaker=Lord Aryad
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:128
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:122
 #, fuzzy
 #| msgid ""
 #| "We may have decided wrongly. If the humans drive the orcs off we should "
@@ -5659,13 +5665,13 @@ msgstr ""
 "𐑕𐑻𐑝𐑲𐑝𐑻𐑟, 𐑯 𐑥𐑱𐑒 𐑩 𐑒𐑪𐑥𐑐𐑮𐑪𐑥𐑦𐑕 𐑢𐑦𐑞 𐑞 𐑛𐑢𐑹𐑝𐑟."
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:132
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:126
 msgid ""
 "But we spoke a Pact with this Haldric and these men of the west-north..."
 msgstr "𐑚𐑳𐑑 𐑢𐑰 𐑕𐑐𐑴𐑒 𐑩 𐑐𐑨𐑒𐑑 𐑢𐑦𐑞 𐑞𐑦𐑕 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑯 𐑞𐑰𐑟 𐑥𐑧𐑯 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔..."
 
 #. [message]: speaker=Lord Logalmier
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:137
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:130
 #, fuzzy
 msgid ""
 "We are the people of the forest, you know that all words spoken to these un-"
@@ -5680,13 +5686,13 @@ msgstr ""
 "𐑛𐑢𐑹𐑝𐑟.'"
 
 #. [message]: speaker=Lady Dionli
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:145
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:138
 #, fuzzy
 msgid "(<i>Sigh</i>) Agreed."
 msgstr "(𐑕𐑲) 𐑩𐑜𐑮𐑰𐑛."
 
 #. [message]: speaker=Jessene in Hiding
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:154
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/18_A_Spy_in_the_Woods.cfg:147
 #, fuzzy
 msgid "Some friends. I must tell Haldric."
 msgstr "(𐑢𐑦𐑕𐑐𐑻𐑛) 𐑕𐑳𐑥 𐑓𐑮𐑧𐑯𐑛𐑟. 𐑲 𐑥𐑳𐑕𐑑 𐑑𐑧𐑤 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒."
@@ -5911,7 +5917,7 @@ msgstr ""
 
 #. [message]: speaker=Commander Aethyr
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/19_The_Vanguard.cfg:678
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:544
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:542
 msgid "Oh, to join my family again! Do not mourn my passing."
 msgstr "𐑴, 𐑑 𐑡𐑶𐑯 𐑥𐑲 𐑓𐑨𐑥𐑦𐑤𐑦 𐑩𐑜𐑱𐑯! 𐑛𐑵 𐑯𐑪𐑑 𐑥𐑹𐑯 𐑥𐑲 𐑐𐑭𐑕𐑦𐑙."
 
@@ -5952,12 +5958,12 @@ msgid "Tan-Rinak"
 msgstr "𐑑𐑨𐑯-Rinak"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:193
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:192
 msgid "Death of Aethyr"
 msgstr "𐑛𐑧𐑔 𐑝 ·𐑱𐑔𐑽"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:210
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:209
 msgid ""
 "Haldric reaches the site where the fleet is due to return. Several ships "
 "have already docked. The orcs are on the frontier."
@@ -5966,7 +5972,7 @@ msgstr ""
 "𐑹𐑒𐑕 𐑸 𐑪𐑯 𐑞 𐑓𐑮𐑪𐑯𐑑𐑽."
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:215
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:214
 msgid ""
 "Sir, some ships have landed... They look like they’ve been damaged by the "
 "voyage. Hmm, it seems that most of the ships are staying at sea."
@@ -5975,7 +5981,7 @@ msgstr ""
 "𐑞𐑨𐑑 𐑥𐑴𐑕𐑑 𐑝 𐑞 𐑖𐑦𐑐𐑕 𐑸 𐑕𐑑𐑱𐑦𐑙 𐑨𐑑 𐑕𐑰."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:219
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:218
 #, fuzzy
 msgid ""
 "They’ve undoubtedly spotted the smoke from the orcish fires. We have to "
@@ -5986,7 +5992,7 @@ msgstr ""
 "𐑚𐑦𐑓𐑹 𐑧𐑝𐑮𐑦𐑚𐑪𐑛𐑦 starves 𐑨𐑑 𐑕𐑰, 𐑹 𐑚𐑦𐑓𐑹 ·𐑡𐑧𐑝𐑾𐑯 𐑤𐑷𐑯𐑗𐑩𐑟 𐑩𐑯 𐑩𐑑𐑨𐑒 𐑢𐑦𐑞 𐑣𐑦𐑟 𐑓𐑤𐑰𐑑."
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:224
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:223
 msgid ""
 "Yes sir! The rest of the refugees have fled south, to our initial landing "
 "site. But if we fail here they’ll doubtless be slaughtered."
@@ -5995,33 +6001,33 @@ msgstr ""
 "𐑓𐑱𐑤 𐑣𐑽 𐑞𐑱𐑤 𐑛𐑬𐑑𐑤𐑩𐑕 𐑚𐑰 𐑕𐑤𐑪𐑑𐑻𐑛."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:228
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:227
 msgid "Well, that settles it. Enough talking, time to fight!"
 msgstr "𐑢𐑧𐑤, 𐑞𐑨𐑑 𐑕𐑧𐑑𐑩𐑤𐑟 𐑦𐑑. 𐑦𐑯𐑳𐑓 𐑑𐑷𐑒𐑦𐑙, 𐑑𐑲𐑥 𐑑 𐑓𐑲𐑑!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:232
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:231
 msgid "For the glory of the men of the Green Isle!"
 msgstr "𐑓𐑹 𐑞 𐑜𐑤𐑹𐑦 𐑝 𐑞 𐑥𐑧𐑯 𐑝 𐑞 𐑜𐑮𐑰𐑯 𐑲𐑤!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:236
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:235
 msgid "No, for the glory of all of the people of the west-north! Charge!"
 msgstr "𐑯𐑴, 𐑓𐑹 𐑞 𐑜𐑤𐑹𐑦 𐑝 𐑷𐑤 𐑝 𐑞 𐑐𐑰𐑐𐑩𐑤 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔! 𐑗𐑸𐑡!"
 
 #. [message]: speaker=Tan-Rinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:241
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:240
 msgid "Bah! Puny human-worm, we will stomp you under our heels!"
 msgstr "𐑚𐑭! 𐑐𐑿𐑯𐑰 𐑣𐑿𐑥𐑩𐑯-𐑢𐑻𐑥, 𐑢𐑰 𐑢𐑦𐑤 𐑕𐑑𐑭𐑥𐑐 𐑿 𐑳𐑯𐑛𐑼 𐑬𐑼 𐑣𐑰𐑤𐑟!"
 
 #. [message]: speaker=General Heravan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:245
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:244
 #, fuzzy
 msgid "—And raise your dead to serve us forever!"
 msgstr "...𐑯 𐑮𐑱𐑟 𐑿𐑼 𐑛𐑧𐑛 𐑑 𐑕𐑻𐑝 𐑳𐑕 𐑓𐑹𐑧𐑝𐑼!"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:273
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:271
 #, fuzzy
 msgid ""
 "Give up, boy! You can’t defeat me— Hmm, what’s this? You’ve learned to "
@@ -6032,7 +6038,7 @@ msgstr ""
 "𐑝 𐑓𐑲𐑼. 𐑦𐑑 𐑥𐑱𐑒𐑕 𐑤𐑦𐑑𐑩𐑤 𐑛𐑦𐑓𐑼𐑩𐑯𐑕, 𐑿𐑼 𐑳𐑯𐑛𐑧𐑛 𐑒𐑹𐑐𐑕 𐑢𐑦𐑤 𐑤𐑱 𐑦𐑑 𐑨𐑑 𐑥𐑲 𐑓𐑰𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:277
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:275
 #, fuzzy
 #| msgid ""
 #| "We’ll see about that. The Fool Prince of Southbay was wrong to start this "
@@ -6047,7 +6053,7 @@ msgstr ""
 "𐑥𐑪𐑯𐑕𐑑𐑼! 𐑿 𐑕𐑨𐑒𐑮𐑦𐑓𐑲𐑕𐑑 𐑿𐑼 𐑴𐑯 𐑐𐑰𐑐𐑩𐑤 𐑑 𐑐𐑮𐑦𐑟𐑻𐑝 𐑿𐑼 𐑦𐑥𐑹𐑑𐑩𐑤 𐑩𐑯-𐑤𐑲𐑓."
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:282
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:280
 msgid ""
 "I am hardly concerned with the doing of mortal worms — they are no more than "
 "petty pawns, orcs and humans both. The only difference is that orcs will not "
@@ -6055,22 +6061,22 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Tan-Halg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:286
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:284
 msgid "Actually, I <i>am</i> pretty hungry right now..."
 msgstr ""
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:290
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:288
 msgid "Pah. Just eat the humans, then. But leave the boy’s body intact."
 msgstr ""
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:294
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:292
 msgid "Come and fight me yourself, you old bag of bones!"
 msgstr ""
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:299
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:297
 #, fuzzy
 #| msgid "Enough of this. A curse of darkness upon you, young prince."
 msgid ""
@@ -6079,28 +6085,28 @@ msgid ""
 msgstr "𐑦𐑯𐑳𐑓 𐑝 𐑞𐑦𐑕. 𐑩 𐑒𐑻𐑕 𐑝 𐑛𐑸𐑒𐑯𐑩𐑕 𐑩𐑐𐑪𐑯 𐑿, 𐑘𐑳𐑙 𐑐𐑮𐑦𐑯𐑕."
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:359
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:357
 msgid "I see masts on the horizon. Jevyan’s fleet is here! It’s all over."
 msgstr "𐑲 𐑕𐑰 𐑥𐑭𐑕𐑑𐑕 𐑪𐑯 𐑞 𐑣𐑼𐑲𐑟𐑩𐑯. ·𐑡𐑧𐑝𐑾𐑯𐑕 𐑓𐑤𐑰𐑑 𐑦𐑟 𐑣𐑽! 𐑦𐑑'𐑕 𐑷𐑤 𐑴𐑝𐑼."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:376
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:374
 msgid "Please Disembark in an Orderly Fashion and Proceed South"
 msgstr "𐑐𐑤𐑰𐑟 𐑛𐑦𐑕𐑧𐑥𐑚𐑸𐑒 𐑦𐑯 𐑩𐑯 𐑹𐑛𐑻𐑤𐑰 𐑓𐑨𐑖𐑩𐑯 𐑯 𐑐𐑮𐑩𐑕𐑰𐑛 𐑕𐑬𐑔"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:381
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:379
 msgid "Hmm, they left off the ‘or the orcs will eat you’ part."
 msgstr "𐑣𐑥, 𐑞𐑱 𐑤𐑧𐑓𐑑 𐑪𐑓 𐑞 '𐑹 𐑞 𐑹𐑒𐑕 𐑢𐑦𐑤 𐑰𐑑 𐑿' 𐑐𐑸𐑑."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:408
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:406
 msgid ""
 "I’m back, things went well! Haldric, I sure hope you know what you’re doing."
 msgstr "𐑲'𐑧𐑥 𐑚𐑨𐑒, 𐑔𐑦𐑙𐑟 𐑢𐑧𐑯𐑑 𐑢𐑧𐑤! ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑲 𐑖𐑫𐑼 𐑣𐑴𐑐 𐑿 𐑯𐑴 𐑢𐑪𐑑 𐑿'𐑼 𐑛𐑵𐑦𐑙."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:412
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:410
 msgid ""
 "Umm, we’ll talk about it later. I’m just a little busy at the moment. I’m "
 "glad you made it back in one piece."
@@ -6109,30 +6115,30 @@ msgstr ""
 "𐑥𐑱𐑛 𐑦𐑑 𐑚𐑨𐑒 𐑦𐑯 𐑢𐑳𐑯 𐑐𐑰𐑕."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:416
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:414
 msgid "Yes, it looks like you could use all of the help you can get."
 msgstr "𐑘𐑧𐑕, 𐑦𐑑 𐑤𐑫𐑒𐑕 𐑤𐑲𐑒 𐑿 𐑒𐑫𐑛 𐑿𐑕 𐑷𐑤 𐑝 𐑞 𐑣𐑧𐑤𐑐 𐑿 𐑒𐑨𐑯 𐑜𐑧𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:424
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:422
 msgid ""
 "We’ve defeated Jevyan’s forces. The ships must disembark their passengers "
 "quickly—"
 msgstr "𐑢𐑰'𐑝 𐑛𐑦𐑓𐑰𐑑𐑩𐑛 ·𐑡𐑧𐑝𐑾𐑯𐑕 𐑓𐑹𐑕𐑩𐑟. 𐑞 𐑖𐑦𐑐𐑕 𐑥𐑳𐑕𐑑 𐑛𐑦𐑕𐑧𐑥𐑚𐑸𐑒 𐑞𐑺 𐑐𐑨𐑕𐑩𐑯𐑡𐑼𐑟 𐑒𐑢𐑦𐑒𐑤𐑦-"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:428
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:426
 msgid "Haldric, what’s going on? What’s the plan?"
 msgstr "·𐑣𐑭𐑤𐑛𐑮𐑦𐑒, 𐑢𐑪𐑑'𐑕 𐑜𐑴𐑦𐑙 𐑪𐑯? 𐑢𐑪𐑑'𐑕 𐑞 𐑐𐑤𐑨𐑯?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:432
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:430
 #, fuzzy
 msgid "We’re going to confront Jevyan and destroy him."
 msgstr "𐑢𐑰'𐑼 𐑜𐑴𐑦𐑙 𐑑 𐑒𐑩𐑯𐑓𐑮𐑩𐑯𐑑 ·𐑡𐑧𐑝𐑾𐑯 𐑯 𐑛𐑩𐑕𐑑𐑮𐑶 𐑣𐑦𐑥."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:436
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:434
 msgid ""
 "That will be easier said than done. Even if we defeat him, the other Lich-"
 "Lords will follow. It’s because of that ruby. If I were paranoid I’d say "
@@ -6143,30 +6149,30 @@ msgstr ""
 "𐑣𐑨𐑝 𐑯𐑴𐑯 𐑨𐑟 𐑥𐑳𐑗."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:440
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:438
 msgid "We should discuss this in private. Here, come with me."
 msgstr "𐑢𐑰 𐑖𐑫𐑛 𐑛𐑦𐑕𐑒𐑳𐑕 𐑞𐑦𐑕 𐑦𐑯 𐑐𐑮𐑲𐑝𐑩𐑑. 𐑣𐑽, 𐑒𐑳𐑥 𐑢𐑦𐑞 𐑥𐑰."
 
 #. [message]: type=Cuttle Fish
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:477
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:475
 #, fuzzy
 msgid "<i>Slurp, click, click, click!</i>"
 msgstr "𐑕𐑤𐑻𐑐, 𐑒𐑤𐑦𐑒, 𐑒𐑤𐑦𐑒, 𐑒𐑤𐑦𐑒!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:481
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:479
 #, fuzzy
 msgid "I don’t know what that is, but it doesn’t sound friendly."
 msgstr "𐑲 𐑛𐑴𐑯𐑑 𐑯𐑴 𐑢𐑪𐑑 𐑞𐑨𐑑 𐑦𐑟, 𐑚𐑳𐑑 𐑦𐑑 𐑛𐑳𐑟𐑯𐑑 𐑕𐑬𐑯𐑛 𐑓𐑮𐑧𐑯𐑛𐑤𐑦."
 
 #. [event]
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:499
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:497
 #, fuzzy
 msgid "Flixta"
 msgstr "Flixta"
 
 #. [message]: speaker=Flixta
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:517
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:515
 #, fuzzy
 msgid ""
 "You again! You will sssuffer for your attack against my people! Shek’kahan, "
@@ -6176,14 +6182,14 @@ msgstr ""
 "friendsss- 𐑿'𐑤 𐑐𐑱! 𐑢𐑰 𐑣𐑨𐑝 𐑯𐑿 𐑓𐑮𐑧𐑯𐑛𐑟 𐑯𐑬."
 
 #. [message]: speaker=Tan-Halg
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:564
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:562
 #, fuzzy
 msgid ""
 "My people are like a rock slide, you can run, but we will crush you... Ahhck!"
 msgstr "𐑥𐑲 𐑐𐑰𐑐𐑩𐑤 𐑸 𐑤𐑲𐑒 𐑩 𐑮𐑪𐑒 𐑕𐑤𐑲𐑛, 𐑿 𐑒𐑨𐑯 𐑮𐑳𐑯, 𐑚𐑳𐑑 𐑢𐑰 𐑢𐑦𐑤 𐑒𐑮𐑳𐑖 𐑿...Ahhck!"
 
 #. [message]: speaker=Tan-Rinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:585
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/20_Return_of_the_Fleet.cfg:583
 msgid "I— I die?"
 msgstr "𐑲- 𐑲 𐑛𐑲?"
 
@@ -6398,7 +6404,7 @@ msgid "We’ll make sure. I promise."
 msgstr "𐑢𐑰'𐑤 𐑥𐑱𐑒 𐑖𐑫𐑼. 𐑲 𐑐𐑮𐑪𐑥𐑦𐑕."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/21_The_Plan.cfg:237
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/21_The_Plan.cfg:236
 #, fuzzy
 msgid ""
 "We’ll have to be careful to let one of the orcish leaders escape back to the "
@@ -6415,65 +6421,65 @@ msgstr ""
 #. [side]: type=Orcish Warlord, id=Ut'Tan-Grorag
 #. [side]: type=Orcish Warlord, id=Tan-Erinak
 #. [side]: type=Orcish Warlord, id=Tan-Prodash
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:53
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:89
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:125
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:160
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:195
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:55
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:91
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:127
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:162
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:197
 msgid "Evil"
 msgstr "𐑰𐑝𐑩𐑤"
 
 #. [side]: type=Orcish Warlord, id=Tan-Vragish
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:83
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:85
 #, fuzzy
 msgid "Tan-Vragish"
 msgstr "𐑑𐑨𐑯-Vragish"
 
 #. [side]: type=Orcish Warlord, id=Ut'Tan-Grorag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:108
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:110
 #, fuzzy
 msgid "Ut’Tan-Grorag"
 msgstr "·𐑵𐑑'𐑑𐑨𐑯-Grorag"
 
 #. [side]: type=Orcish Warlord, id=Tan-Erinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:143
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:145
 #, fuzzy
 msgid "Tan-Erinak"
 msgstr "𐑑𐑨𐑯-Erinak"
 
 #. [side]: type=Orcish Warlord, id=Tan-Prodash
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:178
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:180
 #, fuzzy
 msgid "Tan-Prodash"
 msgstr "𐑑𐑨𐑯-Prodash"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:253
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:254
 msgid "Commander Aethyr sacrifices himself to Lich-Lord Jevyan and"
 msgstr "𐑒𐑩𐑥𐑭𐑯𐑛𐑼 ·𐑱𐑔𐑽 𐑕𐑨𐑒𐑮𐑦𐑓𐑲𐑕𐑩𐑟 𐑣𐑦𐑥𐑕𐑧𐑤𐑓 𐑑 𐑤𐑦𐑗-𐑤𐑹𐑛 ·𐑡𐑧𐑝𐑾𐑯 𐑯"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:257
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:258
 msgid "Destroy Lich-Lord Jevyan and"
 msgstr "𐑛𐑩𐑕𐑑𐑮𐑶 𐑤𐑦𐑗-𐑤𐑹𐑛 ·𐑡𐑧𐑝𐑾𐑯 𐑯"
 
 #. [objective]: condition=win
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:261
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:262
 msgid "Defeat all enemy leaders except for one"
 msgstr "𐑛𐑦𐑓𐑰𐑑 𐑷𐑤 𐑧𐑯𐑩𐑥𐑦 𐑤𐑰𐑛𐑼𐑟 𐑦𐑒𐑕𐑧𐑐𐑑 𐑓𐑹 𐑢𐑳𐑯"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:273
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:274
 msgid "Death of Commander Aethyr by somebody other than Jevyan"
 msgstr "𐑛𐑧𐑔 𐑝 𐑒𐑩𐑥𐑭𐑯𐑛𐑼 ·𐑱𐑔𐑽 𐑚𐑲 𐑕𐑳𐑥𐑚𐑪𐑛𐑦 𐑳𐑞𐑼 𐑞𐑨𐑯 ·𐑡𐑧𐑝𐑾𐑯"
 
 #. [objective]: condition=lose
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:277
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:278
 msgid "Fail to leave one enemy leader behind"
 msgstr "𐑓𐑱𐑤 𐑑 𐑤𐑰𐑝 𐑢𐑳𐑯 𐑧𐑯𐑩𐑥𐑦 𐑤𐑰𐑛𐑻 𐑚𐑦𐑣𐑲𐑯𐑛"
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:289
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:290
 msgid ""
 "Haldric approaches the place where Lich-Lord Jevyan has made landfall. The "
 "final confrontation looms before him."
@@ -6482,12 +6488,12 @@ msgstr ""
 "𐑒𐑭𐑯𐑓𐑮𐑩𐑯𐑑𐑱𐑖𐑩𐑯 𐑤𐑵𐑥𐑟 𐑚𐑦𐑓𐑹 𐑣𐑦𐑥."
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:294
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:295
 msgid "You cannot win. Give me the Ruby of Fire and I will go in peace."
 msgstr "𐑿 𐑒𐑨𐑯𐑪𐑑 𐑢𐑦𐑯. 𐑜𐑦𐑝 𐑥𐑰 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼 𐑯 𐑲 𐑢𐑦𐑤 𐑜𐑴 𐑦𐑯 𐑐𐑰𐑕."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:298
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:299
 #, fuzzy
 msgid ""
 "This ends here, Jevyan. Even if I believed your words I couldn’t give you "
@@ -6496,7 +6502,7 @@ msgstr ""
 "𐑞𐑦𐑕 𐑧𐑯𐑛𐑟 𐑣𐑽, ·𐑡𐑧𐑝𐑾𐑯. 𐑰𐑝𐑩𐑯 𐑦𐑓 𐑲 𐑚𐑦𐑤𐑰𐑝𐑛 𐑿𐑼 𐑢𐑻𐑛𐑟 𐑲 𐑒𐑫𐑛𐑯𐑑 𐑜𐑦𐑝 𐑿 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼."
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:302
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:303
 msgid ""
 "Bah! Even if you have learned to conceal the power of the Ruby of Fire you "
 "will deliver it unto me in death!"
@@ -6505,7 +6511,7 @@ msgstr ""
 "𐑦𐑯 𐑛𐑧𐑔!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:306
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:307
 msgid ""
 "You’re a fool, Jevyan. How do you think we secured our place here? We had to "
 "give the elves the Ruby of Fire. We just signed a treaty with the elves "
@@ -6515,19 +6521,19 @@ msgstr ""
 "𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼. 𐑢𐑰 𐑡𐑳𐑕𐑑 𐑕𐑲𐑯𐑛 𐑩 𐑑𐑮𐑰𐑑𐑦 𐑢𐑦𐑞 𐑞 𐑧𐑤𐑝𐑟 𐑦𐑯𐑖𐑫𐑼𐑦𐑙 𐑬𐑼 𐑐𐑤𐑱𐑕 𐑣𐑽."
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:310
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:311
 msgid ""
 "No! I don’t believe it. Only a fool would give away an artifact of such "
 "power."
 msgstr "𐑯𐑴! 𐑲 𐑛𐑴𐑯𐑑 𐑚𐑦𐑤𐑰𐑝 𐑦𐑑. 𐑴𐑯𐑤𐑦 𐑩 𐑓𐑵𐑤 𐑢𐑫𐑛 𐑜𐑦𐑝 𐑩𐑢𐑱 𐑩𐑯 𐑸𐑑𐑩𐑓𐑨𐑒𐑑 𐑝 𐑕𐑳𐑗 𐑐𐑬𐑼."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:314
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:315
 msgid "A fool, or a desperate band of refugees!"
 msgstr "𐑩 𐑓𐑵𐑤, 𐑹 𐑩 𐑛𐑧𐑕𐑐𐑼𐑩𐑑 𐑚𐑨𐑯𐑛 𐑝 𐑮𐑧𐑓𐑿𐑡𐑰𐑟!"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:319
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:320
 msgid ""
 "Casting fire is the least of the Ruby’s abilities. You are twice a fool, for "
 "having failed to plumb more than its most trivial use and for having given "
@@ -6535,7 +6541,7 @@ msgid ""
 msgstr ""
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:323
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:324
 #, fuzzy
 msgid ""
 "You shouldn’t give such toys to elves! Bah! It matters little to me. I’m no "
@@ -6546,27 +6552,27 @@ msgstr ""
 "𐑢𐑦𐑟𐑼𐑛. 𐑷𐑤 𐑲 𐑜𐑪𐑑 𐑦𐑟 𐑥𐑲 𐑨𐑒𐑕. 𐑣𐑧, 𐑣𐑧. 𐑦𐑑'𐑕 𐑷𐑤 𐑲 𐑯𐑰𐑛 - 𐑐𐑮𐑰𐑐𐑺 𐑑 𐑛𐑲, 𐑹𐑒𐑦𐑖 𐑕𐑒𐑩𐑥!"
 
 #. [message]: speaker=Minister Edren
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:327
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:328
 msgid "Ha. Let all of the minions of Darkness be cast down!"
 msgstr "𐑣𐑭. 𐑤𐑧𐑑 𐑷𐑤 𐑝 𐑞 𐑥𐑦𐑯𐑘𐑩𐑯𐑟 𐑝 𐑛𐑸𐑒𐑯𐑩𐑕 𐑚𐑰 𐑒𐑭𐑕𐑑 𐑛𐑬𐑯!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:331
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:332
 msgid "It matters little, because here you fall!"
 msgstr "𐑦𐑑 𐑥𐑨𐑑𐑼𐑟 𐑤𐑦𐑑𐑩𐑤, 𐑚𐑦𐑒𐑪𐑟 𐑣𐑽 𐑿 𐑓𐑷𐑤!"
 
 #. [message]: speaker=Sir Ruddry
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:336
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:337
 msgid "For all of the good people of Clearwater Port!"
 msgstr "𐑓𐑹 𐑷𐑤 𐑝 𐑞 𐑜𐑫𐑛 𐑐𐑰𐑐𐑩𐑤 𐑝 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑!"
 
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:340
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:341
 msgid "For the honor of Southbay!"
 msgstr "𐑓𐑹 𐑞 𐑪𐑯𐑼 𐑝 ·𐑕𐑬𐑔𐑚𐑱!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:344
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:345
 msgid ""
 "We don’t need some magic trinket to beat you! Prepare to meet your fate, you "
 "decrepit sack of bones! For the honor of all of the people of the west-north!"
@@ -6575,41 +6581,41 @@ msgstr ""
 "𐑚𐑴𐑯𐑟! 𐑓𐑹 𐑞 𐑪𐑯𐑼 𐑝 𐑷𐑤 𐑝 𐑞 𐑐𐑰𐑐𐑩𐑤 𐑝 𐑞 𐑢𐑧𐑕𐑑-𐑯𐑹𐑔!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:348
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:349
 msgid "Charge!"
 msgstr "𐑗𐑸𐑡!"
 
 #. [message]: speaker=Ut'Tan-Grorag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:353
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:354
 msgid ""
 "I hate it when my prey gets chatty! Get them, it’s a long boat ride back "
 "home!"
 msgstr "𐑲 𐑣𐑱𐑑 𐑦𐑑 𐑢𐑧𐑯 𐑥𐑲 𐑐𐑮𐑱 𐑜𐑧𐑑𐑕 𐑗𐑨𐑑𐑰! 𐑜𐑧𐑑 𐑞𐑧𐑥, 𐑦𐑑'𐑕 𐑩 𐑤𐑪𐑙 𐑚𐑴𐑑 𐑮𐑲𐑛 𐑚𐑨𐑒 𐑣𐑴𐑥!"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:357
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:358
 msgid "We shall soon see if you have the Ruby of Fire!"
 msgstr "𐑢𐑰 𐑖𐑨𐑤 𐑕𐑵𐑯 𐑕𐑰 𐑦𐑓 𐑿 𐑣𐑨𐑝 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:368
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:369
 #, fuzzy
 msgid "Commander, you remember the plan right?"
 msgstr "(𐑢𐑦𐑕𐑐𐑻𐑛) 𐑒𐑩𐑥𐑭𐑯𐑛𐑼, 𐑿 𐑮𐑦𐑥𐑧𐑥𐑚𐑼 𐑞 𐑐𐑤𐑨𐑯 𐑮𐑲𐑑?"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:372
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:373
 #, fuzzy
 msgid "Yes, sir. I am ready."
 msgstr "(𐑢𐑦𐑕𐑐𐑻𐑛) 𐑘𐑧𐑕, 𐑕𐑻. 𐑲 𐑨𐑥 𐑮𐑧𐑛𐑦."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:387
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:388
 msgid "He’s raising our dead! Be careful!"
 msgstr "𐑣𐑰'𐑟 𐑮𐑱𐑟𐑦𐑙 𐑬𐑼 𐑛𐑧𐑛! 𐑚𐑰 𐑒𐑺𐑓𐑩𐑤!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:420
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:421
 msgid ""
 "Feel my wrath, Jevyan, I’m coming for you! No piece of paper in my pocket is "
 "going to stop me from destroying you. For my family! For the people of "
@@ -6619,27 +6625,27 @@ msgstr ""
 "𐑕𐑑𐑪𐑐 𐑥𐑰 𐑓𐑮𐑪𐑥 𐑛𐑩𐑕𐑑𐑮𐑶𐑦𐑙 𐑿. 𐑓𐑹 𐑥𐑲 𐑓𐑨𐑥𐑦𐑤𐑦! 𐑓𐑹 𐑞 𐑐𐑰𐑐𐑩𐑤 𐑝 𐑒𐑤𐑽𐑢𐑪𐑑𐑻 𐑐𐑹𐑑!"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:424
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:425
 msgid "All life is finite; you will be made to serve along with the rest."
 msgstr "𐑷𐑤 𐑤𐑲𐑓 𐑦𐑟 𐑓𐑲𐑯𐑲𐑑; 𐑿 𐑢𐑦𐑤 𐑚𐑰 𐑥𐑱𐑛 𐑑 𐑕𐑻𐑝 𐑩𐑤𐑪𐑙 𐑢𐑦𐑞 𐑞 𐑮𐑧𐑕𐑑."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:435
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:436
 msgid "Come on, stay still, just for a second..."
 msgstr "𐑒𐑳𐑥 𐑪𐑯, 𐑕𐑑𐑱 𐑕𐑑𐑦𐑤, 𐑡𐑳𐑕𐑑 𐑓𐑹 𐑩 𐑕𐑧𐑒𐑩𐑯𐑛..."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:446
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:447
 msgid "For the Wesfolk!"
 msgstr "𐑓𐑹 𐑞 ·𐑢𐑧𐑕𐑓𐑴𐑒!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:460
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:461
 msgid "Be careful, Commander!"
 msgstr "𐑚𐑰 𐑒𐑺𐑓𐑩𐑤, 𐑒𐑩𐑥𐑭𐑯𐑛𐑼!"
 
 #. [message]: speaker=Commander Aethyr
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:515
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:516
 msgid ""
 "You deny me my honorable death? Our foes are not yet convinced that the "
 "elves have the ruby."
@@ -6647,53 +6653,53 @@ msgstr ""
 "𐑿 𐑛𐑦𐑯𐑲 𐑥𐑰 𐑥𐑲 𐑪𐑯𐑼𐑩𐑚𐑩𐑤 𐑛𐑧𐑔? 𐑬𐑼 𐑓𐑴𐑟 𐑸 𐑯𐑪𐑑 𐑘𐑧𐑑 𐑒𐑩𐑯𐑝𐑦𐑯𐑕𐑑 𐑞𐑨𐑑 𐑞 𐑧𐑤𐑝𐑟 𐑣𐑨𐑝 𐑞 𐑮𐑵𐑚𐑰."
 
 #. [message]: speaker=Tan-Vragish
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:547
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:548
 #, fuzzy
 msgid "Da old bag o’ bones is gone, but you haven’t beat us yet!"
 msgstr "𐑛𐑭 𐑴𐑤𐑛 𐑚𐑨𐑜 '𐑴 𐑚𐑴𐑯𐑟 𐑦𐑟 𐑜𐑪𐑯, 𐑚𐑳𐑑 𐑿 𐑣𐑨𐑝𐑯𐑑 𐑚𐑰𐑑 𐑳𐑕 𐑘𐑧𐑑!"
 
 #. [message]: speaker=Ut'Tan-Grorag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:551
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:552
 msgid "We took yer home, now we’ll take yer lives!"
 msgstr "𐑢𐑰 𐑑𐑫𐑒 𐑘𐑻 𐑣𐑴𐑥, 𐑯𐑬 𐑢𐑰'𐑤 𐑑𐑱𐑒 𐑘𐑻 𐑤𐑦𐑝𐑟!"
 
 #. [message]: speaker=Tan-Erinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:555
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:556
 msgid "The elfses have da fire ruby, and you have nothing!"
 msgstr "𐑞 𐑧𐑤𐑓𐑕𐑰𐑕 𐑣𐑨𐑝 𐑛𐑭 𐑓𐑲𐑼 𐑮𐑵𐑚𐑰, 𐑯 𐑿 𐑣𐑨𐑝 𐑯𐑳𐑔𐑦𐑙!"
 
 #. [message]: speaker=Tan-Prodash
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:559
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:560
 msgid "We will suck the marrow from your bones human!"
 msgstr "𐑢𐑰 𐑢𐑦𐑤 𐑕𐑳𐑒 𐑞 𐑥𐑺𐑴 𐑓𐑮𐑪𐑥 𐑿𐑼 𐑚𐑴𐑯𐑟 𐑣𐑿𐑥𐑩𐑯!"
 
 #. [message]: speaker=Tan-Vragish
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:594
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:595
 msgid "The battle is going against us!"
 msgstr "𐑞 𐑚𐑨𐑑𐑩𐑤 𐑦𐑟 𐑜𐑴𐑦𐑙 𐑩𐑜𐑱𐑯𐑕𐑑 𐑳𐑕!"
 
 #. [message]: speaker=Ut'Tan-Grorag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:598
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:599
 msgid "Our forces are being routed! We should flee back to the Green Isle!"
 msgstr "𐑬𐑼 𐑓𐑹𐑕𐑩𐑟 𐑸 𐑚𐑰𐑦𐑙 𐑮𐑵𐑑𐑩𐑛! 𐑢𐑰 𐑖𐑫𐑛 𐑓𐑤𐑰 𐑚𐑨𐑒 𐑑 𐑞 𐑜𐑮𐑰𐑯 𐑲𐑤!"
 
 #. [message]: speaker=Tan-Erinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:602
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:603
 msgid "It goes poorly for us!"
 msgstr "𐑦𐑑 𐑜𐑴𐑟 𐑐𐑫𐑼𐑤𐑦 𐑓𐑹 𐑳𐑕!"
 
 #. [message]: speaker=Tan-Prodash
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:606
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:607
 msgid "Defeated, by humans?"
 msgstr "𐑛𐑦𐑓𐑰𐑑𐑩𐑛, 𐑚𐑲 𐑣𐑿𐑥𐑩𐑯𐑟?"
 
 #. [message]: speaker=Lich-Lord Jevyan
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:610
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:611
 msgid "Fight on, you cowardly orcish worms!"
 msgstr "𐑓𐑲𐑑 𐑪𐑯, 𐑿 𐑒𐑬𐑻𐑛𐑤𐑰 𐑹𐑒𐑦𐑖 𐑢𐑻𐑥𐑟!"
 
 #. [message]: speaker=Tan-Vragish
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:667
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:668
 msgid ""
 "Da old bag of bones has been crushed, and our cause is lost. We know da "
 "elfses have da fire ruby. Retreat!"
@@ -6702,19 +6708,19 @@ msgstr ""
 "𐑓𐑲𐑼 𐑮𐑵𐑚𐑰. 𐑮𐑦𐑑𐑮𐑰𐑑!"
 
 #. [message]: speaker=Ut'Tan-Grorag
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:685
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:686
 msgid "Da elfses have the fire ruby, we must flee. To da ships!"
 msgstr "𐑛𐑭 𐑧𐑤𐑓𐑕𐑰𐑕 𐑣𐑨𐑝 𐑞 𐑓𐑲𐑼 𐑮𐑵𐑚𐑰, 𐑢𐑰 𐑥𐑳𐑕𐑑 𐑓𐑤𐑰. 𐑑 𐑛𐑭 𐑖𐑦𐑐𐑕!"
 
 #. [message]: speaker=Tan-Erinak
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:703
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:704
 #, fuzzy
 msgid ""
 "We have many kinsmen on the Green Isle— we will return for the Ruby of Fire!"
 msgstr "𐑢𐑰 𐑣𐑨𐑝 𐑥𐑧𐑯𐑦 kinsmen 𐑪𐑯 𐑞 𐑜𐑮𐑰𐑯 𐑲𐑤- 𐑢𐑰 𐑢𐑦𐑤 𐑮𐑦𐑑𐑻𐑯 𐑓𐑹 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼!"
 
 #. [message]: speaker=Tan-Prodash
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:721
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:722
 msgid ""
 "We must get back to the Green Isle. The elfses have the Ruby of Fire and our "
 "assault has been stopped."
@@ -6723,7 +6729,7 @@ msgstr ""
 "𐑕𐑑𐑪𐑐𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:794
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:795
 msgid ""
 "The plan revolved around some orcs making it back to the Green Isle to tell "
 "their kin that the elves have the Ruby of Fire so we wouldn’t have to bear "
@@ -6733,7 +6739,7 @@ msgstr ""
 "𐑧𐑤𐑝𐑟 𐑣𐑨𐑝 𐑞 𐑮𐑵𐑚𐑰 𐑝 𐑓𐑲𐑼 𐑕𐑴 𐑢𐑰 𐑢𐑫𐑛𐑯𐑑 𐑣𐑨𐑝 𐑑 𐑚𐑺 𐑞 𐑚𐑮𐑩𐑯𐑑 𐑝 𐑞 𐑯𐑧𐑒𐑕𐑑 𐑦𐑯𐑝𐑱𐑠𐑩𐑯."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:799
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/22_The_Rise_of_Wesnoth.cfg:800
 msgid "What have we done?"
 msgstr "𐑢𐑪𐑑 𐑣𐑨𐑝 𐑢𐑰 𐑛𐑳𐑯?"
 
@@ -7027,7 +7033,7 @@ msgid "So what of the rest of you?"
 msgstr "𐑕𐑴 𐑢𐑪𐑑 𐑝 𐑞 𐑮𐑧𐑕𐑑 𐑝 𐑿?"
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:244
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:243
 #, fuzzy
 msgid ""
 "I shall go back to my people. It seems we have grown many and strong in the "
@@ -7038,7 +7044,7 @@ msgstr ""
 "𐑜𐑪𐑯. 𐑲 𐑢𐑦𐑤 𐑑𐑮𐑲 𐑑 𐑒𐑩𐑯𐑝𐑦𐑯𐑕 𐑞𐑧𐑥 𐑝 𐑞 𐑢𐑦𐑟𐑛𐑩𐑥 𐑝 𐑿𐑟𐑦𐑙 𐑞 underways 𐑑 𐑕𐑧𐑑𐑩𐑤 𐑯𐑿 𐑤𐑨𐑯𐑛𐑟."
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:248
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:247
 msgid ""
 "I know the way to many places, I think. I want to find out if there are "
 "dwarves in other lands. It’s a big world with lots of good mountains. Of "
@@ -7048,7 +7054,7 @@ msgstr ""
 "𐑤𐑨𐑯𐑛𐑟. 𐑦𐑑'𐑕 𐑩 𐑚𐑦𐑜 𐑢𐑻𐑤𐑛 𐑢𐑦𐑞 𐑤𐑪𐑑𐑕 𐑝 𐑜𐑫𐑛 𐑥𐑬𐑯𐑑𐑩𐑯𐑟. 𐑝 𐑞𐑨𐑑 𐑥𐑳𐑗 𐑲 𐑨𐑥 𐑖𐑫𐑼."
 
 #. [message]: speaker=Minister Edren
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:252
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:251
 #, fuzzy
 #| msgid ""
 #| "We have lost much in the last few months, but we should not lose all of "
@@ -7065,8 +7071,8 @@ msgstr ""
 
 #. [message]: speaker=Sir Ruddry
 #. [message]: speaker=Sir Ladoc
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:256
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:260
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:255
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:259
 msgid ""
 "I am but a humble servant of the Crown. I will establish a new order of "
 "knights for a new land. For a new King, if you will allow me to serve under "
@@ -7076,28 +7082,28 @@ msgstr ""
 "𐑤𐑨𐑯𐑛. 𐑓𐑹 𐑩 𐑯𐑿 𐑒𐑦𐑙, 𐑦𐑓 𐑿 𐑢𐑦𐑤 𐑩𐑤𐑬 𐑥𐑰 𐑑 𐑕𐑻𐑝 𐑳𐑯𐑛𐑼 𐑿𐑼 𐑚𐑨𐑯𐑻."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:264
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:263
 msgid "Excellent."
 msgstr "𐑧𐑒𐑕𐑩𐑤𐑩𐑯𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:270
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:269
 msgid ""
 "I suppose I am King Haldric now. Hmm... but what to call this new kingdom?"
 msgstr "𐑲 𐑕𐑩𐑐𐑴𐑟 𐑲 𐑨𐑥 ·𐑒𐑦𐑙 ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒 𐑯𐑬. 𐑣𐑥... 𐑚𐑳𐑑 𐑢𐑪𐑑 𐑑 𐑒𐑷𐑤 𐑞𐑦𐑕 𐑯𐑿 𐑒𐑦𐑙𐑛𐑩𐑥?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:274
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:273
 msgid "May I make a suggestion?"
 msgstr "𐑥𐑱 𐑲 𐑥𐑱𐑒 𐑩 𐑕𐑩𐑡𐑧𐑕𐑗𐑩𐑯?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:278
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:277
 msgid "Sure."
 msgstr "𐑖𐑫𐑼."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:283
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:281
 #, fuzzy
 msgid ""
 "The word ‘Wesfolk’ is from your old tongue. It means ‘People of the West’. "
@@ -7110,7 +7116,7 @@ msgstr ""
 "𐑞 𐑯𐑿 𐑒𐑦𐑙𐑛𐑩𐑥 𐑚𐑰 𐑒𐑷𐑤𐑛 '·𐑢𐑧𐑕𐑯𐑷𐑔', 𐑦𐑯 𐑪𐑯𐑼 𐑝 𐑬𐑼 𐑴𐑤𐑛 𐑣𐑴𐑥."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:287
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:285
 msgid ""
 "Hmm. ‘Wesnoth’. I like it. Yes, ‘Wesnoth’ would be fine. So I am the first "
 "King of Wesnoth!"
@@ -7119,12 +7125,12 @@ msgstr ""
 "·𐑢𐑧𐑕𐑯𐑷𐑔!"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:291
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:289
 msgid "So, what is to become of me?"
 msgstr "𐑕𐑴, 𐑢𐑪𐑑 𐑦𐑟 𐑑 𐑚𐑦𐑒𐑳𐑥 𐑝 𐑥𐑰?"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:295
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:293
 #, fuzzy
 msgid ""
 "There are many Wesfolk amongst the remains of my people. We must stay united "
@@ -7138,12 +7144,12 @@ msgstr ""
 "·𐑡𐑧𐑕𐑰𐑯."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:299
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:297
 msgid "I am not to be bought with trinkets, Haldric."
 msgstr "𐑲 𐑨𐑥 𐑯𐑪𐑑 𐑑 𐑚𐑰 𐑚𐑷𐑑 𐑢𐑦𐑞 𐑑𐑮𐑦𐑙𐑒𐑩𐑑𐑕, ·𐑣𐑭𐑤𐑛𐑮𐑦𐑒."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:303
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:301
 msgid ""
 "Then take my hand, Jessene, if you won’t accept crown or kingdom. You have "
 "earned both. We can’t make this work without your people... and I don’t "
@@ -7154,7 +7160,7 @@ msgstr ""
 "<i>you</i>."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:308
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:305
 #, fuzzy
 msgid ""
 "Probably not. And, if nothing else, the hero-king of Wesnoth, Haldric "
@@ -7165,7 +7171,7 @@ msgstr ""
 "𐑯𐑰𐑛 𐑕𐑳𐑥𐑢𐑳𐑯 𐑑 𐑮𐑦𐑥𐑲𐑯𐑛 𐑣𐑦𐑥 𐑞𐑨𐑑 𐑣𐑰 𐑛𐑳𐑟 𐑯𐑪𐑑 𐑰𐑑 𐑤𐑲𐑑𐑦𐑙 𐑯 𐑓𐑸𐑑 𐑔𐑳𐑯𐑛𐑼. 𐑲...𐑨𐑒𐑕𐑧𐑐𐑑."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:312
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:309
 #, fuzzy
 msgid ""
 "It was never said afterwards that the marriage of Haldric and Jessene was "
@@ -7181,7 +7187,7 @@ msgstr ""
 "𐑦𐑯 𐑞 𐑯𐑿 𐑒𐑦𐑙𐑛𐑩𐑥."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:317
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:314
 #, fuzzy
 #| msgid ""
 #| "In later ages the bards would sing the ‘The Breaking of the Pact’, an "
@@ -7198,7 +7204,7 @@ msgstr ""
 "𐑚𐑦𐑑𐑮𐑱𐑩𐑤 𐑢𐑦𐑞𐑬𐑑 𐑯𐑴𐑦𐑙 𐑞 𐑣𐑴𐑤 𐑑𐑮𐑵𐑔."
 
 #. [message]: speaker=narrator
-#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:322
+#: data/campaigns/The_Rise_Of_Wesnoth/scenarios/23_Epilogue.cfg:319
 msgid ""
 "But some of us have remembered the true story of our arrival on this great "
 "continent. The true story of the Rise of Wesnoth."
@@ -7209,7 +7215,7 @@ msgstr ""
 #. [unit_type]: id=Familiar, race=undead
 #: data/campaigns/The_Rise_Of_Wesnoth/units/Familiar.cfg:17
 msgid ""
-"Powerful magic users sometimes have familiars, creatures which have had a "
+"Powerful magic users sometimes have Familiars, creatures which have had a "
 "spirit or minor demon drawn into them. A familiar may act as a spy or "
 "messenger for its master."
 msgstr ""
@@ -7435,18 +7441,9 @@ msgstr "𐑛𐑦𐑕𐑑𐑮𐑨𐑒𐑑"
 
 #. [skirmisher]: id=distract
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-abilities.cfg:7
-#, fuzzy
-#| msgid ""
-#| "Distract:\n"
-#| "This unit negates enemy Zones of Control around itself for allied units "
-#| "(but not for itself)."
 msgid ""
-"This unit negates enemy Zones of Control around itself for allied units (but "
-"not for itself)."
+"Allies adjacent to this unit are not affected by enemy Zones of Control."
 msgstr ""
-"𐑛𐑦𐑕𐑑𐑮𐑨𐑒𐑑:\n"
-"𐑞𐑦𐑕 𐑿𐑯𐑦𐑑 𐑯𐑦𐑜𐑱𐑑𐑕 𐑧𐑯𐑩𐑥𐑦 𐑟𐑴𐑯𐑟 𐑝 𐑒𐑩𐑯𐑑𐑮𐑴𐑤 𐑩𐑮𐑬𐑯𐑛 𐑦𐑑𐑕𐑧𐑤𐑓 𐑓𐑹 𐑨𐑤𐑲𐑛 𐑿𐑯𐑦𐑑𐑕 (𐑚𐑳𐑑 𐑯𐑪𐑑 𐑓𐑹 "
-"𐑦𐑑𐑕𐑧𐑤𐑓)."
 
 #. [skirmisher]: id=distract
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-abilities.cfg:8
@@ -7455,8 +7452,8 @@ msgstr ""
 #| "This unit is capable of distracting opponents, allowing allied units to "
 #| "trespass their Zones of Control and move unhindered around them."
 msgid ""
-"This unit is capable of distracting opponents, allowing allied units to "
-"trespass their Zones of Control and move unhindered around them."
+"This unit is capable of distracting opponents, allowing adjacent allies to "
+"ignore enemy Zones of Control."
 msgstr ""
 "𐑞𐑦𐑕 𐑿𐑯𐑦𐑑 𐑦𐑟 𐑒𐑱𐑐𐑩𐑚𐑩𐑤 𐑝 𐑛𐑦𐑕𐑑𐑮𐑨𐑒𐑑𐑦𐑙 𐑩𐑐𐑴𐑯𐑩𐑯𐑑𐑕, 𐑩𐑤𐑬𐑦𐑙 𐑨𐑤𐑲𐑛 𐑿𐑯𐑦𐑑𐑕 𐑑 𐑑𐑮𐑧𐑕𐑐𐑩𐑕 𐑞𐑺 "
 "𐑟𐑴𐑯𐑟 𐑝 𐑒𐑩𐑯𐑑𐑮𐑴𐑤 𐑯 𐑥𐑵𐑝 𐑩𐑯𐑣𐑦𐑯𐑛𐑻𐑛 𐑩𐑮𐑬𐑯𐑛 𐑞𐑧𐑥."
@@ -7472,13 +7469,13 @@ msgid "It is not yet my time! No!"
 msgstr "𐑦𐑑 𐑦𐑟 𐑯𐑪𐑑 𐑘𐑧𐑑 𐑥𐑲 𐑑𐑲𐑥! 𐑯𐑴!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:42
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:41
 #, fuzzy
 msgid "No! I’ll not go so easil—"
 msgstr "𐑯𐑴! 𐑲'𐑤 𐑯𐑪𐑑 𐑜𐑴 𐑕𐑴 easil--"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:56
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:55
 #, fuzzy
 msgid ""
 "Bah! I’m not dying today! <i>Poof</i>! (<i>The Lady Outlaw vanishes in a "
@@ -7486,27 +7483,27 @@ msgid ""
 msgstr "𐑚𐑭! 𐑲'𐑧𐑥 𐑯𐑪𐑑 𐑛𐑲𐑦𐑙 𐑑𐑫𐑛𐑱! (𐑐𐑵𐑓! 𐑞 𐑤𐑱𐑛𐑦 𐑬𐑑𐑤𐑷 𐑝𐑨𐑯𐑦𐑖𐑩𐑟 𐑦𐑯 𐑩 𐑐𐑩𐑓 𐑝 𐑕𐑥𐑴𐑒.)"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:78
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:77
 msgid "Fool of a boy. I never should have followed him."
 msgstr "𐑓𐑵𐑤 𐑝 𐑩 𐑚𐑶. 𐑲 𐑯𐑧𐑝𐑼 𐑖𐑫𐑛 𐑣𐑨𐑝 𐑓𐑪𐑤𐑴𐑛 𐑣𐑦𐑥."
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:90
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:89
 msgid "Hail the Kings, may their bloodlines continue beyond my time!"
 msgstr "𐑣𐑱𐑤 𐑞 𐑒𐑦𐑙𐑟, 𐑥𐑱 𐑞𐑺 𐑚𐑤𐑩𐑛𐑤𐑲𐑯𐑟 𐑒𐑩𐑯𐑑𐑦𐑯𐑿 𐑚𐑦𐑘𐑪𐑯𐑛 𐑥𐑲 𐑑𐑲𐑥!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:101
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:100
 msgid "For Land and Lord, I sacrifice all!"
 msgstr "𐑓𐑹 𐑤𐑨𐑯𐑛 𐑯 𐑤𐑹𐑛, 𐑲 𐑕𐑨𐑒𐑮𐑦𐑓𐑲𐑕 𐑷𐑤!"
 
 #. [message]: speaker=unit
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:112
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:111
 msgid "May the Lords of Light protect us all."
 msgstr "𐑥𐑱 𐑞 𐑤𐑹𐑛𐑟 𐑝 𐑤𐑲𐑑 𐑐𐑮𐑩𐑑𐑧𐑒𐑑 𐑳𐑕 𐑷𐑤."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:123
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:122
 msgid "Without him the bottoms of our ships will be completely vulnerable..."
 msgstr "𐑢𐑦𐑞𐑬𐑑 𐑣𐑦𐑥 𐑞 𐑚𐑭𐑑𐑩𐑥𐑟 𐑝 𐑬𐑼 𐑖𐑦𐑐𐑕 𐑢𐑦𐑤 𐑚𐑰 𐑒𐑩𐑥𐑐𐑤𐑰𐑑𐑤𐑦 𐑝𐑩𐑤𐑯𐑻𐑩𐑚𐑩𐑤..."
 
@@ -7516,46 +7513,46 @@ msgid "A Former Friend"
 msgstr "𐑩 𐑓𐑹𐑥𐑼 𐑓𐑮𐑧𐑯𐑛"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:13
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:12
 msgid "I still think I should be called ‘Dragonbane’."
 msgstr "𐑲 𐑕𐑑𐑦𐑤 𐑔𐑦𐑙𐑒 𐑲 𐑖𐑫𐑛 𐑚𐑰 𐑒𐑷𐑤𐑛 '𐑛𐑮𐑨𐑜𐑩𐑯𐑚𐑱𐑯'."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:17
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:16
 msgid "Not in my lifetime."
 msgstr "𐑯𐑪𐑑 𐑦𐑯 𐑥𐑲 𐑤𐑲𐑓𐑑𐑲𐑥."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:33
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:32
 #, fuzzy
 msgid "It could be worse. We could be back in that troll hole!"
 msgstr "𐑦𐑑 𐑒𐑫𐑛 𐑚𐑰 𐑢𐑻𐑕. 𐑢𐑰 𐑒𐑫𐑛 𐑚𐑰 𐑚𐑨𐑒 𐑦𐑯 𐑞𐑨𐑑 𐑑𐑮𐑴𐑤 𐑣𐑴𐑤!"
 
 #. [message]: speaker=Burin the Lost
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:38
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:37
 #, fuzzy
 msgid "Hey, disparage the trolls, <i>not</i> the holes!"
 msgstr "𐑣𐑱, 𐑛𐑦𐑕𐑐𐑺𐑦𐑡 𐑞 𐑑𐑮𐑴𐑤𐑟, 𐑯𐑪𐑑 𐑞 𐑣𐑴𐑤𐑟!"
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:54
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:53
 #, fuzzy
 msgid ""
 "Well, at least we don’t have to contend with the undead. No offense, Jessene."
 msgstr "𐑢𐑧𐑤, 𐑨𐑑 𐑤𐑰𐑕𐑑 𐑢𐑰 𐑛𐑴𐑯𐑑 𐑣𐑨𐑝 𐑑 𐑒𐑩𐑯𐑑𐑧𐑯𐑛 𐑢𐑦𐑞 𐑞 𐑳𐑯𐑛𐑧𐑛. 𐑯𐑴 𐑩𐑓𐑧𐑯𐑕 ·𐑡𐑧𐑕𐑰𐑯."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:58
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:57
 msgid "Don’t worry about it."
 msgstr "𐑛𐑴𐑯𐑑 𐑢𐑳𐑮𐑦 𐑩𐑚𐑬𐑑 𐑦𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:74
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:73
 msgid "Too bad that this isn’t going as well as the beach... I miss the beach."
 msgstr "𐑑𐑵 𐑚𐑨𐑛 𐑞𐑨𐑑 𐑞𐑦𐑕 𐑦𐑟𐑯𐑑 𐑜𐑴𐑦𐑙 𐑨𐑟 𐑢𐑧𐑤 𐑨𐑟 𐑞 𐑚𐑰𐑗... 𐑲 𐑥𐑦𐑕 𐑞 𐑚𐑰𐑗."
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:90
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:89
 #, fuzzy
 #| msgid ""
 #| "Haldric, just before we arrived here I got word that the your ‘third of a "
@@ -7568,12 +7565,12 @@ msgstr ""
 "𐑛𐑦𐑐𐑸𐑑𐑩𐑛 𐑓𐑹 𐑬𐑼 𐑴𐑤𐑛 𐑣𐑴𐑥, 𐑞 𐑜𐑮𐑰𐑯 𐑲𐑤."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:94
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:93
 msgid "You were planning on sharing this with me when?"
 msgstr "𐑿 𐑢𐑻 𐑐𐑤𐑨𐑯𐑦𐑙 𐑪𐑯 𐑖𐑺𐑦𐑙 𐑞𐑦𐑕 𐑢𐑦𐑞 𐑥𐑰 𐑢𐑧𐑯?"
 
 #. [message]: speaker=Lady Jessene
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:110
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:109
 msgid ""
 "Haldric, messengers just informed me that the fleet has returned from our "
 "old home. They came back with as nearly as large a fleet as we initially set "
@@ -7585,12 +7582,28 @@ msgstr ""
 "𐑕𐑑𐑨𐑯𐑛𐑟. 𐑞𐑦𐑕 𐑦𐑟 𐑧𐑒𐑕𐑩𐑤𐑩𐑯𐑑 𐑯𐑿𐑟. 𐑨𐑟 𐑐𐑻 𐑿𐑼 𐑹𐑛𐑼𐑟 𐑩 𐑔𐑻𐑛 𐑝 𐑞 𐑓𐑤𐑰𐑑 𐑣𐑨𐑟 𐑣𐑧𐑛𐑩𐑛 𐑚𐑨𐑒 𐑬𐑑."
 
 #. [message]: speaker=Prince Haldric
-#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:114
+#: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-nlmsg.cfg:113
 msgid ""
 "That is excellent news indeed. Our numbers have doubled. Now on to the "
 "business at hand."
 msgstr ""
 "𐑞𐑨𐑑 𐑦𐑟 𐑧𐑒𐑕𐑩𐑤𐑩𐑯𐑑 𐑯𐑿𐑟 𐑦𐑯𐑛𐑰𐑛. 𐑬𐑼 𐑯𐑳𐑥𐑚𐑼𐑟 𐑣𐑨𐑝 𐑛𐑳𐑚𐑩𐑤𐑛. 𐑯𐑬 𐑪𐑯 𐑑 𐑞 𐑚𐑦𐑟𐑯𐑩𐑕 𐑨𐑑 𐑣𐑨𐑯𐑛."
+
+#, fuzzy
+#~| msgid ""
+#~| "Distract:\n"
+#~| "This unit negates enemy Zones of Control around itself for allied units "
+#~| "(but not for itself)."
+#~ msgid ""
+#~ "This unit negates enemy Zones of Control around itself for allied units "
+#~ "(but not for itself)."
+#~ msgstr ""
+#~ "𐑛𐑦𐑕𐑑𐑮𐑨𐑒𐑑:\n"
+#~ "𐑞𐑦𐑕 𐑿𐑯𐑦𐑑 𐑯𐑦𐑜𐑱𐑑𐑕 𐑧𐑯𐑩𐑥𐑦 𐑟𐑴𐑯𐑟 𐑝 𐑒𐑩𐑯𐑑𐑮𐑴𐑤 𐑩𐑮𐑬𐑯𐑛 𐑦𐑑𐑕𐑧𐑤𐑓 𐑓𐑹 𐑨𐑤𐑲𐑛 𐑿𐑯𐑦𐑑𐑕 (𐑚𐑳𐑑 𐑯𐑪𐑑 "
+#~ "𐑓𐑹 𐑦𐑑𐑕𐑧𐑤𐑓)."
+
+#~ msgid "Gerrick"
+#~ msgstr "𐑡𐑺𐑦𐑒"
 
 #~ msgid "Southbay Guard"
 #~ msgstr "·𐑕𐑬𐑔𐑚𐑱 𐑜𐑸𐑛"

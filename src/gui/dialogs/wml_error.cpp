@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2014 - 2024
+	Copyright (C) 2014 - 2025
 	by Iris Morelle <shadowm2006@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -22,10 +22,10 @@
 #include "../../addon/manager.hpp"
 #include "desktop/clipboard.hpp"
 #include "filesystem.hpp"
-#include "gui/auxiliary/find_widget.hpp"
 #include "gui/widgets/button.hpp"
 #include "gui/widgets/styled_widget.hpp"
 #include "gui/widgets/window.hpp"
+#include "log.hpp"
 #include "serialization/string_utils.hpp"
 
 #include "gettext.hpp"
@@ -141,58 +141,56 @@ wml_error::wml_error(const std::string& summary,
 	, have_post_summary_(!post_summary.empty())
 	, report_()
 {
-	const std::string& file_list_text = format_file_list(files);
+	const std::string file_list_text = lg::sanitize_log(format_file_list(files));
+	const std::string sanitized_summary = lg::sanitize_log(summary);
+	const std::string sanitized_post_summary = lg::sanitize_log(post_summary);
+	const std::string sanitized_details = lg::sanitize_log(details);
 
-	report_ = summary;
+	report_ = sanitized_summary;
 
 	if(!file_list_text.empty()) {
 		report_ += "\n" + file_list_text;
 	}
 
-	if(!post_summary.empty()) {
-		report_ += "\n\n" + post_summary;
+	if(!sanitized_post_summary.empty()) {
+		report_ += "\n\n" + sanitized_post_summary;
 	}
 
 	report_ += "\n\n";
 	report_ += _("Details:");
-	report_ += "\n\n" + utils::indent(details);
+	report_ += "\n\n" + utils::indent(sanitized_details);
 	// Since this is likely to be pasted into a text file, add a final line
 	// break for convenience, since otherwise the report ends mid-line.
 	report_ += "\n";
 
-	register_label("summary", true, summary);
-	register_label("post_summary", true, post_summary);
+	register_label("summary", true, sanitized_summary);
+	register_label("post_summary", true, sanitized_post_summary);
 	register_label("files", true, file_list_text);
-	register_label("details", true, details);
+	register_label("details", true, sanitized_details);
 }
 
-void wml_error::pre_show(window& window)
+void wml_error::pre_show()
 {
 	if(!have_files_) {
-		styled_widget& filelist = find_widget<styled_widget>(&window, "files", false);
+		styled_widget& filelist = find_widget<styled_widget>("files");
 		filelist.set_visible(widget::visibility::invisible);
 	}
 
 	if(!have_post_summary_) {
 		styled_widget& post_summary
-				= find_widget<styled_widget>(&window, "post_summary", false);
+				= find_widget<styled_widget>("post_summary");
 		post_summary.set_visible(widget::visibility::invisible);
 	}
 
-	button& copy_button = find_widget<button>(&window, "copy", false);
+	button& copy_button = find_widget<button>("copy");
 
 	connect_signal_mouse_left_click(
 			copy_button, std::bind(&wml_error::copy_report_callback, this));
-
-	if (!desktop::clipboard::available()) {
-		copy_button.set_active(false);
-		copy_button.set_tooltip(_("Clipboard support not found, contact your packager"));
-	}
 }
 
 void wml_error::copy_report_callback()
 {
-	desktop::clipboard::copy_to_clipboard(report_, false);
+	desktop::clipboard::copy_to_clipboard(report_);
 }
 
 } // end namespace dialogs

@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2006 - 2024
+	Copyright (C) 2006 - 2025
 	by Joerg Hinrichs <joerg.hinrichs@alice-dsl.de>
 	Copyright (C) 2003 by David White <dave@whitevine.net>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
@@ -45,7 +45,7 @@ namespace gui{
 			const std::string& check_label, bool checked, game_display& gui);
 		void tab(const std::set<std::string>& dictionary);
 		void memorize_command(const std::string& command);
-		bool active() const { return box_.get() != nullptr; }
+		bool active() const { return box_ != nullptr; }
 
 	private:
 		std::unique_ptr<gui::textbox> box_;

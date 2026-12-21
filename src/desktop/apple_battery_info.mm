@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2018 - 2024
+	Copyright (C) 2018 - 2025
 	by Martin Hrubý <hrubymar10@gmail.com>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -17,15 +17,13 @@
 
 #include "apple_battery_info.hpp"
 
-#if defined(__APPLE__) && defined(__MACH__) && defined(__ENVIRONMENT_IPHONE_OS_VERSION_MIN_REQUIRED__)
-#define __IPHONEOS__ (__ENVIRONMENT_IPHONE_OS_VERSION_MIN_REQUIRED__*1000)
-#endif
+#include <TargetConditionals.h>
 
-#if defined(__IPHONEOS__)
+#if TARGET_OS_IPHONE
 
 #import <UIKit/UIDevice.h>
 
-#else
+#elif TARGET_OS_OSX
 
 #import <Foundation/Foundation.h>
 #import <IOKit/ps/IOPowerSources.h>
@@ -39,14 +37,14 @@ namespace battery_info {
 namespace apple {
 
 bool does_device_have_battery() {
-#if defined(__IPHONEOS__)
+#if TARGET_OS_IPHONE
     UIDevice.currentDevice.batteryMonitoringEnabled = YES;
     if (UIDevice.currentDevice.batteryState == UIDeviceBatteryStateUnknown) {
         return false;
     } else {
         return true;
     }
-#else
+#elif TARGET_OS_OSX
     if (get_battery_percentage() == -1) {
         return false;
     } else {
@@ -55,7 +53,7 @@ bool does_device_have_battery() {
 #endif
 }
 
-#if !defined(__IPHONEOS__)
+#if TARGET_OS_OSX
 inline NSDictionary* get_iops_battery_info() {
     //Code taken from https://github.com/Hammerspoon/hammerspoon/blob/master/extensions/battery/internal.m
     CFTypeRef info = IOPSCopyPowerSourcesInfo();
@@ -84,9 +82,9 @@ inline NSDictionary* get_iops_battery_info() {
 #endif
 
 double get_battery_percentage() {
-#if defined(__IPHONEOS__)
+#if TARGET_OS_IPHONE
     return UIDevice.currentDevice.batteryLevel * 100;
-#else
+#elif TARGET_OS_OSX
     //Code taken from https://github.com/Hammerspoon/hammerspoon/blob/master/extensions/battery/internal.m
     NSDictionary* battery = get_iops_battery_info();
 

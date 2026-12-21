@@ -1,5 +1,5 @@
 /*
-	Copyright (C) 2009 - 2024
+	Copyright (C) 2009 - 2025
 	by Mark de Wever <koraq@xs4all.nl>
 	Part of the Battle for Wesnoth Project https://www.wesnoth.org/
 
@@ -18,13 +18,15 @@
 #include "gui/dialogs/modal_dialog.hpp"
 
 #include "game_initialization/create_engine.hpp"
+#include "gui/dialogs/multiplayer/plugin_executor.hpp"
+#include "gui/widgets/menu_button.hpp"
 
 #include <boost/dynamic_bitset.hpp>
 
 namespace gui2::dialogs
 {
 
-class campaign_selection : public modal_dialog
+class campaign_selection : public modal_dialog, private plugin_executor
 {
 	enum CAMPAIGN_ORDER {RANK, DATE, NAME};
 public:
@@ -41,20 +43,10 @@ public:
 		RNG_BIASED,
 	};
 
-	explicit campaign_selection(ng::create_engine& eng)
-		: modal_dialog(window_id())
-		, engine_(eng)
-		, choice_(-1)
-		, rng_mode_(RNG_DEFAULT)
-		, mod_states_()
-		, page_ids_()
-		, difficulties_()
-		, current_difficulty_()
-		, current_sorting_(RANK)
-		, currently_sorted_asc_(true)
-		, mod_ids_()
-	{
-	}
+	//return value for opening addon manager
+	const static int OPEN_ADDON_MANAGER = 3;
+
+	explicit campaign_selection(ng::create_engine& eng);
 
 	/***** ***** ***** setters / getters for members ***** ****** *****/
 
@@ -73,8 +65,17 @@ public:
 		return current_difficulty_;
 	}
 
+	/** Fills the given difficulty menu with options from the given campaign. Returns false if the campaign has no difficulties. */
+	static bool set_difficulty_list(menu_button& diff_menu, const config& campaign, const std::string& selected = "");
+
+	/** Selects the given RNG menu's option for the given random_mode. */
+	static void select_rng_option(menu_button& rng_menu, const std::string& random_mode);
+
+	/** Returns the random_mode for the given RNG menu's selected option. */
+	static std::string get_selected_rng_option(const menu_button& rng_menu);
+
 private:
-	/** Called when another campaign is selected. */
+	/** Called when an item in the left-hand pane (the tree view) is selected. */
 	void campaign_selected();
 
 	/** Called when the difficulty selection changes. */
@@ -82,9 +83,8 @@ private:
 
 	virtual const std::string& window_id() const override;
 
-	virtual void pre_show(window& window) override;
-
-	virtual void post_show(window& window) override;
+	virtual void pre_show() override;
+	virtual void post_show() override;
 
 	void sort_campaigns(CAMPAIGN_ORDER order, bool ascending);
 
@@ -108,8 +108,6 @@ private:
 
 	std::vector<std::string> page_ids_;
 
-	std::vector<std::string> difficulties_;
-
 	std::string current_difficulty_;
 
 	CAMPAIGN_ORDER current_sorting_;
@@ -117,8 +115,6 @@ private:
 	bool currently_sorted_asc_;
 
 	std::vector<std::string> last_search_words_;
-
-	inline const static std::string missing_campaign_ = "////missing-campaign////";
 
 	std::vector<std::string> mod_ids_;
 };
