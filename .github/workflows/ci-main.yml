@@ -38,7 +38,11 @@ jobs:
       - name: Doxygen check
         if: success() || failure()
         run: doxygen doc/doxygen/Doxyfile
-      - name: Lints and stuff
+      - name: Install linters
+        if: success() || failure()
+        run: |
+          echo "TODO: figure out how best to install actionlint, yamllint, pylint, flake8, ruff, and shellcheck here"
+      - name: Run linters and stuff
         if: success() || failure()
         run: |
           sync && echo "Possibly running some linters..."
@@ -358,11 +362,12 @@ jobs:
             { printf 'Failed to build unit test executable!\n' >&2; exit 1; }
       - name: Create disk image
         working-directory: projectfiles/Xcode
-        continue-on-error: true  # allow failures since it's inessential & fails spuriously
+        continue-on-error: true  # allow failures since it is inessential & fails spuriously
         run: >
           hdiutil create -volname "Wesnoth_$CFG" -fs 'HFS+' -srcfolder \
             "build/$CFG" -ov -format UDBZ "Wesnoth_${CFG}.dmg"
       - name: Upload disk image
+        continue-on-error: true  # allow failures since the previous step may fail
         uses: actions/upload-artifact@v7
         with:
           name: MacOS ${{ matrix.cfg }} disk image
