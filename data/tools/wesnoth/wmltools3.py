@@ -609,6 +609,21 @@ def formaltype(f):
     return ftype
 
 
+def is_span(value):
+    if value.endswith(","):
+        value = value[:-1]
+    if not value:
+        return False
+    for span in value.split(","):
+        numbers = span.split("-")
+        if len(numbers) > 2 or any(
+            not number or any(not "0" <= digit <= "9" for digit in number)
+            for number in numbers
+        ):
+            return False
+    return True
+
+
 def actualtype(a):
     if a is None:
         return None
@@ -619,7 +634,7 @@ def actualtype(a):
         atype = "percentage"
     elif re.match(r"-?[0-9]+,-?[0-9]+\Z", a):
         atype = "position"
-    elif re.match(r"([0-9]+\-[0-9]+,?|[0-9]+,?)+\Z", a):
+    elif is_span(a):
         atype = "span"
     elif a in ("melee", "ranged"):
         atype = "range"
