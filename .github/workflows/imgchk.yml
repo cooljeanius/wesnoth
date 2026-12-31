@@ -13,10 +13,16 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Prepare images
+        run: |
+          # PngSuite's x-prefixed fixtures are deliberately malformed.
+          rsync -a --exclude='/images/PngSuite-2017jul19/x*.png' data/test/ .imgchk-input/
       - name: Verify images
         uses: cooljeanius/wesnoth-png-optimizer@v1
-        if: always()
+        env:
+          # Prevent buffered worker output from obscuring woptipng's summary.
+          PYTHONUNBUFFERED: '1'
         with:
-          path: data/test/
+          path: .imgchk-input/
           wesnoth-version: ${{ env.WESNOTH_VERSION }}
           threshold: 99
